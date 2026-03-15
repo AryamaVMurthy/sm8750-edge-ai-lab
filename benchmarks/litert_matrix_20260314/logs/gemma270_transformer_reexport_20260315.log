@@ -1,0 +1,27 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1773569187.397773  130627 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1773569187.424037  130627 cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1773569188.501889  130627 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Skipping import of cpp extensions due to incompatible torch version 2.9.1+cpu for torchao version 0.16.0             Please see https://github.com/pytorch/ao/issues/2919 for more info
+/tmp/litert_torch_cpu_venv/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:351: UserWarning: Device capability of jax unspecified, assuming `cpu` and `cuda`. Please specify it via the `devices` argument of `register_backend`.
+  warnings.warn(
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+loading model...
+Loading weights:   0%|          | 0/236 [00:00<?, ?it/s]Loading weights: 100%|██████████| 236/236 [00:00<00:00, 5113.79it/s]
+W0000 00:00:1773569252.308015  130627 tf_tfl_flatbuffer_helpers.cc:364] Ignored output_format.
+W0000 00:00:1773569252.308190  130627 tf_tfl_flatbuffer_helpers.cc:367] Ignored drop_control_dependency.
+I0000 00:00:1773569252.308833  130627 reader.cc:83] Reading SavedModel from: /tmp/tmpewj2idyy
+I0000 00:00:1773569252.314934  130627 reader.cc:52] Reading meta graph with tags { serve }
+I0000 00:00:1773569252.314961  130627 reader.cc:147] Reading SavedModel debug info (if present) from: /tmp/tmpewj2idyy
+I0000 00:00:1773569252.362848  130627 mlir_graph_optimization_pass.cc:437] MLIR V1 optimization pass is not enabled
+I0000 00:00:1773569252.370353  130627 loader.cc:236] Restoring SavedModel bundle.
+I0000 00:00:1773569253.395221  130627 loader.cc:220] Running initialization op on SavedModel bundle at path: /tmp/tmpewj2idyy
+I0000 00:00:1773569253.484061  130627 loader.cc:471] SavedModel load for tags { serve }; Status: success: OK. Took 1175240 microseconds.
+I0000 00:00:1773569253.592587  130627 dump_mlir_util.cc:269] disabling MLIR crash reproducer, set env var `MLIR_CRASH_REPRODUCER_DIRECTORY` to enable.
+I0000 00:00:1773569287.118096  130627 flatbuffer_export.cc:4160] Estimated count of arithmetic ops: 25.713 G  ops, equivalently 12.857 G  MACs
+exporting transformer...
+ add signature prefill_128
+ add signature decode
+wrote /home/aryamavmurthy/work/VLM_App/benchmarks/litert_matrix_20260314/gemma270_split_export_20260315c/work/transformer_split_cache.tflite

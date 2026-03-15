@@ -1,0 +1,84 @@
+baseline rc=0 invalid=12 nan= pad=10 log=/home/aryamavmurthy/work/VLM_App/benchmarks/litert_matrix_20260314/logs/gemma1b_gpu_disablecache_baseline.log
+  <pad>W0000 00:00:1772471805.155091   13477 llm_litert_compiled_model_executor.cc:1247] Invalid decode and sample result. The sampled token is casted to 0 to avoid crash.
+  <pad><pad>W0000 00:00:1772471805.176046   13477 llm_litert_compiled_model_executor.cc:1247] Invalid decode and sample result. The sampled token is casted to 0 to avoid crash.
+  W0000 00:00:1772471805.196579   13477 llm_litert_compiled_model_executor.cc:1247] Invalid decode and sample result. The sampled token is casted to 0 to avoid crash.
+  <pad><pad>
+  W0000 00:00:1772471805.215459   13477 llm_litert_compiled_model_executor.cc:1247] Invalid decode and sample result. The sampled token is casted to 0 to avoid crash.
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb40000787541c520, name=CpuAccelerator
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb400007875411230, name=LiteRT GPU
+  I0000 00:00:1772471805.216747   13466 threadpool.cc:46] ThreadPool 'engine': Shutting down...
+  I0000 00:00:1772471805.216793   13477 threadpool.cc:157] ThreadPool 'engine': Worker thread stopped.
+  I0000 00:00:1772471805.216891   13466 threadpool.cc:65] ThreadPool 'engine': Shutdown complete.
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb400007875403d90, name=CpuAccelerator
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb40000787544d0c0, name=LiteRT GPU
+
+cpu_sampler rc=0 invalid= nan= pad=1 log=/home/aryamavmurthy/work/VLM_App/benchmarks/litert_matrix_20260314/logs/gemma1b_gpu_disablecache_cpu_sampler.log
+  State the roles of CPU, GPU, and NPU in one sentence.<end_of_turn>
+  <start_of_turn>model
+  
+  I0000 00:00:1772471811.533497   13481 threadpool.cc:86] ThreadPool 'engine': Created a worker thread since all 0 worker threads are (supposed to be) busy.
+  I0000 00:00:1772471811.576128   13494 session_basic.cc:838] RunPrefillAsync status: OK
+  I0000 00:00:1772471811.576261   13494 session_basic.cc:1004] RunDecodeAsync
+  <pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad>
+  I0000 00:00:1772471811.880578   13481 threadpool.cc:46] ThreadPool 'engine': Shutting down...
+  I0000 00:00:1772471811.880623   13494 threadpool.cc:157] ThreadPool 'engine': Worker thread stopped.
+  I0000 00:00:1772471811.880700   13481 threadpool.cc:65] ThreadPool 'engine': Shutdown complete.
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb400007dae0114d0, name=CpuAccelerator
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb400007dae05b0c0, name=LiteRT GPU
+
+ext_tensor rc=0 invalid=12 nan= pad=10 log=/home/aryamavmurthy/work/VLM_App/benchmarks/litert_matrix_20260314/logs/gemma1b_gpu_disablecache_ext_tensor.log
+  <pad>W0000 00:00:1772471818.750529   13509 llm_litert_compiled_model_executor.cc:1247] Invalid decode and sample result. The sampled token is casted to 0 to avoid crash.
+  W0000 00:00:1772471818.769364   13509 llm_litert_compiled_model_executor.cc:1247] Invalid decode and sample result. The sampled token is casted to 0 to avoid crash.
+  <pad><pad>W0000 00:00:1772471818.790431   13509 llm_litert_compiled_model_executor.cc:1247] Invalid decode and sample result. The sampled token is casted to 0 to avoid crash.
+  W0000 00:00:1772471818.813895   13509 llm_litert_compiled_model_executor.cc:1247] Invalid decode and sample result. The sampled token is casted to 0 to avoid crash.
+  <pad>
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb4000079156e53b0, name=CpuAccelerator
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb4000079156def80, name=LiteRT GPU
+  I0000 00:00:1772471818.815078   13498 threadpool.cc:46] ThreadPool 'engine': Shutting down...
+  I0000 00:00:1772471818.815111   13509 threadpool.cc:157] ThreadPool 'engine': Worker thread stopped.
+  I0000 00:00:1772471818.815241   13498 threadpool.cc:65] ThreadPool 'engine': Shutdown complete.
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb4000079156cfd90, name=CpuAccelerator
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb4000079157188e0, name=LiteRT GPU
+
+ext_tensor_cpu_sampler rc=0 invalid= nan= pad=1 log=/home/aryamavmurthy/work/VLM_App/benchmarks/litert_matrix_20260314/logs/gemma1b_gpu_disablecache_ext_tensor_cpu_sampler.log
+  State the roles of CPU, GPU, and NPU in one sentence.<end_of_turn>
+  <start_of_turn>model
+  
+  I0000 00:00:1772471825.047496   13513 threadpool.cc:86] ThreadPool 'engine': Created a worker thread since all 0 worker threads are (supposed to be) busy.
+  I0000 00:00:1772471825.116777   13524 session_basic.cc:838] RunPrefillAsync status: OK
+  I0000 00:00:1772471825.116985   13524 session_basic.cc:1004] RunDecodeAsync
+  <pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad>
+  I0000 00:00:1772471825.563166   13513 threadpool.cc:46] ThreadPool 'engine': Shutting down...
+  I0000 00:00:1772471825.563247   13524 threadpool.cc:157] ThreadPool 'engine': Worker thread stopped.
+  I0000 00:00:1772471825.563366   13513 threadpool.cc:65] ThreadPool 'engine': Shutdown complete.
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb4000078b1a45380, name=CpuAccelerator
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb4000078b1a8ebf0, name=LiteRT GPU
+
+no_weight_convert rc=0 invalid=12 nan= pad=9 log=/home/aryamavmurthy/work/VLM_App/benchmarks/litert_matrix_20260314/logs/gemma1b_gpu_disablecache_no_weight_convert.log
+  <pad><pad>W0000 00:00:1772471834.128450   13542 llm_litert_compiled_model_executor.cc:1247] Invalid decode and sample result. The sampled token is casted to 0 to avoid crash.
+  <pad>W0000 00:00:1772471834.148300   13542 llm_litert_compiled_model_executor.cc:1247] Invalid decode and sample result. The sampled token is casted to 0 to avoid crash.
+  W0000 00:00:1772471834.167372   13542 llm_litert_compiled_model_executor.cc:1247] Invalid decode and sample result. The sampled token is casted to 0 to avoid crash.
+  <pad><pad>
+  W0000 00:00:1772471834.187050   13542 llm_litert_compiled_model_executor.cc:1247] Invalid decode and sample result. The sampled token is casted to 0 to avoid crash.
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb4000076b7259150, name=CpuAccelerator
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb4000076b72437b0, name=LiteRT GPU
+  I0000 00:00:1772471834.190030   13527 threadpool.cc:46] ThreadPool 'engine': Shutting down...
+  I0000 00:00:1772471834.190072   13542 threadpool.cc:157] ThreadPool 'engine': Worker thread stopped.
+  I0000 00:00:1772471834.190183   13527 threadpool.cc:65] ThreadPool 'engine': Shutdown complete.
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb4000076b7245420, name=CpuAccelerator
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb4000076b728d560, name=LiteRT GPU
+
+combo rc=0 invalid= nan= pad=1 log=/home/aryamavmurthy/work/VLM_App/benchmarks/litert_matrix_20260314/logs/gemma1b_gpu_disablecache_combo.log
+  State the roles of CPU, GPU, and NPU in one sentence.<end_of_turn>
+  <start_of_turn>model
+  
+  I0000 00:00:1772471904.605013   13546 threadpool.cc:86] ThreadPool 'engine': Created a worker thread since all 0 worker threads are (supposed to be) busy.
+  I0000 00:00:1772471904.677527   13715 session_basic.cc:838] RunPrefillAsync status: OK
+  I0000 00:00:1772471904.677592   13715 session_basic.cc:1004] RunDecodeAsync
+  <pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad>
+  I0000 00:00:1772471905.345710   13546 threadpool.cc:46] ThreadPool 'engine': Shutting down...
+  I0000 00:00:1772471905.346153   13715 threadpool.cc:157] ThreadPool 'engine': Worker thread stopped.
+  I0000 00:00:1772471905.346424   13546 threadpool.cc:65] ThreadPool 'engine': Shutdown complete.
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb400007546cfbe00, name=CpuAccelerator
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb400007546d44cd0, name=LiteRT GPU
+

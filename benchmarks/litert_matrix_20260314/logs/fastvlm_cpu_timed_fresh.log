@@ -1,0 +1,438 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1772472516.381106   14880 litert_lm_lib.cc:113] Model path: /data/local/tmp/vlm_phase1/FastVLM-0.5B.litertlm
+I0000 00:00:1772472516.381279   14880 litert_lm_lib.cc:127] Choose backend: cpu
+I0000 00:00:1772472516.381284   14880 litert_lm_lib.cc:132] Provided vision backend: cpu
+I0000 00:00:1772472516.381297   14880 litert_lm_lib.cc:244] executor_settings: backend: CPU
+backend_config:
+kv_increment_size: 16
+prefill_chunk_size: -1
+number_of_threads: 4
+
+max_tokens: 1280
+activation_data_type: Not set
+max_num_images: 0
+lora_rank: 0
+cache_dir: 
+cache_file: Not set
+litert_dispatch_lib_dir: Not set
+model_assets: model_path: /data/local/tmp/vlm_phase1/FastVLM-0.5B.litertlm
+fake_weights_mode: FAKE_WEIGHTS_NONE
+
+advanced_settings: Not set
+
+I0000 00:00:1772472516.381340   14880 litert_lm_lib.cc:248] vision_executor_settings: VisionExecutorSettings: 
+  ModelAssets: model_path: /data/local/tmp/vlm_phase1/FastVLM-0.5B.litertlm
+fake_weights_mode: FAKE_WEIGHTS_NONE
+
+  EncoderBackend: CPU
+  AdapterBackend: CPU
+
+I0000 00:00:1772472516.381344   14880 litert_lm_lib.cc:257] audio_executor_settings: not set
+I0000 00:00:1772472516.381347   14880 litert_lm_lib.cc:712] Creating engine
+I0000 00:00:1772472516.381358   14880 litert_lm_loader.cc:125] LitertLmLoader::Initialize
+I0000 00:00:1772472516.381475   14880 litert_lm_loader.cc:148] mmap_status is ok
+I0000 00:00:1772472516.381485   14880 litert_lm_loader.cc:154] status: OK
+I0000 00:00:1772472516.381538   14880 litert_lm_loader.cc:155] major_version: 1
+I0000 00:00:1772472516.381542   14880 litert_lm_loader.cc:156] minor_version: 5
+I0000 00:00:1772472516.381545   14880 litert_lm_loader.cc:157] patch_version: 0
+I0000 00:00:1772472516.381550   14880 litert_lm_loader.cc:208] section_index: 0
+I0000 00:00:1772472516.381554   14880 litert_lm_loader.cc:209] section_data_type: LlmMetadataProto
+I0000 00:00:1772472516.381558   14880 litert_lm_loader.cc:211] section_begin_offset: 16384
+I0000 00:00:1772472516.381562   14880 litert_lm_loader.cc:212] section_end_offset: 16537
+I0000 00:00:1772472516.381567   14880 litert_lm_loader.cc:208] section_index: 1
+I0000 00:00:1772472516.381570   14880 litert_lm_loader.cc:209] section_data_type: SP_Tokenizer
+I0000 00:00:1772472516.381574   14880 litert_lm_loader.cc:211] section_begin_offset: 32768
+I0000 00:00:1772472516.381579   14880 litert_lm_loader.cc:212] section_end_offset: 2680412
+I0000 00:00:1772472516.381583   14880 litert_lm_loader.cc:189] model_type: tf_lite_embedder
+I0000 00:00:1772472516.381587   14880 litert_lm_loader.cc:208] section_index: 2
+I0000 00:00:1772472516.381591   14880 litert_lm_loader.cc:209] section_data_type: TFLiteModel
+I0000 00:00:1772472516.381594   14880 litert_lm_loader.cc:211] section_begin_offset: 2686976
+I0000 00:00:1772472516.381597   14880 litert_lm_loader.cc:212] section_end_offset: 140647208
+I0000 00:00:1772472516.381601   14880 litert_lm_loader.cc:189] model_type: tf_lite_prefill_decode
+I0000 00:00:1772472516.381605   14880 litert_lm_loader.cc:208] section_index: 3
+I0000 00:00:1772472516.381608   14880 litert_lm_loader.cc:209] section_data_type: TFLiteModel
+I0000 00:00:1772472516.381612   14880 litert_lm_loader.cc:211] section_begin_offset: 140656640
+I0000 00:00:1772472516.381615   14880 litert_lm_loader.cc:212] section_end_offset: 650900240
+I0000 00:00:1772472516.381619   14880 litert_lm_loader.cc:189] model_type: tf_lite_vision_encoder
+I0000 00:00:1772472516.381623   14880 litert_lm_loader.cc:208] section_index: 4
+I0000 00:00:1772472516.381627   14880 litert_lm_loader.cc:209] section_data_type: TFLiteModel
+I0000 00:00:1772472516.381630   14880 litert_lm_loader.cc:211] section_begin_offset: 650903552
+I0000 00:00:1772472516.381634   14880 litert_lm_loader.cc:212] section_end_offset: 1142107248
+I0000 00:00:1772472516.381638   14880 litert_lm_loader.cc:189] model_type: tf_lite_vision_adapter
+I0000 00:00:1772472516.381642   14880 litert_lm_loader.cc:208] section_index: 5
+I0000 00:00:1772472516.381646   14880 litert_lm_loader.cc:209] section_data_type: TFLiteModel
+I0000 00:00:1772472516.381649   14880 litert_lm_loader.cc:211] section_begin_offset: 1142112256
+I0000 00:00:1772472516.381653   14880 litert_lm_loader.cc:212] section_end_offset: 1156342768
+W0000 00:00:1772472516.406137   14880 litert_lm_loader.h:143] TFLite model type: TF_LITE_PREFILL_DECODE not found for backend constraints. Skipping.
+W0000 00:00:1772472516.406192   14880 litert_lm_loader.h:143] TFLite model type: TF_LITE_VISION_ENCODER not found for backend constraints. Skipping.
+W0000 00:00:1772472516.406203   14880 litert_lm_loader.h:143] TFLite model type: TF_LITE_AUDIO_ENCODER_HW not found for backend constraints. Skipping.
+I0000 00:00:1772472516.406283   14880 engine_settings.cc:98] The Main backend constraint is not set.
+I0000 00:00:1772472516.406299   14880 engine_settings.cc:98] The Vision backend constraint is not set.
+I0000 00:00:1772472516.406311   14880 engine_settings.cc:297] The validated engine settings: EngineSettings: 
+  MainExecutorSettings: backend: CPU
+backend_config:
+kv_increment_size: 16
+prefill_chunk_size: -1
+number_of_threads: 4
+
+max_tokens: 1280
+activation_data_type: Not set
+max_num_images: 0
+lora_rank: 0
+cache_dir: 
+cache_file: Not set
+litert_dispatch_lib_dir: Not set
+model_assets: model_path: /data/local/tmp/vlm_phase1/FastVLM-0.5B.litertlm
+fake_weights_mode: FAKE_WEIGHTS_NONE
+
+advanced_settings: prefill_batch_sizes: [22]
+num_output_candidates: 1
+configure_magic_numbers: true
+verify_magic_numbers: false
+clear_kv_cache_before_prefill: true
+num_logits_to_print_after_decode: 0
+gpu_madvise_original_shared_tensors: true
+is_benchmark: false
+preferred_device_substr: 
+num_threads_to_upload: -1
+num_threads_to_compile: -1
+convert_weights_on_gpu: true
+wait_for_weights_conversion_complete_in_benchmark: true
+optimize_shader_compilation: true
+cache_compiled_shaders_only: false
+share_constant_tensors: true
+sampler_handles_input: true
+allow_src_quantized_fc_conv_ops: true
+
+  LlmMetadata: goo.gle/debugproto    
+start_token {
+  token_ids {
+    ids: 4064
+  }
+}
+stop_tokens {
+  token_ids {
+    ids: 151645
+  }
+}
+prompt_templates {
+  user {
+    prefix: "<|im_start|>user\n"
+    suffix: "<|im_end|>\n"
+  }
+  model {
+    prefix: "<|im_start|>assistant\n"
+    suffix: "<|im_end|>\n"
+  }
+  system {
+    prefix: "<|im_start|>system\n"
+    suffix: "<|im_end|>\n"
+  }
+}
+sampler_params {
+  type: TOP_P
+  k: 1
+  p: 0.95
+  temperature: 1
+  seed: 0
+}
+max_num_tokens: 1280
+llm_model_type {
+  gemma3n {
+    start_of_image_token {
+      token_str: "\342\215\250"
+    }
+    image_tensor_height: 1024
+    image_tensor_width: 1024
+  }
+}
+jinja_prompt_template: "{{ bos_token }}\n{%- if tools %}\n    {{- \'<start_of_turn>system\\n\' }}\n    {%- for tool in tools %}\n        {{- tool | trim }}\n        {{- \"\\n\\n\" }}\n    {%- endfor %}\n    {{- \'<end_of_turn>\\n\'}}\n{%- endif %}\n{%- if messages[0][\'role\'] == \'system\' -%}\n    {%- if messages[0][\'content\'] is string -%}\n        {%- set first_user_prefix = messages[0][\'content\'] + \'\\n\\n\' -%}\n    {%- else -%}\n        {%- set first_user_prefix = messages[0][\'content\'][0][\'text\'] + \'\\n\\n\' -%}\n    {%- endif -%}\n    {%- set loop_messages = messages[1:] -%}\n{%- else -%}\n    {%- set first_user_prefix = \"\" -%}\n    {%- set loop_messages = messages -%}\n{%- endif -%}\n{%- for message in loop_messages -%}\n    {%- if (message[\'role\'] == \'assistant\') -%}\n        {%- set role = \"model\" -%}\n    {%- elif (message[\'role\'] == \'tool\') -%}\n        {%- set is_tool = True -%}\n        {%- set role = \"user\" -%}\n    {%- else -%}\n        {%- set role = message[\'role\'] -%}\n    {%- endif -%}\n    {{ \'<start_of_turn>\' + role + \'\\n\' + (first_user_prefix if loop.first else \"\") }}\n    {%- if is_tool -%}\n        {{ \'```tool_outputs\\n\' }}\n    {%- endif -%}\n    {%- if \'content\' in message -%}\n        {%- if message[\'content\'] is string -%}\n            {{ message[\'content\'] | trim }}\n        {%- elif message[\'content\'] is iterable -%}\n            {%- for item in message[\'content\'] -%}\n                {%- if item[\'type\'] == \'audio\' -%}\n                    {{ \'<audio_soft_token>\' }}\n                {%- elif item[\'type\'] == \'image\' -%}\n                    {{ \'<image_soft_token>\' }}\n                {%- elif item[\'type\'] == \'text\' -%}\n                    {{ item[\'text\'] | trim }}\n                {%- endif -%}\n                {%- if is_tool -%}\n                    {{ \'\\n\' }}\n                {%- endif -%}\n            {%- endfor -%}\n        {%- else -%}\n            {{ raise_exception(\"Invalid content type\") }}\n        {%- endif -%}\n    {%- endif -%}\n    {%- if is_tool -%}\n        {{ \'```\' }}\n        {%- set is_tool = False -%}\n    {%- endif -%}\n    {%- if \'tool_calls\' in message -%}\n        {{- \'```tool_code\\n\' -}}\n        {%- for tool_call in message[\'tool_calls\'] -%}\n            {%- if \'function\' in tool_call -%}\n                {%- set tool_call = tool_call[\'function\'] -%}\n            {%- endif -%}\n            {{-  tool_call[\'name\'] + \'(\' -}}\n            {%- if \'arguments\' in tool_call -%}\n                {%- for key in tool_call[\'arguments\'] -%}\n                    {{- key + \'=\' + tool_call[\'arguments\'][key] -}}\n                    {% if not loop.last %}\n                        {{- \', \' -}}\n                    {% endif %}\n                {%- endfor %}\n            {{- \')\\n\' -}}\n            {%- endif -%}\n        {%- endfor -%}\n        {{- \'```\' -}}\n    {%- endif -%}\n    {{ \'<end_of_turn>\\n\' }}\n{%- endfor -%}\n{%- if add_generation_prompt -%}\n    {{\'<start_of_turn>model\\n\'}}\n{%- endif -%}"
+  BenchmarkParams: Not set
+  VisionExecutorSettings: VisionExecutorSettings: 
+  ModelAssets: model_path: /data/local/tmp/vlm_phase1/FastVLM-0.5B.litertlm
+fake_weights_mode: FAKE_WEIGHTS_NONE
+
+  EncoderBackend: CPU
+  AdapterBackend: CPU
+  AudioExecutorSettings: Not set
+
+I0000 00:00:1772472516.406942   14880 model_resources_litert_lm.cc:67] model_type: TF_LITE_PREFILL_DECODE
+I0000 00:00:1772472516.406954   14880 model_resources_litert_lm.cc:68] litert model size: 510243600
+INFO: [environment.cc:30] Creating LiteRT environment with options
+WARNING: [auto_registration.cc:164] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorInvalidArgument.
+INFO: [auto_registration.cc:243] Loading GPU accelerator(libLiteRtGpuAccelerator.so).
+INFO: [accelerator_registry.cc:52] RegisterAccelerator: ptr=0xb4000076e9e3c080, name=LiteRT GPU
+INFO: [auto_registration.cc:251] Dynamically loaded GPU accelerator(libLiteRtGpuAccelerator.so) registered.
+INFO: [accelerator_registry.cc:52] RegisterAccelerator: ptr=0xb4000076e9e3ba60, name=CpuAccelerator
+INFO: [auto_registration.cc:283] CPU accelerator registered.
+INFO: [compiled_model.cc:650] Flatbuffer model initialized directly from incoming litert model.
+INFO: Initialized TensorFlow Lite runtime.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+VERBOSE: XNNPack weight cache loaded from '/data/local/tmp/vlm_phase1/FastVLM-0.5B.litertlm.xnnpack_cache'.
+VERBOSE: Replacing 920 out of 1023 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 146 partitions for subgraph 0.
+VERBOSE: Replacing 1010 out of 1112 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 141 partitions for subgraph 1.
+VERBOSE: Replacing 1010 out of 1112 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 141 partitions for subgraph 2.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 3.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 4.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 5.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 6.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 7.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 8.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 9.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 10.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 11.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 12.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 13.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 14.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 15.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 16.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 17.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 18.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 19.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 20.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 21.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 22.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 23.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 24.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 25.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 26.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 27.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 28.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 29.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 30.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 31.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 32.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 33.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 34.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 35.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 36.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 37.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 38.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 39.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 40.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 41.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 42.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 43.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 44.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 45.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 46.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 47.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 48.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 49.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 50.
+VERBOSE: Replacing 7 out of 7 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 51.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 52.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 53.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 54.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 55.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 56.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 57.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 58.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 59.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 60.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 61.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 62.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 63.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 64.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 65.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 66.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 67.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 68.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 69.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 70.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 71.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 72.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 73.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 74.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 75.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 76.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 77.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 78.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 79.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 80.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 81.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 82.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 83.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 84.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 85.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 86.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 87.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 88.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 89.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 90.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 91.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 92.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 93.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 94.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 95.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 96.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 97.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 98.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 99.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 100.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 101.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 102.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 103.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 104.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 105.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 106.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 107.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 108.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 109.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 110.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 111.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 112.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 113.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 114.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 115.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 116.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 117.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 118.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 119.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 120.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 121.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 122.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 123.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 124.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 125.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 126.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 127.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 128.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 129.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 130.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 131.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 132.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 133.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 134.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 135.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 136.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 137.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 138.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 139.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 140.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 141.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 142.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 143.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 144.
+VERBOSE: Replacing 8 out of 8 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 145.
+INFO: [environment.cc:30] Creating LiteRT environment with options
+WARNING: [auto_registration.cc:164] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorInvalidArgument.
+INFO: [auto_registration.cc:243] Loading GPU accelerator(libLiteRtGpuAccelerator.so).
+INFO: [accelerator_registry.cc:52] RegisterAccelerator: ptr=0xb4000076e9e83c80, name=LiteRT GPU
+INFO: [auto_registration.cc:251] Dynamically loaded GPU accelerator(libLiteRtGpuAccelerator.so) registered.
+INFO: [accelerator_registry.cc:52] RegisterAccelerator: ptr=0xb4000076e9e92af0, name=CpuAccelerator
+INFO: [auto_registration.cc:283] CPU accelerator registered.
+VERBOSE: Replacing 1386 out of 1441 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 49 partitions for subgraph 1.
+VERBOSE: Replacing 1263 out of 1317 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 50 partitions for subgraph 0.
+W0000 00:00:1772472516.473667   14880 litert_lm_loader.cc:221] Section not found: 
+W0000 00:00:1772472516.473712   14880 litert_lm_loader.h:117] TFLite model for type: TF_LITE_END_OF_AUDIO not found. Skipping.
+I0000 00:00:1772472516.473725   14880 model_resources_litert_lm.cc:67] model_type: TF_LITE_END_OF_AUDIO
+I0000 00:00:1772472516.473735   14880 model_resources_litert_lm.cc:68] litert model size: 0
+I0000 00:00:1772472516.473759   14880 model_resources_litert_lm.cc:67] model_type: TF_LITE_EMBEDDER
+I0000 00:00:1772472516.473772   14880 model_resources_litert_lm.cc:68] litert model size: 137960232
+INFO: [environment.cc:30] Creating LiteRT environment with options
+WARNING: [auto_registration.cc:164] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorInvalidArgument.
+INFO: [auto_registration.cc:243] Loading GPU accelerator(libLiteRtGpuAccelerator.so).
+INFO: [accelerator_registry.cc:52] RegisterAccelerator: ptr=0xb4000076e9e969f0, name=LiteRT GPU
+INFO: [auto_registration.cc:251] Dynamically loaded GPU accelerator(libLiteRtGpuAccelerator.so) registered.
+INFO: [accelerator_registry.cc:52] RegisterAccelerator: ptr=0xb4000076e9e96ec0, name=CpuAccelerator
+INFO: [auto_registration.cc:283] CPU accelerator registered.
+INFO: [compiled_model.cc:650] Flatbuffer model initialized directly from incoming litert model.
+VERBOSE: Replacing 1 out of 4 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 2 partitions for subgraph 0.
+W0000 00:00:1772472516.475072   14880 litert_lm_loader.cc:221] Section not found: 
+W0000 00:00:1772472516.475099   14880 litert_lm_loader.h:117] TFLite model for type: TF_LITE_PER_LAYER_EMBEDDER not found. Skipping.
+I0000 00:00:1772472516.475111   14880 model_resources_litert_lm.cc:67] model_type: TF_LITE_PER_LAYER_EMBEDDER
+I0000 00:00:1772472516.475121   14880 model_resources_litert_lm.cc:68] litert model size: 0
+I0000 00:00:1772472516.475160   14880 litert_lm_loader.cc:125] LitertLmLoader::Initialize
+I0000 00:00:1772472516.475280   14880 litert_lm_loader.cc:148] mmap_status is ok
+I0000 00:00:1772472516.475302   14880 litert_lm_loader.cc:154] status: OK
+I0000 00:00:1772472516.475314   14880 litert_lm_loader.cc:155] major_version: 1
+I0000 00:00:1772472516.475324   14880 litert_lm_loader.cc:156] minor_version: 5
+I0000 00:00:1772472516.475334   14880 litert_lm_loader.cc:157] patch_version: 0
+I0000 00:00:1772472516.475345   14880 litert_lm_loader.cc:208] section_index: 0
+I0000 00:00:1772472516.475355   14880 litert_lm_loader.cc:209] section_data_type: LlmMetadataProto
+I0000 00:00:1772472516.475365   14880 litert_lm_loader.cc:211] section_begin_offset: 16384
+I0000 00:00:1772472516.475375   14880 litert_lm_loader.cc:212] section_end_offset: 16537
+I0000 00:00:1772472516.475385   14880 litert_lm_loader.cc:208] section_index: 1
+I0000 00:00:1772472516.475395   14880 litert_lm_loader.cc:209] section_data_type: SP_Tokenizer
+I0000 00:00:1772472516.475405   14880 litert_lm_loader.cc:211] section_begin_offset: 32768
+I0000 00:00:1772472516.475415   14880 litert_lm_loader.cc:212] section_end_offset: 2680412
+I0000 00:00:1772472516.475427   14880 litert_lm_loader.cc:189] model_type: tf_lite_embedder
+I0000 00:00:1772472516.475437   14880 litert_lm_loader.cc:208] section_index: 2
+I0000 00:00:1772472516.475448   14880 litert_lm_loader.cc:209] section_data_type: TFLiteModel
+I0000 00:00:1772472516.475458   14880 litert_lm_loader.cc:211] section_begin_offset: 2686976
+I0000 00:00:1772472516.475468   14880 litert_lm_loader.cc:212] section_end_offset: 140647208
+I0000 00:00:1772472516.475479   14880 litert_lm_loader.cc:189] model_type: tf_lite_prefill_decode
+I0000 00:00:1772472516.475489   14880 litert_lm_loader.cc:208] section_index: 3
+I0000 00:00:1772472516.475499   14880 litert_lm_loader.cc:209] section_data_type: TFLiteModel
+I0000 00:00:1772472516.475510   14880 litert_lm_loader.cc:211] section_begin_offset: 140656640
+I0000 00:00:1772472516.475519   14880 litert_lm_loader.cc:212] section_end_offset: 650900240
+I0000 00:00:1772472516.475529   14880 litert_lm_loader.cc:189] model_type: tf_lite_vision_encoder
+I0000 00:00:1772472516.475539   14880 litert_lm_loader.cc:208] section_index: 4
+I0000 00:00:1772472516.475549   14880 litert_lm_loader.cc:209] section_data_type: TFLiteModel
+I0000 00:00:1772472516.475558   14880 litert_lm_loader.cc:211] section_begin_offset: 650903552
+I0000 00:00:1772472516.475568   14880 litert_lm_loader.cc:212] section_end_offset: 1142107248
+I0000 00:00:1772472516.475578   14880 litert_lm_loader.cc:189] model_type: tf_lite_vision_adapter
+I0000 00:00:1772472516.475588   14880 litert_lm_loader.cc:208] section_index: 5
+I0000 00:00:1772472516.475598   14880 litert_lm_loader.cc:209] section_data_type: TFLiteModel
+I0000 00:00:1772472516.475608   14880 litert_lm_loader.cc:211] section_begin_offset: 1142112256
+I0000 00:00:1772472516.475617   14880 litert_lm_loader.cc:212] section_end_offset: 1156342768
+I0000 00:00:1772472516.475636   14880 model_resources_litert_lm.cc:67] model_type: TF_LITE_VISION_ENCODER
+I0000 00:00:1772472516.475646   14880 model_resources_litert_lm.cc:68] litert model size: 491203696
+I0000 00:00:1772472516.477750   14880 model_resources_litert_lm.cc:67] model_type: TF_LITE_VISION_ADAPTER
+I0000 00:00:1772472516.477781   14880 model_resources_litert_lm.cc:68] litert model size: 14230512
+I0000 00:00:1772472516.477820   14880 vision_litert_compiled_model_executor.cc:75] vision_encoder use cache path: /data/local/tmp/vlm_phase1/FastVLM-0.5B.litertlm.vision_encoder.xnnpack_cache
+INFO: [compiled_model.cc:650] Flatbuffer model initialized directly from incoming litert model.
+VERBOSE: XNNPack weight cache loaded from '/data/local/tmp/vlm_phase1/FastVLM-0.5B.litertlm.vision_encoder.xnnpack_cache'.
+VERBOSE: Replacing 563 out of 563 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 0.
+I0000 00:00:1772472516.539450   14880 vision_litert_compiled_model_executor.cc:75] vision_adapter use cache path: /data/local/tmp/vlm_phase1/FastVLM-0.5B.litertlm.vision_adapter.xnnpack_cache
+INFO: [compiled_model.cc:650] Flatbuffer model initialized directly from incoming litert model.
+VERBOSE: XNNPack weight cache loaded from '/data/local/tmp/vlm_phase1/FastVLM-0.5B.litertlm.vision_adapter.xnnpack_cache'.
+VERBOSE: Replacing 3 out of 3 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 0.
+I0000 00:00:1772472516.545857   14880 threadpool.cc:41] ThreadPool 'engine': Running up to 1 threads.
+I0000 00:00:1772472516.545881   14880 litert_lm_lib.cc:719] Vision executor properties: num_tokens_per_image: 256
+
+I0000 00:00:1772472516.545923   14880 litert_lm_lib.cc:769] Creating conversation
+W0000 00:00:1772472516.546202   14880 conversation.cc:168] Detected mismatch between metadata jinja markers and prompt_templates markers. Rebuilding jinja from prompt_templates using generic marker-compatible template.
+INFO: [environment.cc:30] Creating LiteRT environment with options
+WARNING: [auto_registration.cc:164] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorInvalidArgument.
+INFO: [auto_registration.cc:243] Loading GPU accelerator(libLiteRtGpuAccelerator.so).
+INFO: [accelerator_registry.cc:52] RegisterAccelerator: ptr=0xb4000076e9e9c720, name=LiteRT GPU
+INFO: [auto_registration.cc:251] Dynamically loaded GPU accelerator(libLiteRtGpuAccelerator.so) registered.
+INFO: [accelerator_registry.cc:52] RegisterAccelerator: ptr=0xb4000076e9e9b990, name=CpuAccelerator
+INFO: [auto_registration.cc:283] CPU accelerator registered.
+INFO: [compiled_model.cc:650] Flatbuffer model initialized directly from incoming litert model.
+VERBOSE: Replacing 1 out of 4 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 2 partitions for subgraph 0.
+I0000 00:00:1772472516.547631   14880 model_data_processor_factory.cc:240] Creating Gemma3DataProcessor
+I0000 00:00:1772472516.547661   14880 litert_lm_lib.cc:787] Running single-turn conversation
+I0000 00:00:1772472516.556552   14880 session_basic.cc:777] RunPrefillAsync: 
+I0000 00:00:1772472516.556598   14880 session_basic.cc:779] <|im_start|>user
+Describe the image in one sentence. 
+
+⍨
+I0000 00:00:1772472516.556613   14880 session_basic.cc:779] [InputImage]
+I0000 00:00:1772472516.556625   14880 session_basic.cc:779] 
+
+
+I0000 00:00:1772472516.556637   14880 session_basic.cc:779] <|im_end|>
+<|im_start|>assistant
+
+I0000 00:00:1772472516.556765   14880 threadpool.cc:86] ThreadPool 'engine': Created a worker thread since all 0 worker threads are (supposed to be) busy.
+VERBOSE: Replacing 1386 out of 1441 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 49 partitions for subgraph 2.
+I0000 00:00:1772472520.612220   14891 session_basic.cc:838] RunPrefillAsync status: OK
+I0000 00:00:1772472520.612316   14891 session_basic.cc:1004] RunDecodeAsync
+A man sits on a bench, his hand to his mouth, lost in thought.
+INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb4000076e9e9b990, name=CpuAccelerator
+INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb4000076e9e9c720, name=LiteRT GPU
+I0000 00:00:1772472520.865142   14880 litert_lm_lib.cc:674] Peak system ram usage: 1585.83MB.
+I0000 00:00:1772472520.865189   14880 litert_lm_lib.cc:675] Memory usage: max resident set size/physical footprint = 1623.89 MB, total non-mmapped heap size = 1.84467e+13 MB, in-use heap size = 1.84467e+13 MB, private footprint = 1662.87 MB
+I0000 00:00:1772472520.865264   14880 litert_lm_lib.cc:677] Peak private footprint: 1585.83MB.
+I0000 00:00:1772472520.865282   14880 threadpool.cc:46] ThreadPool 'engine': Shutting down...
+I0000 00:00:1772472520.865349   14891 threadpool.cc:157] ThreadPool 'engine': Worker thread stopped.
+I0000 00:00:1772472520.865415   14880 threadpool.cc:65] ThreadPool 'engine': Shutdown complete.
+INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb4000076e9e96ec0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb4000076e9e969f0, name=LiteRT GPU
+INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb4000076e9e92af0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb4000076e9e83c80, name=LiteRT GPU
+HOST_REAL=4.65
+HOST_MAXRSS_KB=5088

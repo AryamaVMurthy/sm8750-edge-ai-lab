@@ -1,0 +1,332 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1772467981.772987    6146 litert_lm_lib.cc:137] Model path: /data/local/tmp/graphpilot_edge/tiny_garden.litertlm
+I0000 00:00:1772467981.773142    6146 litert_lm_lib.cc:151] Choose backend: gpu
+I0000 00:00:1772467981.773152    6146 litert_lm_lib.cc:286] executor_settings: backend: GPU
+backend_config:
+max_top_k: 1
+gpu_backend: webgpu
+external_tensor_mode: false
+
+max_tokens: 128
+activation_data_type: Not set
+max_num_images: 0
+lora_rank: 0
+cache_dir: 
+cache_file: Not set
+litert_dispatch_lib_dir: Not set
+litert_runtime_lib_dir: /data/local/tmp/litert_matrix_20260314/runtime_gpu_webgpu
+model_assets: model_path: /data/local/tmp/graphpilot_edge/tiny_garden.litertlm
+fake_weights_mode: FAKE_WEIGHTS_NONE
+
+advanced_settings: prefill_batch_sizes: []
+num_output_candidates: 1
+configure_magic_numbers: true
+verify_magic_numbers: false
+clear_kv_cache_before_prefill: true
+num_logits_to_print_after_decode: 4
+gpu_madvise_original_shared_tensors: true
+is_benchmark: false
+preferred_device_substr: 
+num_threads_to_upload: -1
+num_threads_to_compile: -1
+convert_weights_on_gpu: false
+wait_for_weights_conversion_complete_in_benchmark: true
+optimize_shader_compilation: true
+cache_compiled_shaders_only: false
+share_constant_tensors: false
+sampler_handles_input: false
+allow_src_quantized_fc_conv_ops: Not set
+
+
+I0000 00:00:1772467981.773164    6146 litert_lm_lib.cc:293] vision_executor_settings: not set
+I0000 00:00:1772467981.773167    6146 litert_lm_lib.cc:299] audio_executor_settings: not set
+I0000 00:00:1772467981.773170    6146 litert_lm_lib.cc:754] Creating engine
+I0000 00:00:1772467981.773187    6146 litert_lm_loader.cc:125] LitertLmLoader::Initialize
+I0000 00:00:1772467981.775193    6146 litert_lm_loader.cc:148] mmap_status is ok
+I0000 00:00:1772467981.775996    6146 litert_lm_loader.cc:154] status: OK
+I0000 00:00:1772467981.776019    6146 litert_lm_loader.cc:155] major_version: 1
+I0000 00:00:1772467981.776024    6146 litert_lm_loader.cc:156] minor_version: 5
+I0000 00:00:1772467981.776029    6146 litert_lm_loader.cc:157] patch_version: 0
+I0000 00:00:1772467981.776034    6146 litert_lm_loader.cc:208] section_index: 0
+I0000 00:00:1772467981.776037    6146 litert_lm_loader.cc:209] section_data_type: LlmMetadataProto
+I0000 00:00:1772467981.776040    6146 litert_lm_loader.cc:211] section_begin_offset: 16384
+I0000 00:00:1772467981.776043    6146 litert_lm_loader.cc:212] section_end_offset: 16446
+I0000 00:00:1772467981.776047    6146 litert_lm_loader.cc:189] model_type: tf_lite_prefill_decode
+I0000 00:00:1772467981.776051    6146 litert_lm_loader.cc:208] section_index: 1
+I0000 00:00:1772467981.776054    6146 litert_lm_loader.cc:209] section_data_type: TFLiteModel
+I0000 00:00:1772467981.776058    6146 litert_lm_loader.cc:211] section_begin_offset: 32768
+I0000 00:00:1772467981.776061    6146 litert_lm_loader.cc:212] section_end_offset: 283736608
+I0000 00:00:1772467981.776065    6146 litert_lm_loader.cc:208] section_index: 2
+I0000 00:00:1772467981.776069    6146 litert_lm_loader.cc:209] section_data_type: SP_Tokenizer
+I0000 00:00:1772467981.776073    6146 litert_lm_loader.cc:211] section_begin_offset: 283738112
+I0000 00:00:1772467981.776077    6146 litert_lm_loader.cc:212] section_end_offset: 288427256
+W0000 00:00:1772467981.837330    6146 litert_lm_loader.h:143] TFLite model type: TF_LITE_PREFILL_DECODE not found for backend constraints. Skipping.
+W0000 00:00:1772467981.837389    6146 litert_lm_loader.h:143] TFLite model type: TF_LITE_VISION_ENCODER not found for backend constraints. Skipping.
+W0000 00:00:1772467981.837393    6146 litert_lm_loader.h:143] TFLite model type: TF_LITE_AUDIO_ENCODER_HW not found for backend constraints. Skipping.
+I0000 00:00:1772467981.837444    6146 engine_settings.cc:98] The Main backend constraint is not set.
+I0000 00:00:1772467981.837450    6146 engine_settings.cc:297] The validated engine settings: EngineSettings: 
+  MainExecutorSettings: backend: GPU
+backend_config:
+max_top_k: 1
+gpu_backend: webgpu
+external_tensor_mode: false
+
+max_tokens: 128
+activation_data_type: Not set
+max_num_images: 0
+lora_rank: 0
+cache_dir: 
+cache_file: Not set
+litert_dispatch_lib_dir: Not set
+litert_runtime_lib_dir: /data/local/tmp/litert_matrix_20260314/runtime_gpu_webgpu
+model_assets: model_path: /data/local/tmp/graphpilot_edge/tiny_garden.litertlm
+fake_weights_mode: FAKE_WEIGHTS_NONE
+
+advanced_settings: prefill_batch_sizes: [7]
+num_output_candidates: 1
+configure_magic_numbers: true
+verify_magic_numbers: false
+clear_kv_cache_before_prefill: true
+num_logits_to_print_after_decode: 4
+gpu_madvise_original_shared_tensors: true
+is_benchmark: false
+preferred_device_substr: 
+num_threads_to_upload: -1
+num_threads_to_compile: -1
+convert_weights_on_gpu: false
+wait_for_weights_conversion_complete_in_benchmark: true
+optimize_shader_compilation: true
+cache_compiled_shaders_only: false
+share_constant_tensors: false
+sampler_handles_input: false
+allow_src_quantized_fc_conv_ops: true
+
+  LlmMetadata: goo.gle/debugstr   
+start_token {
+  token_ids {
+    ids: 2
+  }
+}
+stop_tokens {
+  token_ids {
+    ids: 106
+  }
+}
+stop_tokens {
+  token_ids {
+    ids: 50
+  }
+}
+sampler_params {
+  type: TOP_P
+  k: 1
+  p: 0.95
+  temperature: 1
+  seed: 0
+}
+max_num_tokens: 1024
+llm_model_type {
+  function_gemma {
+    constraint_mode: CONSTRAINT_MODE_FUNCTION_CALL_ONLY
+  }
+}
+jinja_prompt_template: "{{ bos_token }}\n{%- set ns = namespace(prev_message_type=None) -%}\n{#- Tool Declarations -#}\n{%- set loop_messages = messages -%}\n{%- if tools or messages[0][\'role\'] == \'system\' -%}\n    {{- \'<start_of_turn>developer\\n\' -}}\n    {%- if messages[0][\'role\'] == \'system\' -%}\n        {%- if messages[0][\'content\'] is string -%}\n            {{- messages[0][\'content\'] | trim -}}\n        {%- else -%}\n            {%- for item in messages[0][\'content\'] -%}\n                {%- if item[\'type\'] == \'text\' -%}\n                    {{- item[\'text\'] | trim -}}\n                {%- endif -%}\n            {%- endfor -%}\n        {%- endif -%}\n        {%- set loop_messages = messages[1:] -%}\n        {%- if tools -%}\n            {{- \'\\n\\n\' -}}\n        {%- endif -%}\n    {%- endif -%}\n    {%- for tool in tools %}\n        {{- \'<start_function_declaration>\' -}}\n        {{- tool | trim }}\n        {{- \'<end_function_declaration>\' -}}\n    {%- endfor %}\n    {{- \'<end_of_turn>\\n\'}}\n{%- endif %}\n{#- Loop through messages. -#}\n{%- for message in loop_messages -%}\n    {%- if (message[\'role\'] == \'assistant\') -%}\n        {#- Rename \"assistant\" to \"model\". -#}\n        {%- set role = \"model\" -%}\n    {%- else -%}\n        {%- set role = message[\'role\'] -%}\n    {%- endif -%}\n    {%- if role != \'tool\' -%}\n        {%- if ns.prev_message_type == \'tool_call\' -%}\n            {{ raise_exception(\"Tool call must be followed by a tool response.\") }}\n        {%- endif -%}\n        {%- if ns.prev_message_type != \'tool_response\' -%}\n            {{- \'<start_of_turn>\' + role + \'\\n\'}}\n        {%- endif -%}\n        {%- set ns.prev_message_type = None -%}\n        {%- if \'content\' in message -%}\n            {%- if message[\'content\'] is string -%}\n                {{ message[\'content\'] | trim }}\n            {%- elif message[\'content\'] is iterable -%}\n                {%- for item in message[\'content\'] -%}\n                    {%- if item[\'type\'] == \'text\' -%}\n                        {{ item[\'text\'] | trim }}\n                    {%- endif -%}\n                {%- endfor -%}\n            {%- else -%}\n                {{ raise_exception(\"Invalid content type\") }}\n            {%- endif -%}\n            {%- set ns.prev_message_type = \'content\' -%}\n        {%- endif -%}\n        {%- if \'tool_calls\' in message and message[\'tool_calls\'] and message[\'tool_calls\'] is iterable -%}\n            {#- Tool Calls -#}\n            {%- for tool_call in message[\'tool_calls\'] -%}\n                {%- if \'function\' in tool_call -%}\n                    {%- set tool_call = tool_call[\'function\'] -%}\n                {%- endif -%}\n                {{-  \'<start_function_call>call:\' + tool_call[\'name\'] + \'{\' -}}\n                {%- if \'arguments\' in tool_call -%}\n                    {%- for key in tool_call[\'arguments\'] -%}\n                        {{- key + \':\' + tool_call[\'arguments\'][key] -}}\n                        {% if not loop.last %}\n                            {{- \',\' -}}\n                        {% endif %}\n                    {%- endfor %}\n                {%- endif -%}\n                {{- \'}\' + \'<end_function_call>\' -}}\n            {%- endfor -%}\n            {%- if loop.last -%}\n                {{ \'<start_function_response>\' }}\n            {%- endif -%}\n            {%- set ns.prev_message_type = \'tool_call\' -%}\n        {%- endif -%}\n    {%- else -%}\n        {#- Tool Responses -#}\n        {%- if \'content\' in message -%}\n            {%- if message[\'content\'] is string -%}\n                {{- \'<start_function_response>response:\' -}}\n                {{ message[\'content\'] | trim }}\n                {{- \'<end_function_response>\' -}}\n            {%- elif message[\'content\'] is iterable -%}\n                {%- for item in message[\'content\'] -%}\n                    {%- if item[\'type\'] == \'text\' -%}\n                        {{ \'<start_function_response>response:\' + item[\'text\'] + \'<end_function_response>\' }}\n                    {%- else -%}\n                        {{ raise_exception(\"Invalid content type for tool response.\") }}\n                    {%- endif -%}\n                {%- endfor -%}\n            {%- else -%}\n                {{ raise_exception(\"Invalid content type\") }}\n            {%- endif -%}\n        {%- endif -%}\n        {%- set ns.prev_message_type = \'tool_response\' -%}\n    {%- endif -%}\n    {%- if ns.prev_message_type not in [\'tool_call\', \'tool_response\'] -%}\n        {{ \'<end_of_turn>\\n\' }}\n    {%- endif -%}\n{%- endfor -%}\n{%- if add_generation_prompt -%}\n    {%- if ns.prev_message_type == \'tool_call\' -%}\n        {{- \'<start_function_response>\' -}}\n    {%- elif ns.prev_message_type != \'tool_response\' -%}\n        {{- \'<start_of_turn>model\\n\' -}}\n    {%- endif -%}\n{%- endif -%}"
+  BenchmarkParams: Not set
+  VisionExecutorSettings: Not set
+  AudioExecutorSettings: Not set
+
+I0000 00:00:1772467981.838242    6146 model_resources_litert_lm.cc:67] model_type: TF_LITE_PREFILL_DECODE
+I0000 00:00:1772467981.838257    6146 model_resources_litert_lm.cc:68] litert model size: 283703840
+I0000 00:00:1772467981.996947    6146 engine_impl.cc:102] Setting runtime library path from main_executor_settings: /data/local/tmp/litert_matrix_20260314/runtime_gpu_webgpu
+INFO: [environment.cc:30] Creating LiteRT environment with options
+WARNING: [auto_registration.cc:164] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorInvalidArgument.
+INFO: [auto_registration.cc:243] Loading GPU accelerator(/data/local/tmp/litert_matrix_20260314/runtime_gpu_webgpu/libLiteRtGpuAccelerator.so).
+INFO: [auto_registration.cc:243] Loading GPU accelerator(/data/local/tmp/litert_matrix_20260314/runtime_gpu_webgpu/libLiteRtClGlAccelerator.so).
+INFO: [auto_registration.cc:243] Loading GPU accelerator(/data/local/tmp/litert_matrix_20260314/runtime_gpu_webgpu/libLiteRtOpenClAccelerator.so).
+INFO: [auto_registration.cc:243] Loading GPU accelerator(/data/local/tmp/litert_matrix_20260314/runtime_gpu_webgpu/libLiteRtWebGpuAccelerator.so).
+INFO: [accelerator_registry.cc:52] RegisterAccelerator: ptr=0xb400007d2d32cc20, name=GPU WebGPU
+INFO: [auto_registration.cc:251] Dynamically loaded GPU accelerator(libLiteRtWebGpuAccelerator.so) registered.
+INFO: [accelerator_registry.cc:52] RegisterAccelerator: ptr=0xb400007d2d32c670, name=CpuAccelerator
+INFO: [auto_registration.cc:283] CPU accelerator registered.
+I0000 00:00:1772467982.002674    6146 llm_litert_compiled_model_executor.cc:1826] Setting serialization dir: /data/local/tmp/graphpilot_edge
+INFO: [compiled_model.cc:650] Flatbuffer model initialized directly from incoming litert model.
+INFO: Initialized TensorFlow Lite runtime.
+I0000 00:00:1772467982.019201    6146 delegate_webgpu.cc:210] Create WebGPU environment with device substr: 
+I0000 00:00:1772467982.037706    6146 environment.cc:519] Found 1 adapters
+I0000 00:00:1772467982.037735    6146 environment.cc:532] adapter: Adreno (TM) 830, arch=adreno-8xx, vendor=qualcomm, backend=Vulkan, adapterType=Integrated GPU
+I0000 00:00:1772467982.037767    6146 environment.cc:554] Selected adapter: Adreno (TM) 830, arch=adreno-8xx, vendor=qualcomm, backend=Vulkan, adapterType=Integrated GPU
+I0000 00:00:1772467982.044088    6146 delegate_webgpu.cc:237] Created a WebGPU environment.
+INFO: [environment.cc:41] Adding options to the existing LiteRT environment
+INFO: Loaded OpenCL library with dlopen.
+INFO: [gpu_environment.cc:237] Created default OpenCL device.
+INFO: [gpu_environment.cc:312] Created default EGL environment.
+INFO: [gpu_environment.cc:328] Created default OpenGL-OpenCL shared context.
+INFO: [gpu_environment.cc:361] Created default OpenCL command queue.
+INFO: [gpu_environment.h:152] Created LiteRT GpuEnvironment.
+INFO: [environment.cc:41] Adding options to the existing LiteRT environment
+I0000 00:00:1772467982.086548    6146 delegate_webgpu.cc:612] # of threads to upload weights = 2
+I0000 00:00:1772467982.086618    6146 delegate_webgpu.cc:620] # of threads to compile kernels = 1
+VERBOSE: Replacing 868 out of 868 node(s) with delegate (LITERT_WEBGPU) node, yielding 1 partitions for subgraph 0.
+I0000 00:00:1772467982.371528    6146 delegate_kernel.cc:260] Total 72 external tensors are used for delegate inputs and outputs
+I0000 00:00:1772467982.371635    6146 delegate_kernel.cc:681] Initializing WebGPU-based API from serialized data.
+VERBOSE: Replacing 942 out of 942 node(s) with delegate (LITERT_WEBGPU) node, yielding 1 partitions for subgraph 1.
+I0000 00:00:1772467988.373470    6146 delegate_kernel.cc:260] Total 72 external tensors are used for delegate inputs and outputs
+I0000 00:00:1772467988.373552    6146 delegate_kernel.cc:681] Initializing WebGPU-based API from serialized data.
+VERBOSE: Replacing 942 out of 942 node(s) with delegate (LITERT_WEBGPU) node, yielding 1 partitions for subgraph 2.
+I0000 00:00:1772467991.617422    6146 delegate_kernel.cc:260] Total 72 external tensors are used for delegate inputs and outputs
+I0000 00:00:1772467991.617534    6146 delegate_kernel.cc:681] Initializing WebGPU-based API from serialized data.
+INFO: [environment.cc:30] Creating LiteRT environment with options
+WARNING: [auto_registration.cc:164] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorInvalidArgument.
+INFO: [auto_registration.cc:243] Loading GPU accelerator(libLiteRtGpuAccelerator.so).
+INFO: [accelerator_registry.cc:52] RegisterAccelerator: ptr=0xb400007d2d385920, name=LiteRT GPU
+INFO: [auto_registration.cc:251] Dynamically loaded GPU accelerator(libLiteRtGpuAccelerator.so) registered.
+INFO: [accelerator_registry.cc:52] RegisterAccelerator: ptr=0xb400007d2d33e650, name=CpuAccelerator
+INFO: [auto_registration.cc:283] CPU accelerator registered.
+W0000 00:00:1772467994.893022    6146 litert_lm_loader.cc:221] Section not found: 
+W0000 00:00:1772467994.893076    6146 litert_lm_loader.h:117] TFLite model for type: TF_LITE_END_OF_AUDIO not found. Skipping.
+I0000 00:00:1772467994.893089    6146 model_resources_litert_lm.cc:67] model_type: TF_LITE_END_OF_AUDIO
+I0000 00:00:1772467994.893100    6146 model_resources_litert_lm.cc:68] litert model size: 0
+W0000 00:00:1772467994.893115    6146 litert_lm_loader.cc:221] Section not found: 
+W0000 00:00:1772467994.893127    6146 litert_lm_loader.h:117] TFLite model for type: TF_LITE_EMBEDDER not found. Skipping.
+I0000 00:00:1772467994.893139    6146 model_resources_litert_lm.cc:67] model_type: TF_LITE_EMBEDDER
+I0000 00:00:1772467994.893149    6146 model_resources_litert_lm.cc:68] litert model size: 0
+W0000 00:00:1772467994.893160    6146 litert_lm_loader.cc:221] Section not found: 
+W0000 00:00:1772467994.893171    6146 litert_lm_loader.h:117] TFLite model for type: TF_LITE_PER_LAYER_EMBEDDER not found. Skipping.
+I0000 00:00:1772467994.893181    6146 model_resources_litert_lm.cc:67] model_type: TF_LITE_PER_LAYER_EMBEDDER
+I0000 00:00:1772467994.893190    6146 model_resources_litert_lm.cc:68] litert model size: 0
+I0000 00:00:1772467994.893216    6146 threadpool.cc:41] ThreadPool 'engine': Running up to 1 threads.
+I0000 00:00:1772467994.893235    6146 litert_lm_lib.cc:811] Creating conversation
+W0000 00:00:1772467994.895776    6146 litert_lm_loader.cc:221] Section not found: 
+W0000 00:00:1772467994.895797    6146 litert_lm_loader.h:117] TFLite model for type: TF_LITE_EMBEDDER not found. Skipping.
+I0000 00:00:1772467994.895809    6146 model_resources_litert_lm.cc:67] model_type: TF_LITE_EMBEDDER
+I0000 00:00:1772467994.895820    6146 model_resources_litert_lm.cc:68] litert model size: 0
+I0000 00:00:1772467994.895836    6146 model_data_processor_factory.cc:253] Creating FunctionGemmaDataProcessor
+I0000 00:00:1772467994.895849    6146 litert_lm_lib.cc:829] Running single-turn conversation
+I0000 00:00:1772467994.896013    6146 session_basic.cc:777] RunPrefillAsync: 
+I0000 00:00:1772467994.896032    6146 session_basic.cc:779] <start_of_turn>user
+Reply exactly with OK.<end_of_turn>
+<start_of_turn>model
+
+I0000 00:00:1772467994.896127    6146 threadpool.cc:86] ThreadPool 'engine': Created a worker thread since all 0 worker threads are (supposed to be) busy.
+I0000 00:00:1772467994.924038    6192 session_basic.cc:838] RunPrefillAsync status: OK
+I0000 00:00:1772467994.924111    6192 session_basic.cc:1004] RunDecodeAsync
+<pad>I0000 00:00:1772467994.942862    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+I0000 00:00:1772467994.953500    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467994.965939    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467994.974957    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467994.987003    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467994.996212    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.006156    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.016278    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.025946    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.035500    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.044477    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.056599    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.065682    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.074661    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.083733    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.092691    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.102376    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.111495    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.123541    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.133217    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.142230    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.151368    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.160334    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.169295    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.178250    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.187190    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.196183    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.205192    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.214148    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.223120    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.232157    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.241095    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.250067    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.259008    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.267960    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.277208    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.286166    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.296067    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.305264    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.314271    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.326232    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.335298    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.345061    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.354068    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.363192    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.375225    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.384880    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.394162    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.406158    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.415475    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.425004    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.434050    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.443028    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.451964    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.460911    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.469992    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.478926    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.487814    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.496733    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.505640    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.517616    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.527305    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.536361    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.548383    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.558161    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.567281    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.579281    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.588386    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.597325    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.606299    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.615416    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.624417    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.633311    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.642226    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.651232    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.660279    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.669317    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.678493    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.687628    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.696720    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.705792    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.714770    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.723701    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.732646    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.741649    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.750606    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.759526    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.768451    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.777408    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.786373    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.796126    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.805129    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.814131    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.823096    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.832037    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.840967    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.849915    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.858834    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.867766    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.876991    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.885993    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.894892    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.903845    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.912806    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.922415    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.931478    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.941434    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.950666    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.960243    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.970238    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.979325    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467995.991307    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467996.000946    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>I0000 00:00:1772467996.010734    6192 llm_litert_compiled_model_executor.cc:271] Logits(size=262144): nan, nan, nan, nan ... nan, nan, nan, nan ... nan, nan, nan, nan
+<pad>
+F0000 00:00:1772467996.012412    6146 litert_lm_lib.cc:401] Expected output: OK was not found in response: <pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad>
+*** Check failure stack trace: ***
+Aborted 
+
+EXIT_CODE=134

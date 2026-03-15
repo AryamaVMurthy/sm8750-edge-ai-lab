@@ -1,0 +1,8 @@
+/system/bin/sh: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs: can't execute: Is a directory
+/system/bin/sh: /vendor/dsp/cdsp: inaccessible or not found
+/system/bin/sh: /vendor/lib/rfsa/adsp: can't execute: Is a directory
+/system/bin/sh: /vendor/lib64/rfsa/adsp: inaccessible or not found
+/system/bin/sh: /system/lib/rfsa/adsp: inaccessible or not found
+/system/bin/sh: /system_ext/lib/rfsa/adsp: inaccessible or not found
+/system/bin/sh: /system/vendor/lib/rfsa/adsp: can't execute: Is a directory
+/system/bin/sh: /dsp: inaccessible or not found

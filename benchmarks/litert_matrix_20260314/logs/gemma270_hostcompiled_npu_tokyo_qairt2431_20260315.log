@@ -1,0 +1,1007 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1772524073.330321   16168 litert_lm_lib.cc:137] Model path: /data/local/tmp/litert_matrix_20260314/models/gemma3-270m-it_q8_ekv1280_staticwi8ai16_sm8750_hostcompiled.litertlm
+I0000 00:00:1772524073.330484   16168 litert_lm_lib.cc:151] Choose backend: npu
+I0000 00:00:1772524073.330493   16168 litert_lm_lib.cc:286] executor_settings: backend: NPU
+backend_config:
+num_output_candidates: 1
+wait_for_weight_uploads: false
+num_decode_steps_per_sync: 1
+sequence_batch_size: 0
+supported_lora_ranks: vector of 0 elements: []
+max_top_k: 1
+enable_decode_logits: false
+enable_external_embeddings: false
+use_submodel: false
+
+max_tokens: 24
+activation_data_type: Not set
+max_num_images: 0
+lora_rank: 0
+cache_dir: 
+cache_file: Not set
+litert_dispatch_lib_dir: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs
+litert_runtime_lib_dir: Not set
+model_assets: model_path: /data/local/tmp/litert_matrix_20260314/models/gemma3-270m-it_q8_ekv1280_staticwi8ai16_sm8750_hostcompiled.litertlm
+fake_weights_mode: FAKE_WEIGHTS_NONE
+
+advanced_settings: Not set
+
+I0000 00:00:1772524073.330505   16168 litert_lm_lib.cc:293] vision_executor_settings: not set
+I0000 00:00:1772524073.330508   16168 litert_lm_lib.cc:299] audio_executor_settings: not set
+I0000 00:00:1772524073.330512   16168 litert_lm_lib.cc:754] Creating engine
+I0000 00:00:1772524073.330522   16168 litert_lm_loader.cc:125] LitertLmLoader::Initialize
+I0000 00:00:1772524073.330537   16168 litert_lm_loader.cc:148] mmap_status is ok
+I0000 00:00:1772524073.330544   16168 litert_lm_loader.cc:154] status: OK
+I0000 00:00:1772524073.330547   16168 litert_lm_loader.cc:155] major_version: 1
+I0000 00:00:1772524073.330550   16168 litert_lm_loader.cc:156] minor_version: 5
+I0000 00:00:1772524073.330553   16168 litert_lm_loader.cc:157] patch_version: 0
+I0000 00:00:1772524073.330558   16168 litert_lm_loader.cc:208] section_index: 0
+I0000 00:00:1772524073.330561   16168 litert_lm_loader.cc:209] section_data_type: LlmMetadataProto
+I0000 00:00:1772524073.330564   16168 litert_lm_loader.cc:211] section_begin_offset: 16384
+I0000 00:00:1772524073.330567   16168 litert_lm_loader.cc:212] section_end_offset: 17940
+I0000 00:00:1772524073.330570   16168 litert_lm_loader.cc:208] section_index: 1
+I0000 00:00:1772524073.330573   16168 litert_lm_loader.cc:209] section_data_type: SP_Tokenizer
+I0000 00:00:1772524073.330577   16168 litert_lm_loader.cc:211] section_begin_offset: 32768
+I0000 00:00:1772524073.330580   16168 litert_lm_loader.cc:212] section_end_offset: 4721842
+I0000 00:00:1772524073.330583   16168 litert_lm_loader.cc:189] model_type: tf_lite_prefill_decode
+I0000 00:00:1772524073.330587   16168 litert_lm_loader.cc:208] section_index: 2
+I0000 00:00:1772524073.330590   16168 litert_lm_loader.cc:209] section_data_type: TFLiteModel
+I0000 00:00:1772524073.330593   16168 litert_lm_loader.cc:211] section_begin_offset: 4734976
+I0000 00:00:1772524073.330596   16168 litert_lm_loader.cc:212] section_end_offset: 563734592
+W0000 00:00:1772524073.381968   16168 litert_lm_loader.h:143] TFLite model type: TF_LITE_PREFILL_DECODE not found for backend constraints. Skipping.
+W0000 00:00:1772524073.382008   16168 litert_lm_loader.h:143] TFLite model type: TF_LITE_VISION_ENCODER not found for backend constraints. Skipping.
+W0000 00:00:1772524073.382011   16168 litert_lm_loader.h:143] TFLite model type: TF_LITE_AUDIO_ENCODER_HW not found for backend constraints. Skipping.
+I0000 00:00:1772524073.382055   16168 engine_settings.cc:98] The Main backend constraint is not set.
+I0000 00:00:1772524073.382067   16168 engine_settings.cc:297] The validated engine settings: EngineSettings: 
+  MainExecutorSettings: backend: NPU
+backend_config:
+num_output_candidates: 1
+wait_for_weight_uploads: false
+num_decode_steps_per_sync: 1
+sequence_batch_size: 0
+supported_lora_ranks: vector of 0 elements: []
+max_top_k: 1
+enable_decode_logits: false
+enable_external_embeddings: false
+use_submodel: false
+
+max_tokens: 24
+activation_data_type: Not set
+max_num_images: 0
+lora_rank: 0
+cache_dir: 
+cache_file: Not set
+litert_dispatch_lib_dir: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs
+litert_runtime_lib_dir: Not set
+model_assets: model_path: /data/local/tmp/litert_matrix_20260314/models/gemma3-270m-it_q8_ekv1280_staticwi8ai16_sm8750_hostcompiled.litertlm
+fake_weights_mode: FAKE_WEIGHTS_NONE
+
+advanced_settings: prefill_batch_sizes: [14]
+num_output_candidates: 1
+configure_magic_numbers: true
+verify_magic_numbers: false
+clear_kv_cache_before_prefill: true
+num_logits_to_print_after_decode: 0
+gpu_madvise_original_shared_tensors: true
+is_benchmark: false
+preferred_device_substr: 
+num_threads_to_upload: -1
+num_threads_to_compile: -1
+convert_weights_on_gpu: true
+wait_for_weights_conversion_complete_in_benchmark: true
+optimize_shader_compilation: true
+cache_compiled_shaders_only: false
+share_constant_tensors: true
+sampler_handles_input: true
+allow_src_quantized_fc_conv_ops: true
+
+  LlmMetadata: goo.gle/debugstr    
+start_token {
+  token_ids {
+    ids: 2
+  }
+}
+stop_tokens {
+  token_ids {
+    ids: 1
+  }
+}
+sampler_params {
+}
+max_num_tokens: 1280
+llm_model_type {
+  gemma3 {
+  }
+}
+jinja_prompt_template: "{{ bos_token }}\n{%- if messages[0][\'role\'] == \'system\' -%}\n    {%- if messages[0][\'content\'] is string -%}\n        {%- set first_user_prefix = messages[0][\'content\'] + \'\n\n\' -%}\n    {%- else -%}\n        {%- set first_user_prefix = messages[0][\'content\'][0][\'text\'] + \'\n\n\' -%}\n    {%- endif -%}\n    {%- set loop_messages = messages[1:] -%}\n{%- else -%}\n    {%- set first_user_prefix = \"\" -%}\n    {%- set loop_messages = messages -%}\n{%- endif -%}\n{%- for message in loop_messages -%}\n    {%- if (message[\'role\'] == \'user\') != (loop.index0 % 2 == 0) -%}\n        {{ raise_exception(\"Conversation roles must alternate user/assistant/user/assistant/...\") }}\n    {%- endif -%}\n    {%- if (message[\'role\'] == \'assistant\') -%}\n        {%- set role = \"model\" -%}\n    {%- else -%}\n        {%- set role = message[\'role\'] -%}\n    {%- endif -%}\n    {{ \'<start_of_turn>\' + role + \'\n\' + (first_user_prefix if loop.first else \"\") }}\n    {%- if message[\'content\'] is string -%}\n        {{ message[\'content\'] | trim }}\n    {%- elif message[\'content\'] is iterable -%}\n        {%- for item in message[\'content\'] -%}\n            {%- if item[\'type\'] == \'image\' -%}\n                {{ \'<start_of_image>\' }}\n            {%- elif item[\'type\'] == \'text\' -%}\n                {{ item[\'text\'] | trim }}\n            {%- endif -%}\n        {%- endfor -%}\n    {%- else -%}\n        {{ raise_exception(\"Invalid content type\") }}\n    {%- endif -%}\n    {{ \'<end_of_turn>\n\' }}\n{%- endfor -%}\n{%- if add_generation_prompt -%}\n    {{\'<start_of_turn>model\n\'}}\n{%- endif -%}\n"
+  BenchmarkParams: Not set
+  VisionExecutorSettings: Not set
+  AudioExecutorSettings: Not set
+
+I0000 00:00:1772524073.382700   16168 engine_impl.cc:83] Setting dispatch library path from main_executor_settings: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs
+I0000 00:00:1772524073.382705   16168 engine_impl.cc:85] Setting compiler plugin path from main_executor_settings: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs
+INFO: [environment.cc:30] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:52] RegisterAccelerator: ptr=0xb400007658e83830, name=NpuAccelerator
+INFO: [auto_registration.cc:160] NPU accelerator registered.
+INFO: [auto_registration.cc:243] Loading GPU accelerator(libLiteRtGpuAccelerator.so).
+INFO: [auto_registration.cc:243] Loading GPU accelerator(libLiteRtClGlAccelerator.so).
+INFO: [auto_registration.cc:243] Loading GPU accelerator(libLiteRtOpenClAccelerator.so).
+INFO: [auto_registration.cc:243] Loading GPU accelerator(libLiteRtWebGpuAccelerator.so).
+INFO: [auto_registration.cc:243] Loading GPU accelerator(libLiteRtVulkanAccelerator.so).
+WARNING: [auto_registration.cc:272] GPU accelerator could not be loaded and registered.
+INFO: [accelerator_registry.cc:52] RegisterAccelerator: ptr=0xb400007658e83b40, name=CpuAccelerator
+INFO: [auto_registration.cc:283] CPU accelerator registered.
+I0000 00:00:1772524073.383880   16168 model_resources_litert_lm.cc:67] model_type: TF_LITE_PREFILL_DECODE
+I0000 00:00:1772524073.383891   16168 model_resources_litert_lm.cc:68] litert model size: 558999616
+W0000 00:00:1772524073.384807   16168 llm_litert_compiled_model_executor_factory.cc:183] Using generic static NPU executor path because the model lacks Qualcomm NPU-exported signatures. fallback_reason=missing_prefill_128_signature
+WARNING: [compiled_model.cc:636] Compiler plugin path is provided in the environment, but the model is pre-compiled. Plugins won't be applied.
+INFO: [compiled_model.cc:650] Flatbuffer model initialized directly from incoming litert model.
+INFO: Initialized TensorFlow Lite runtime.
+INFO: [litert_dispatch.cc:185] Loading shared library: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtDispatch_Qualcomm.so
+INFO: [litert_dispatch.cc:133] Loaded LiteRT runtime with RTLD_GLOBAL: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRt.so
+INFO: [litert_dispatch.cc:160] Promoted caller library to RTLD_GLOBAL: /data/local/tmp/litert_matrix_20260314/bin/litert_lm_advanced_main
+INFO: [litert_dispatch.cc:210] Dispatch shared library loaded successfully.
+INFO: [litert_dispatch.cc:229] LiteRtDispatchGetApi succeeded.
+INFO: [common.h:133] 
+::qnn::Options:
+LogLevel: 3
+BackendType: 2
+Profiling: 0
+UseHtpPreference: false
+UseQint16AsQuint16: false
+EnableWeightSharing: false
+UseConvHMX: true
+UseFoldReLU: true
+HtpPerformanceMode: 2
+DspPerformanceMode: 0
+DumpTensorIds: 
+IrJsonDir: 
+DlcDir: 
+VtcmSize: 0
+HvxThread: 0
+OptimizationLevel: 2
+GraphPriority: 0
+SaverOutputDir: 
+
+INFO: [qnn_manager.cc:420] Adding shared library dir to path: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs
+INFO: [dynamic_loading.cc:132] dir already in LD_LIBRARY_PATH
+INFO: [qnn_manager.cc:404] Using absolute QNN library path: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libQnnSystem.so
+INFO: [qnn_manager.cc:404] Using absolute QNN library path: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libQnnHtp.so
+INFO: [qnn_manager.cc:125] Loading qnn shared library from "/data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libQnnHtp.so"
+INFO: [qnn_manager.cc:134] Loaded qnn shared library
+INFO: [Qnn] Initializing QNN backend for SoC model: SM8750
+INFO: [Qnn] QNN signedPdSupport override: 0
+INFO: [Qnn] Set HTP performance mode: 2
+VERBOSE: Replacing 38 out of 75 node(s) with delegate (DispatchDelegate) node, yielding 75 partitions for subgraph 0.
+INFO: [context_binary_info.cc:227] Context binary SDK version matches current SDK: 2.43.1
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_0
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_41
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_45
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_49
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_53
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_57
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_61
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_65
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_69
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_73
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_77
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_81
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_85
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_89
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_93
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_97
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_101
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_105
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_108
+INFO: [context_binary_info.cc:227] Context binary SDK version matches current SDK: 2.43.1
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_1
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_2
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_3
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_4
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_5
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_6
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_7
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_8
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_9
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_10
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_11
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_12
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_13
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_14
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_15
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_16
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_17
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_18
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_19
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_20
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_21
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_22
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_23
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_24
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_25
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_26
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_27
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_28
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_29
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_30
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_31
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_32
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_33
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_34
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_35
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_36
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_37
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_39
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_40
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_43
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_44
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_47
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_48
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_51
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_52
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_55
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_56
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_59
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_60
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_63
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_64
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_67
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_68
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_71
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_72
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_75
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_76
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_79
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_80
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_83
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_84
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_87
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_88
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_91
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_92
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_95
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_96
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_99
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_100
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_103
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_104
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_107
+     0.0ms [  INFO ]  QnnDsp <I> QnnLog_create started.
+     0.0ms [WARNING]  QnnDsp <W> Initializing HtpProvider
+     0.0ms [  INFO ]  QnnDsp <I> exit with 0
+     0.0ms [  INFO ]  QnnDsp <I> exit with 0
+     0.0ms [  INFO ]  QnnDsp <I> QnnLog_create exit.
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_create started. backend = 0xc6895ca8
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_create done successfully. backend = 0xc6895ca8
+     0.0ms [  INFO ]  QnnDsp <I> QnnDevice_create started
+     0.0ms [  INFO ]  QnnDsp <I> First connection to QNN stub established!
+     0.0ms [  INFO ]  QnnDsp <I> QnnDevice_create done. device = 0x1. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> htpPerfInfrastructureCreatePowerConfigId started for deviceId: 0, coreId: 0
+
+     0.0ms [  INFO ]  QnnDsp <I> htpPerfInfrastructureCreatePowerConfigId done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> htpPerfInfrastructureSetPowerConfig started for powerConfigId: 771235280
+
+     0.0ms [  INFO ]  QnnDsp <I> htpPerfInfrastructureSetPowerConfig done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> htpPerfInfrastructureSetPowerConfig started for powerConfigId: 771235280
+
+     0.0ms [  INFO ]  QnnDsp <I> htpPerfInfrastructureSetPowerConfig done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnContext_createFromBinary started. backend = 0x1, device = 0x1
+     0.0ms [WARNING]  QnnDsp <W> m_CFBCallbackInfoObj is not initialized, return emptyList
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_0 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_41 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_45 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_49 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_53 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_57 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_61 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_65 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_69 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_73 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_77 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_81 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_85 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_89 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_93 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_97 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_101 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_105 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_108 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> Number of existing contexts: 1, graphs: 19
+     0.0ms [  INFO ]  QnnDsp <I> QnnContext_createFromBinary done successfully. context = 0x1
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_retrieve started. context = 0x1
+     0.0ms [  INFO ]  QnnDsp <I> Number of existing contexts: 1, graphs: 19
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_retrieve done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnContext_createFromBinary started. backend = 0x1, device = 0x1
+     0.0ms [WARNING]  QnnDsp <W> m_CFBCallbackInfoObj is not initialized, return emptyList
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_1 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_2 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_3 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_4 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_5 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_6 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_7 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_8 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_9 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_10 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_11 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_12 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_13 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_14 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_15 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_16 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_17 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_18 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_19 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_20 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_21 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_22 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_23 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_24 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_25 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_26 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_27 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_28 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_29 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_30 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_31 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_32 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_33 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_34 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_35 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_36 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_37 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_39 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_40 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_43 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_44 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_47 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_48 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_51 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_52 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_55 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_56 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_59 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_60 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_63 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_64 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_67 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_68 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_71 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_72 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_75 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_76 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_79 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_80 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_83 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_84 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_87 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_88 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_91 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_92 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_95 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_96 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_99 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_100 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_103 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_104 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_107 is loaded 1
+     0.0ms INFO: [context_binary_info.cc:227] Context binary SDK version matches current SDK: 2.43.1
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_1
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_2
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_3
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_4
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_5
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_6
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_7
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_8
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_9
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_10
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_11
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_12
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_13
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_14
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_15
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_16
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_17
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_18
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_19
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_20
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_21
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_22
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_23
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_24
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_25
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_26
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_27
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_28
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_29
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_30
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_31
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_32
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_33
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_34
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_35
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_36
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_37
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_39
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_40
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_43
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_44
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_47
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_48
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_51
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_52
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_55
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_56
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_59
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_60
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_63
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_64
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_67
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_68
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_71
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_72
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_75
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_76
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_79
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_80
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_83
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_84
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_87
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_88
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_91
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_92
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_95
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_96
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_99
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_100
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_103
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_104
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_107
+[  INFO ]  QnnDsp <I> Number of existing contexts: 2, graphs: 91
+     0.0ms [  INFO ]  QnnDsp <I> QnnContext_createFromBinary done successfully. context = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_retrieve started. context = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> Number of existing contexts: 2, graphs: 91
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_retrieve done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnContext_createFromBinary started. backend = 0x1, device = 0x1
+     0.0ms [WARNING]  QnnDsp <W> m_CFBCallbackInfoObj is not initialized, return emptyList
+     0.0ms [ ERROR ]  QnnDsp <E> Error from rpc transport res[0]:8003
+     0.0ms [ ERROR ]  QnnDsp <E> Failed to map buffer of size 2097152
+     0.0ms [ ERROR ]  QnnDsp <E> Failed to map weights buffer to device!
+     0.0ms [ ERROR ]  QnnDsp <E> Could not allocate persistent weights buffer!
+     0.0ms [ ERROR ]  QnnDsp <E> Failed to initialize graph memory
+     0.0ms [ ERROR ]  QnnDsp <E> Failed to initialize graph with id 296 context 3 deviceId 0 coreId 0 pdId 0 with err 1002
+     0.0ms [ ERROR ]  QnnDsp <E> Context create from binary failed for deviceId 0 coreId 0 pdId 0 for context 3, err 1002
+     0.0ms [WARNING]  QnnDsp <W> m_CFBCallbackInfoObj is not initialized, return emptyList
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 92
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 93
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 94
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 95
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 96
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 97
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 98
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 99
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 100
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 101
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 102
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 103
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 104
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 105
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 106
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 107
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 108
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 109
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 110
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 111
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 112
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 113
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 114
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 115
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 116
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 117
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 118
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 119
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 120
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 121
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 122
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 123
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 124
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 125
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 126
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 127
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 128
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 129
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 130
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 131
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 132
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 133
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 134
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 135
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 136
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 137
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 138
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 139
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 140
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 141
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 142
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 143
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 144
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 145
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 146
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 147
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 148
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 149
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 150
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 151
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 152
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 153
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 154
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 155
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 156
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 157
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 158
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 159
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 160
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 161
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 162
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 163
+     0.0ms [ ERROR ]  QnnDsp <E> Context 3 failed on pd 0
+     0.0ms [  INFO ]  QnnDsp <I> updatePerfInfraConfigs started for deviceId: 0, coreId: 0
+     0.0ms [  INFO ]  QnnDsp <I> updatePerfInfraConfigs done. status 0x0
+     0.0ms [ ERROR ]  QnnDsp <E> Skel failed to process context binary.
+     0.0ms [ ERROR ]  QnnDsp <E> Context create from binary failed for deviceId 0 coreId 0 pdId 2 for context 3, err 5005
+     0.0ms [WARNING]  QnnDsp <W> m_CFBCallbackInfoObj is not initialized, return emptyList
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 92
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 93
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 94
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 95
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 96
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 97
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 98
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 99
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 100
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 101
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 102
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 103
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 104
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 105
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 106
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 107
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 108
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 109
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 110
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 111
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 112
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 113
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 114
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 115
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 116
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 117
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 118
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 119
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 120
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 121
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 122
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 123
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 124
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 125
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 126
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 127
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 128
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 129
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 130
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 131
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 132
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 133
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 134
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 135
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 136
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 137
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 138
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 139
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 140
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 141
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 142
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 143
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 144
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 145
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 146
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 147
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 148
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 149
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 150
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 151
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 152
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 153
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 154
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 155
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 156
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 157
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 158
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 159
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 160
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 161
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 162
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 163
+     0.0ms [ ERROR ]  QnnDsp <E> Context 3 failed on pd 2
+     0.0ms [  INFO ]  QnnDsp <I> updatePerfInfraConfigs started for deviceId: 0, coreId: 0
+     0.0ms [  INFO ]  QnnDsp <I> updatePerfInfraConfigs done. status 0x0
+     0.0ms [ ERROR ]  QnnDsp <E> Skel failed to process context binary.
+     0.0ms [ ERROR ]  QnnDsp <E> Context create from binary failed for deviceId 0 coreId 0 pdId 3 for context 3, err 5005
+     0.0ms [WARNING]  QnnDsp <W> m_CFBCallbackInfoObj is not initialized, return emptyList
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 92
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 93
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 94
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 95
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 96
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 97
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 98
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 99
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 100
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 101
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 102
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 103
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 104
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 105
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 106
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 107
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 108
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 109
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 110
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 111
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 112
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 113
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 114
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 115
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 116
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 117
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 118
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 119
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 120
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 121
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 122
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 123
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 124
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 125
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 126
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 127
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 128
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 129
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 130
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 131
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 132
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 133
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 134
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 135
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 136
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 137
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 138
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 139
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 140
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 141
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 142
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 143
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 144
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 145
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 146
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 147
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 148
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 149
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 150
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 151
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 152
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 153
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 154
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 155
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 156
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 157
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 158
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 159
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 160
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 161
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 162
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 163
+     0.0ms [ ERROR ]  QnnDsp <E> Context 3 failed on pd 3
+     0.0ms [  INFO ]  QnnDsp <I> updatePerfInfraConfigs started for deviceId: 0, coreId: 0
+     0.0ms [  INFO ]  QnnDsp <I> updatePerfInfraConfigs done. status 0x0
+     0.0ms [ ERROR ]  QnnDsp <E> Skel failed to process context binary.
+     0.0ms [ ERROR ]  QnnDsp <E> Context create from binary failed for deviceId 0 coreId 0 pdId 1 for context 3, err 5005
+     0.0ms [WARNING]  QnnDsp <W> m_CFBCallbackInfoObj is not initialized, return emptyList
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 92
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 93
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 94
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 95
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 96
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 97
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 98
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 99
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 100
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 101
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 102
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 103
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 104
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 105
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 106
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 107
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 108
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 109
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 110
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 111
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 112
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 113
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 114
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 115
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 116
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 117
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 118
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 119
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 120
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 121
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 122
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 123
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 124
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 125
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 126
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 127
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 128
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 129
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 130
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 131
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 132
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 133
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 134
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 135
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 136
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 137
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 138
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 139
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 140
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 141
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 142
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 143
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 144
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 145
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 146
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 147
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 148
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 149
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 150
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 151
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 152
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 153
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 154
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 155
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 156
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 157
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 158
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 159
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 160
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 161
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 162
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 163
+     0.0ms [ ERROR ]  QnnDsp <E> Context 3 failed on pd 1
+     0.0ms [ ERROR ]  QnnDsp <E> Failed to find available PD for contextId 3 on deviceId 0 coreId 0with context size estimate 1647472896
+     0.0ms [ ERROR ]  QnnDsp <E> context create from binary failed on contextId 3
+     0.0ms [WARNING]  QnnDsp <W> m_CFBCallbackInfoObj is not initialized, return emptyList
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 92
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 93
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 94
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 95
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 96
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 97
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 98
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 99
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 100
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 101
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 102
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 103
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 104
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 105
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 106
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 107
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 108
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 109
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 110
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 111
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 112
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 113
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 114
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 115
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 116
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 117
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 118
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 119
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 120
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 121
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 122
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 123
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 124
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 125
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 126
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 127
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 128
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 129
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 130
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 131
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 132
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 133
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 134
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 135
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 136
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 137
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 138
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 139
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 140
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 141
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 142
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 143
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 144
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 145
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 146
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 147
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 148
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 149
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 150
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 151
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 152
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 153
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 154
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 155
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 156
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 157
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 158
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 159
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 160
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 161
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 162
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 163
+     0.0ms [ ERROR ]  QnnDsp <E> Fail to create context from binary with err 1002
+     0.0ms [WARNING]  QnnDsp <W> m_CFBCallbackInfoObj is not initialized, return emptyList
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 92
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 93
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 94
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 95
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 96
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 97
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 98
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 99
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 100
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 101
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 102
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 103
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 104
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 105
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 106
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 107
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 108
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 109
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 110
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 111
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 112
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 113
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 114
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 115
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 116
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 117
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 118
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 119
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 120
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 121
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 122
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 123
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 124
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 125
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 126
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 127
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 128
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 129
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 130
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized forERROR: [qnn_manager.cc:569] Failed to create QNN context: 1002
+ERROR: [dispatch_api.cc:238] Failed to create context from context binary: Failed to create QNN context for function qnn_partition_2, base address: 0x7533eef000, size: 382697472
+ERROR: Failed to initialize kernel.
+ graph 131
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 132
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 133
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 134
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 135
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 136
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 137
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 138
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 139
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 140
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 141
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 142
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 143
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 144
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 145
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 146
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 147
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 148
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 149
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 150
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 151
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 152
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 153
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 154
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 155
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 156
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 157
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 158
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 159
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 160
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 161
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 162
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 163
+     0.0ms [ ERROR ]  QnnDsp <E> Size Calculation encounter error! Doing Hard reset of reserved mem to 0.
+     0.0ms [ ERROR ]  QnnDsp <E> Failed to create context from binary with err 0x3ea
+     0.0ms [  INFO ]  QnnDsp <I> QnnContext_free started. context = 0x1
+     0.0ms [WARNING]  QnnDsp <W> m_CFBCallbackInfoObj is not initialized, return emptyList
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 1
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 2
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 3
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 4
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 5
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 6
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 7
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 8
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 9
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 10
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 11
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 12
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 13
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 14
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 15
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 16
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 17
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 18
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 19
+     0.0ms [  INFO ]  QnnDsp <I> Number of existing contexts: 1, graphs: 72
+     0.0ms [  INFO ]  QnnDsp <I> QnnContext_free done successfully.
+     0.0ms [  INFO ]  QnnDsp <I> QnnContext_free started. context = 0x2
+     0.0ms [WARNING]  QnnDsp <W> m_CFBCallbackInfoObj is not initialized, return emptyList
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 20
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 21
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 22
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 23
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 24
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 25
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 26
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 27
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 28
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 29
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 30
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 31
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 32
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 33
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 34
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 35
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 36
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 37
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 38
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 39
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 40
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 41
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 42
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 43
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 44
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 45
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 46
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 47
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 48
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 49
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 50
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 51
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 52
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 53
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 54
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 55
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 56
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 57
+     0.0ms [  INFO ]  QnnDsp <I> Graph Rpc memory was not initialized for graph 58
+     0.0ms [  INFO ]  QnnDsERROR: Encountered unresolved custom op: DISPATCH_OP.
+See instructions: https://www.tensorflow.org/lite/guide/ops_custom 
+ERROR: Node number 0 (DISPATCH_OP) failed to prepare.
+F0000 00:00:1772524075.344432   16168 litert_lm_advanced_main.cc:257] Check failed: MainHelper(argc, argv) is OK (INTERNAL: ERROR: [runtime/executor/llm_litert_compiled_model_executor.cc:1999]
+└ ERROR: [external/litert/litert/cc/litert_compiled_model.h:845]) 
+*** Check failure stack trace: ***
+Aborted 

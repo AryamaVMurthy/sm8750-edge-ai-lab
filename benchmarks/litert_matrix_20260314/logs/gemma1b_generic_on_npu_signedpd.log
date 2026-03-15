@@ -1,0 +1,230 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1772472059.324902   14061 litert_lm_lib.cc:113] Model path: /data/local/tmp/graphpilot_edge/gemma3-1b-it-int4.litertlm
+I0000 00:00:1772472059.325069   14061 litert_lm_lib.cc:127] Choose backend: npu
+I0000 00:00:1772472059.325082   14061 litert_lm_lib.cc:244] executor_settings: backend: NPU
+backend_config:
+num_output_candidates: 1
+wait_for_weight_uploads: false
+num_decode_steps_per_sync: 1
+sequence_batch_size: 0
+supported_lora_ranks: vector of 0 elements: []
+max_top_k: 1
+enable_decode_logits: false
+enable_external_embeddings: false
+use_submodel: false
+
+max_tokens: 512
+activation_data_type: Not set
+max_num_images: 0
+lora_rank: 0
+cache_dir: 
+cache_file: Not set
+litert_dispatch_lib_dir: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs
+model_assets: model_path: /data/local/tmp/graphpilot_edge/gemma3-1b-it-int4.litertlm
+fake_weights_mode: FAKE_WEIGHTS_NONE
+
+advanced_settings: Not set
+
+I0000 00:00:1772472059.325095   14061 litert_lm_lib.cc:251] vision_executor_settings: not set
+I0000 00:00:1772472059.325098   14061 litert_lm_lib.cc:257] audio_executor_settings: not set
+I0000 00:00:1772472059.325101   14061 litert_lm_lib.cc:712] Creating engine
+I0000 00:00:1772472059.325112   14061 litert_lm_loader.cc:125] LitertLmLoader::Initialize
+I0000 00:00:1772472059.325201   14061 litert_lm_loader.cc:148] mmap_status is ok
+I0000 00:00:1772472059.325207   14061 litert_lm_loader.cc:154] status: OK
+I0000 00:00:1772472059.325210   14061 litert_lm_loader.cc:155] major_version: 1
+I0000 00:00:1772472059.325214   14061 litert_lm_loader.cc:156] minor_version: 0
+I0000 00:00:1772472059.325217   14061 litert_lm_loader.cc:157] patch_version: 0
+I0000 00:00:1772472059.325221   14061 litert_lm_loader.cc:208] section_index: 0
+I0000 00:00:1772472059.325224   14061 litert_lm_loader.cc:209] section_data_type: LlmMetadataProto
+I0000 00:00:1772472059.325227   14061 litert_lm_loader.cc:211] section_begin_offset: 16384
+I0000 00:00:1772472059.325230   14061 litert_lm_loader.cc:212] section_end_offset: 16498
+I0000 00:00:1772472059.325234   14061 litert_lm_loader.cc:208] section_index: 1
+I0000 00:00:1772472059.325237   14061 litert_lm_loader.cc:209] section_data_type: SP_Tokenizer
+I0000 00:00:1772472059.325240   14061 litert_lm_loader.cc:211] section_begin_offset: 32768
+I0000 00:00:1772472059.325243   14061 litert_lm_loader.cc:212] section_end_offset: 4721842
+I0000 00:00:1772472059.325247   14061 litert_lm_loader.cc:189] model_type: TF_LITE_PREFILL_DECODE
+I0000 00:00:1772472059.325250   14061 litert_lm_loader.cc:208] section_index: 2
+I0000 00:00:1772472059.325253   14061 litert_lm_loader.cc:209] section_data_type: TFLiteModel
+I0000 00:00:1772472059.325256   14061 litert_lm_loader.cc:211] section_begin_offset: 4734976
+I0000 00:00:1772472059.325259   14061 litert_lm_loader.cc:212] section_end_offset: 584413712
+W0000 00:00:1772472059.373064   14061 litert_lm_loader.h:143] TFLite model type: TF_LITE_PREFILL_DECODE not found for backend constraints. Skipping.
+W0000 00:00:1772472059.373134   14061 litert_lm_loader.h:143] TFLite model type: TF_LITE_VISION_ENCODER not found for backend constraints. Skipping.
+W0000 00:00:1772472059.373145   14061 litert_lm_loader.h:143] TFLite model type: TF_LITE_AUDIO_ENCODER_HW not found for backend constraints. Skipping.
+I0000 00:00:1772472059.373209   14061 engine_settings.cc:98] The Main backend constraint is not set.
+I0000 00:00:1772472059.373225   14061 engine_settings.cc:297] The validated engine settings: EngineSettings: 
+  MainExecutorSettings: backend: NPU
+backend_config:
+num_output_candidates: 1
+wait_for_weight_uploads: false
+num_decode_steps_per_sync: 1
+sequence_batch_size: 0
+supported_lora_ranks: vector of 0 elements: []
+max_top_k: 1
+enable_decode_logits: false
+enable_external_embeddings: false
+use_submodel: false
+
+max_tokens: 512
+activation_data_type: Not set
+max_num_images: 0
+lora_rank: 0
+cache_dir: 
+cache_file: Not set
+litert_dispatch_lib_dir: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs
+model_assets: model_path: /data/local/tmp/graphpilot_edge/gemma3-1b-it-int4.litertlm
+fake_weights_mode: FAKE_WEIGHTS_NONE
+
+advanced_settings: prefill_batch_sizes: [17]
+num_output_candidates: 1
+configure_magic_numbers: true
+verify_magic_numbers: false
+clear_kv_cache_before_prefill: true
+num_logits_to_print_after_decode: 0
+gpu_madvise_original_shared_tensors: true
+is_benchmark: false
+preferred_device_substr: 
+num_threads_to_upload: -1
+num_threads_to_compile: -1
+convert_weights_on_gpu: true
+wait_for_weights_conversion_complete_in_benchmark: true
+optimize_shader_compilation: true
+cache_compiled_shaders_only: false
+share_constant_tensors: true
+sampler_handles_input: true
+allow_src_quantized_fc_conv_ops: true
+
+  LlmMetadata: goo.gle/debugonly   
+start_token {
+  token_ids {
+    ids: 2
+  }
+}
+stop_tokens {
+  token_ids {
+    ids: 106
+  }
+}
+stop_tokens {
+  token_ids {
+    ids: 1
+  }
+}
+prompt_templates {
+  user {
+    prefix: "<start_of_turn>user\n"
+    suffix: "<end_of_turn>\n"
+  }
+  model {
+    prefix: "<start_of_turn>model\n"
+    suffix: "<end_of_turn>\n"
+  }
+}
+sampler_params {
+}
+llm_model_type {
+  gemma3 {
+  }
+}
+jinja_prompt_template: "{{ bos_token }}\n{%- if messages[0][\'role\'] == \'system\' -%}\n    {%- if messages[0][\'content\'] is string -%}\n        {%- set first_user_prefix = messages[0][\'content\'] + \'\\n\\n\' -%}\n    {%- else -%}\n        {%- set first_user_prefix = messages[0][\'content\'][0][\'text\'] + \'\\n\\n\' -%}\n    {%- endif -%}\n    {%- set loop_messages = messages[1:] -%}\n{%- else -%}\n    {%- set first_user_prefix = \"\" -%}\n    {%- set loop_messages = messages -%}\n{%- endif -%}\n{%- for message in loop_messages -%}\n    {%- if (message[\'role\'] == \'user\') != (loop.index0 % 2 == 0) -%}\n        {{ raise_exception(\"Conversation roles must alternate user/assistant/user/assistant/...\") }}\n    {%- endif -%}\n    {%- if (message[\'role\'] == \'assistant\') -%}\n        {%- set role = \"model\" -%}\n    {%- else -%}\n        {%- set role = message[\'role\'] -%}\n    {%- endif -%}\n    {{ \'<start_of_turn>\' + role + \'\n\' + (first_user_prefix if loop.first else \"\") }}\n    {%- if message[\'content\'] is string -%}\n        {{ message[\'content\'] | trim }}\n    {%- elif message[\'content\'] is iterable -%}\n        {%- for item in message[\'content\'] -%}\n            {%- if item[\'type\'] == \'image\' -%}\n                {{ \'<start_of_image>\' }}\n            {%- elif item[\'type\'] == \'text\' -%}\n                {{ item[\'text\'] | trim }}\n            {%- endif -%}\n        {%- endfor -%}\n    {%- else -%}\n        {{ raise_exception(\"Invalid content type\") }}\n    {%- endif -%}\n    {{ \'<end_of_turn>\n\' }}\n{%- endfor -%}\n{%- if add_generation_prompt -%}\n    {{\'<start_of_turn>model\\n\'}}\n{%- endif -%}"
+  BenchmarkParams: Not set
+  VisionExecutorSettings: Not set
+  AudioExecutorSettings: Not set
+
+I0000 00:00:1772472059.373862   14061 engine_impl.cc:83] Setting dispatch library path from main_executor_settings: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs
+I0000 00:00:1772472059.373873   14061 engine_impl.cc:85] Setting compiler plugin path from main_executor_settings: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs
+INFO: [environment.cc:30] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:52] RegisterAccelerator: ptr=0xb400007b714ee670, name=NpuAccelerator
+INFO: [auto_registration.cc:160] NPU accelerator registered.
+INFO: [auto_registration.cc:243] Loading GPU accelerator(libLiteRtGpuAccelerator.so).
+INFO: [accelerator_registry.cc:52] RegisterAccelerator: ptr=0xb400007b714eec90, name=LiteRT GPU
+INFO: [auto_registration.cc:251] Dynamically loaded GPU accelerator(libLiteRtGpuAccelerator.so) registered.
+INFO: [accelerator_registry.cc:52] RegisterAccelerator: ptr=0xb400007b714ece60, name=CpuAccelerator
+INFO: [auto_registration.cc:283] CPU accelerator registered.
+I0000 00:00:1772472059.374706   14061 model_resources_litert_lm.cc:67] model_type: TF_LITE_PREFILL_DECODE
+I0000 00:00:1772472059.374731   14061 model_resources_litert_lm.cc:68] litert model size: 579678736
+INFO: [compiler_plugin.cc:283] Attempting to load plugin at: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtCompilerPlugin_Qualcomm.so
+INFO: [compiler_plugin.cc:225] Loading plugin at: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtCompilerPlugin_Qualcomm.so
+WARNING: linker: Warning: "/data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtCompilerPlugin_Qualcomm.so" unused DT entry: DT_RPATH (type 0xf arg 0x190d) (ignoring)
+INFO: [compiler_plugin.cc:235] Loaded plugin at: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtCompilerPlugin_Qualcomm.so
+INFO: [compiler_plugin.cc:238] Resolved plugin api at: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtCompilerPlugin_Qualcomm.so
+INFO: [common.h:133] 
+::qnn::Options:
+LogLevel: 3
+BackendType: 2
+Profiling: 0
+UseHtpPreference: false
+UseQint16AsQuint16: false
+EnableWeightSharing: false
+UseConvHMX: true
+UseFoldReLU: true
+HtpPerformanceMode: 2
+DspPerformanceMode: 0
+DumpTensorIds: 
+IrJsonDir: 
+DlcDir: 
+VtcmSize: 0
+HvxThread: 0
+OptimizationLevel: 2
+GraphPriority: 0
+SaverOutputDir: 
+
+INFO: [compiler_plugin.cc:243] Initialize plugin at: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtCompilerPlugin_Qualcomm.so
+INFO: [compiled_model.cc:577] Applying compiler plugins...
+WARNING: [qnn_compiler_plugin.cc:519] SoC model name is not specified.
+INFO: [compiler_plugin.cc:794] Registered 0 transformations.
+INFO: [compiler_plugin.cc:801] Applied transformations.
+INFO: [qnn_manager.cc:125] Loading qnn shared library from "libQnnHtp.so"
+INFO: [qnn_manager.cc:134] Loaded qnn shared library
+INFO: [Qnn] Initializing QNN backend for SoC model: SM8750
+INFO: [Qnn] QNN signedPdSupport override: 1
+ERROR: [Qnn] failed to call device create, 14001
+ERROR: [Qnn] Failed to create device handle.
+ERROR: [qnn_compiler_plugin.cc:257] Failed to set up QNN manager
+INFO: [compiled_model.cc:589] 0 compiler plugins were applied successfully: 
+WARNING: [compiled_model.cc:591] Plugin errs: Qualcomm compiler plugin (ver 0.1.0) ERROR: [external/litert/litert/compiler/plugin/compiler_plugin.cc:444]
+INFO: [compiled_model.cc:908] JIT compilation changed model, reserializing...
+INFO: Initialized TensorFlow Lite runtime.
+INFO: [litert_dispatch.cc:185] Loading shared library: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtDispatch_Qualcomm.so
+INFO: [litert_dispatch.cc:133] Loaded LiteRT runtime with RTLD_GLOBAL: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRt.so
+INFO: [litert_dispatch.cc:160] Promoted caller library to RTLD_GLOBAL: /data/local/tmp/litert_matrix_20260314/bin/litert_lm_advanced_main
+INFO: [litert_dispatch.cc:210] Dispatch shared library loaded successfully.
+INFO: [litert_dispatch.cc:229] LiteRtDispatchGetApi succeeded.
+INFO: [common.h:133] 
+::qnn::Options:
+LogLevel: 3
+BackendType: 2
+Profiling: 0
+UseHtpPreference: false
+UseQint16AsQuint16: false
+EnableWeightSharing: false
+UseConvHMX: true
+UseFoldReLU: true
+HtpPerformanceMode: 2
+DspPerformanceMode: 0
+DumpTensorIds: 
+IrJsonDir: 
+DlcDir: 
+VtcmSize: 0
+HvxThread: 0
+OptimizationLevel: 2
+GraphPriority: 0
+SaverOutputDir: 
+
+INFO: [qnn_manager.cc:420] Adding shared library dir to path: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs
+INFO: [dynamic_loading.cc:132] dir already in LD_LIBRARY_PATH
+INFO: [qnn_manager.cc:404] Using absolute QNN library path: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libQnnSystem.so
+INFO: [qnn_manager.cc:404] Using absolute QNN library path: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libQnnHtp.so
+INFO: [qnn_manager.cc:125] Loading qnn shared library from "/data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libQnnHtp.so"
+INFO: [qnn_manager.cc:134] Loaded qnn shared library
+INFO: [Qnn] Initializing QNN backend for SoC model: SM8750
+INFO: [Qnn] QNN signedPdSupport override: 1
+ERROR: [Qnn] failed to call device create, 14001
+ERROR: [Qnn] Failed to create device handle.
+ERROR: [dispatch_api.cc:106] Failed to set up QNN manager
+ERROR: [litert_dispatch.cc:239] Dispatch initialize(env, options) failed: 9
+ERROR: [dispatch_delegate.cc:114] Failed to initialize Dispatch API: ERROR: [external/litert/litert/runtime/dispatch/dispatch_delegate.cc:179]
+ERROR: Restored original execution plan after delegate application failure.
+F0000 00:00:1772472059.921628   14061 litert_lm_advanced_main.cc:252] Check failed: MainHelper(argc, argv) is OK (INTERNAL: ERROR: [runtime/executor/llm_litert_npu_compiled_model_executor.cc:2004]
+└ ERROR: [external/litert/litert/cc/litert_compiled_model.h:845]) 
+*** Check failure stack trace: ***
+Aborted 

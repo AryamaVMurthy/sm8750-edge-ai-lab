@@ -1,0 +1,851 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1772534911.279351   22114 litert_lm_lib.cc:141] Model path: /data/local/tmp/litert_matrix_20260314/models/gemma3-270m-it-q8.qualcomm.sm8750.litertlm
+I0000 00:00:1772534911.279480   22114 litert_lm_lib.cc:155] Choose backend: npu
+I0000 00:00:1772534911.279490   22114 litert_lm_lib.cc:290] executor_settings: backend: NPU
+backend_config:
+num_output_candidates: 1
+wait_for_weight_uploads: false
+num_decode_steps_per_sync: 1
+sequence_batch_size: 0
+supported_lora_ranks: vector of 0 elements: []
+max_top_k: 1
+enable_decode_logits: false
+enable_external_embeddings: false
+use_submodel: false
+
+max_tokens: 32
+activation_data_type: Not set
+max_num_images: 0
+lora_rank: 0
+cache_dir: 
+cache_file: Not set
+litert_dispatch_lib_dir: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs
+litert_runtime_lib_dir: Not set
+model_assets: model_path: /data/local/tmp/litert_matrix_20260314/models/gemma3-270m-it-q8.qualcomm.sm8750.litertlm
+fake_weights_mode: FAKE_WEIGHTS_NONE
+
+advanced_settings: Not set
+
+I0000 00:00:1772534911.279502   22114 litert_lm_lib.cc:297] vision_executor_settings: not set
+I0000 00:00:1772534911.279505   22114 litert_lm_lib.cc:303] audio_executor_settings: not set
+I0000 00:00:1772534911.279508   22114 litert_lm_lib.cc:758] Creating engine
+I0000 00:00:1772534911.279518   22114 litert_lm_loader.cc:125] LitertLmLoader::Initialize
+I0000 00:00:1772534911.279540   22114 litert_lm_loader.cc:148] mmap_status is ok
+I0000 00:00:1772534911.279547   22114 litert_lm_loader.cc:154] status: OK
+I0000 00:00:1772534911.279551   22114 litert_lm_loader.cc:155] major_version: 1
+I0000 00:00:1772534911.279554   22114 litert_lm_loader.cc:156] minor_version: 4
+I0000 00:00:1772534911.279558   22114 litert_lm_loader.cc:157] patch_version: 0
+I0000 00:00:1772534911.279563   22114 litert_lm_loader.cc:208] section_index: 0
+I0000 00:00:1772534911.279567   22114 litert_lm_loader.cc:209] section_data_type: LlmMetadataProto
+I0000 00:00:1772534911.279571   22114 litert_lm_loader.cc:211] section_begin_offset: 16384
+I0000 00:00:1772534911.279575   22114 litert_lm_loader.cc:212] section_end_offset: 16501
+I0000 00:00:1772534911.279580   22114 litert_lm_loader.cc:208] section_index: 1
+I0000 00:00:1772534911.279584   22114 litert_lm_loader.cc:209] section_data_type: SP_Tokenizer
+I0000 00:00:1772534911.279588   22114 litert_lm_loader.cc:211] section_begin_offset: 32768
+I0000 00:00:1772534911.279593   22114 litert_lm_loader.cc:212] section_end_offset: 4721840
+I0000 00:00:1772534911.279598   22114 litert_lm_loader.cc:189] model_type: TF_LITE_EMBEDDER
+I0000 00:00:1772534911.279603   22114 litert_lm_loader.cc:208] section_index: 2
+I0000 00:00:1772534911.279607   22114 litert_lm_loader.cc:209] section_data_type: TFLiteModel
+I0000 00:00:1772534911.279612   22114 litert_lm_loader.cc:211] section_begin_offset: 4734976
+I0000 00:00:1772534911.279617   22114 litert_lm_loader.cc:212] section_end_offset: 178803984
+I0000 00:00:1772534911.279622   22114 litert_lm_loader.cc:189] model_type: TF_LITE_AUX
+I0000 00:00:1772534911.279626   22114 litert_lm_loader.cc:208] section_index: 3
+I0000 00:00:1772534911.279630   22114 litert_lm_loader.cc:209] section_data_type: TFLiteModel
+I0000 00:00:1772534911.279633   22114 litert_lm_loader.cc:211] section_begin_offset: 178814976
+I0000 00:00:1772534911.279636   22114 litert_lm_loader.cc:212] section_end_offset: 179164880
+I0000 00:00:1772534911.279640   22114 litert_lm_loader.cc:189] model_type: TF_LITE_PREFILL_DECODE
+I0000 00:00:1772534911.279643   22114 litert_lm_loader.cc:208] section_index: 4
+I0000 00:00:1772534911.279647   22114 litert_lm_loader.cc:209] section_data_type: TFLiteModel
+I0000 00:00:1772534911.279650   22114 litert_lm_loader.cc:211] section_begin_offset: 179175424
+I0000 00:00:1772534911.279653   22114 litert_lm_loader.cc:212] section_end_offset: 461331632
+W0000 00:00:1772534911.328284   22114 litert_lm_loader.h:143] TFLite model type: TF_LITE_PREFILL_DECODE not found for backend constraints. Skipping.
+W0000 00:00:1772534911.328362   22114 litert_lm_loader.h:143] TFLite model type: TF_LITE_VISION_ENCODER not found for backend constraints. Skipping.
+W0000 00:00:1772534911.328373   22114 litert_lm_loader.h:143] TFLite model type: TF_LITE_AUDIO_ENCODER_HW not found for backend constraints. Skipping.
+I0000 00:00:1772534911.328435   22114 engine_settings.cc:98] The Main backend constraint is not set.
+I0000 00:00:1772534911.328451   22114 engine_settings.cc:297] The validated engine settings: EngineSettings: 
+  MainExecutorSettings: backend: NPU
+backend_config:
+num_output_candidates: 1
+wait_for_weight_uploads: false
+num_decode_steps_per_sync: 1
+sequence_batch_size: 0
+supported_lora_ranks: vector of 0 elements: []
+max_top_k: 1
+enable_decode_logits: false
+enable_external_embeddings: false
+use_submodel: false
+
+max_tokens: 32
+activation_data_type: Not set
+max_num_images: 0
+lora_rank: 0
+cache_dir: 
+cache_file: Not set
+litert_dispatch_lib_dir: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs
+litert_runtime_lib_dir: Not set
+model_assets: model_path: /data/local/tmp/litert_matrix_20260314/models/gemma3-270m-it-q8.qualcomm.sm8750.litertlm
+fake_weights_mode: FAKE_WEIGHTS_NONE
+
+advanced_settings: prefill_batch_sizes: [7]
+num_output_candidates: 1
+configure_magic_numbers: true
+verify_magic_numbers: false
+clear_kv_cache_before_prefill: true
+num_logits_to_print_after_decode: 0
+gpu_madvise_original_shared_tensors: true
+is_benchmark: false
+preferred_device_substr: 
+num_threads_to_upload: -1
+num_threads_to_compile: -1
+convert_weights_on_gpu: true
+wait_for_weights_conversion_complete_in_benchmark: true
+optimize_shader_compilation: true
+cache_compiled_shaders_only: false
+share_constant_tensors: true
+sampler_handles_input: true
+allow_src_quantized_fc_conv_ops: true
+
+  LlmMetadata: goo.gle/debugproto   
+start_token {
+  token_ids {
+    ids: 2
+  }
+}
+stop_tokens {
+  token_ids {
+    ids: 106
+  }
+}
+stop_tokens {
+  token_ids {
+    ids: 1
+  }
+}
+prompt_templates {
+  user {
+    prefix: "<start_of_turn>user\n"
+    suffix: "<end_of_turn>\n"
+  }
+  model {
+    prefix: "<start_of_turn>model\n"
+    suffix: "<end_of_turn>\n"
+  }
+}
+sampler_params {
+}
+max_num_tokens: 4096
+llm_model_type {
+  gemma3 {
+  }
+}
+jinja_prompt_template: "{{ bos_token }}\n{%- if messages[0][\'role\'] == \'system\' -%}\n    {%- if messages[0][\'content\'] is string -%}\n        {%- set first_user_prefix = messages[0][\'content\'] + \'\\n\\n\' -%}\n    {%- else -%}\n        {%- set first_user_prefix = messages[0][\'content\'][0][\'text\'] + \'\\n\\n\' -%}\n    {%- endif -%}\n    {%- set loop_messages = messages[1:] -%}\n{%- else -%}\n    {%- set first_user_prefix = \"\" -%}\n    {%- set loop_messages = messages -%}\n{%- endif -%}\n{%- for message in loop_messages -%}\n    {%- if (message[\'role\'] == \'user\') != (loop.index0 % 2 == 0) -%}\n        {{ raise_exception(\"Conversation roles must alternate user/assistant/user/assistant/...\") }}\n    {%- endif -%}\n    {%- if (message[\'role\'] == \'assistant\') -%}\n        {%- set role = \"model\" -%}\n    {%- else -%}\n        {%- set role = message[\'role\'] -%}\n    {%- endif -%}\n    {{ \'<start_of_turn>\' + role + \'\n\' + (first_user_prefix if loop.first else \"\") }}\n    {%- if message[\'content\'] is string -%}\n        {{ message[\'content\'] | trim }}\n    {%- elif message[\'content\'] is iterable -%}\n        {%- for item in message[\'content\'] -%}\n            {%- if item[\'type\'] == \'image\' -%}\n                {{ \'<start_of_image>\' }}\n            {%- elif item[\'type\'] == \'text\' -%}\n                {{ item[\'text\'] | trim }}\n            {%- endif -%}\n        {%- endfor -%}\n    {%- else -%}\n        {{ raise_exception(\"Invalid content type\") }}\n    {%- endif -%}\n    {{ \'<end_of_turn>\n\' }}\n{%- endfor -%}\n{%- if add_generation_prompt -%}\n    {{\'<start_of_turn>model\\n\'}}\n{%- endif -%}"
+  BenchmarkParams: Not set
+  VisionExecutorSettings: Not set
+  AudioExecutorSettings: Not set
+
+I0000 00:00:1772534911.329068   22114 engine_impl.cc:83] Setting dispatch library path from main_executor_settings: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs
+I0000 00:00:1772534911.329079   22114 engine_impl.cc:85] Setting compiler plugin path from main_executor_settings: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs
+INFO: [environment.cc:30] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:52] RegisterAccelerator: ptr=0xb400006dc293a9f0, name=NpuAccelerator
+INFO: [auto_registration.cc:160] NPU accelerator registered.
+INFO: [auto_registration.cc:243] Loading GPU accelerator(libLiteRtGpuAccelerator.so).
+INFO: [auto_registration.cc:243] Loading GPU accelerator(libLiteRtClGlAccelerator.so).
+INFO: [auto_registration.cc:243] Loading GPU accelerator(libLiteRtOpenClAccelerator.so).
+INFO: [auto_registration.cc:243] Loading GPU accelerator(libLiteRtWebGpuAccelerator.so).
+INFO: [auto_registration.cc:243] Loading GPU accelerator(libLiteRtVulkanAccelerator.so).
+WARNING: [auto_registration.cc:272] GPU accelerator could not be loaded and registered.
+INFO: [accelerator_registry.cc:52] RegisterAccelerator: ptr=0xb400006dc293ad70, name=CpuAccelerator
+INFO: [auto_registration.cc:283] CPU accelerator registered.
+I0000 00:00:1772534911.330423   22114 model_resources_litert_lm.cc:67] model_type: TF_LITE_PREFILL_DECODE
+I0000 00:00:1772534911.330441   22114 model_resources_litert_lm.cc:68] litert model size: 282156208
+WARNING: [compiled_model.cc:726] Compiler plugin path is provided in the environment, but the model is pre-compiled. Plugins won't be applied.
+INFO: [compiled_model.cc:740] Flatbuffer model initialized directly from incoming litert model.
+INFO: Initialized TensorFlow Lite runtime.
+INFO: [compiled_model.cc:864] Applying accelerator NpuAccelerator
+INFO: [litert_dispatch.cc:185] Loading shared library: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtDispatch_Qualcomm.so
+INFO: [litert_dispatch.cc:133] Loaded LiteRT runtime with RTLD_GLOBAL: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRt.so
+INFO: [litert_dispatch.cc:160] Promoted caller library to RTLD_GLOBAL: /data/local/tmp/litert_matrix_20260314/bin/litert_lm_advanced_main
+INFO: [litert_dispatch.cc:210] Dispatch shared library loaded successfully.
+INFO: [litert_dispatch.cc:229] LiteRtDispatchGetApi succeeded.
+INFO: [common.h:133] 
+::qnn::Options:
+LogLevel: 3
+BackendType: 2
+Profiling: 0
+UseHtpPreference: false
+UseQint16AsQuint16: false
+EnableWeightSharing: false
+UseConvHMX: true
+UseFoldReLU: true
+HtpPerformanceMode: 2
+DspPerformanceMode: 0
+DumpTensorIds: 
+IrJsonDir: 
+DlcDir: 
+VtcmSize: 0
+HvxThread: 0
+OptimizationLevel: 2
+GraphPriority: 0
+SaverOutputDir: 
+
+INFO: [qnn_manager.cc:420] Adding shared library dir to path: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs
+INFO: [dynamic_loading.cc:132] dir already in LD_LIBRARY_PATH
+INFO: [qnn_manager.cc:404] Using absolute QNN library path: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libQnnSystem.so
+INFO: [qnn_manager.cc:404] Using absolute QNN library path: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libQnnHtp.so
+INFO: [qnn_manager.cc:125] Loading qnn shared library from "/data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libQnnHtp.so"
+INFO: [qnn_manager.cc:134] Loaded qnn shared library
+INFO: [Qnn] Initializing QNN backend for SoC model: SM8750
+INFO: [Qnn] QNN signedPdSupport override: 0
+INFO: [Qnn] Set HTP performance mode: 2
+INFO: [compiled_model.cc:900] Applied accelerator NpuAccelerator successfully
+INFO: [environment.cc:30] Creating LiteRT environment with options
+WARNING: [auto_registration.cc:164] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorInvalidArgument.
+INFO: [auto_registration.cc:243] Loading GPU accelerator(libLiteRtGpuAccelerator.so).
+INFO: [auto_registration.cc:243] Loading GPU accelerator(libLiteRtClGlAccelerator.so).
+INFO: [auto_registration.cc:243] Loading GPU accelerator(libLiteRtOpenClAccelerator.so).
+INFO: [auto_registration.cc:243] Loading GPU accelerator(libLiteRtWebGpuAccelerator.so).
+INFO: [auto_registration.cc:243] Loading GPU accelerator(libLiteRtVulkanAccelerator.so).
+WARNING: [auto_registration.cc:272] GPU accelerator could not be loaded and registered.
+INFO: [accelerator_registry.cc:52] RegisterAccelerator: ptr=0xb400006dc2938ae0, name=CpuAccelerator
+INFO: [auto_registration.cc:283] CPU accelerator registered.
+I0000 00:00:1772534911.484106   22114 model_resources_litert_lm.cc:67] model_type: TF_LITE_AUX
+I0000 00:00:1772534911.484137   22114 model_resources_litert_lm.cc:68] litert model size: 349904
+I0000 00:00:1772534911.484784   22114 llm_litert_npu_compiled_model_executor.cc:866] Creating TF_LITE_AUX compiled model for NPU. signatures=[decode_cache_update{inputs=[kv_cache_v_3, kv_cache_k_2, kv_slice_k_16, kv_cache_k_16, kv_cache_k_8, input_pos, kv_cache_k_10, kv_slice_k_10, kv_slice_k_7, kv_slice_k_2, kv_slice_v_11, kv_cache_k_17, kv_cache_v_6, kv_cache_k_4, kv_slice_v_7, kv_cache_k_9, kv_cache_k_3, kv_cache_v_0, kv_slice_k_1, kv_cache_k_12, kv_slice_v_12, kv_cache_v_11, kv_cache_v_5, kv_slice_v_9, kv_cache_k_6, kv_cache_k_7, kv_slice_v_13, kv_slice_v_5, kv_slice_v_3, kv_cache_v_10, kv_cache_v_16, kv_slice_k_13, kv_slice_k_14, kv_cache_v_12, kv_cache_k_14, kv_slice_v_4, kv_cache_v_15, kv_cache_k_13, kv_cache_v_7, kv_cache_v_1, kv_slice_k_17, kv_slice_v_16, kv_slice_v_17, kv_slice_k_8, kv_slice_k_9, kv_slice_v_0, kv_cache_v_17, kv_cache_v_13, kv_cache_k_0, kv_slice_v_2, kv_slice_k_3, kv_slice_k_5, kv_slice_k_11, kv_slice_v_15, kv_cache_k_15, kv_slice_k_4, kv_slice_v_8, kv_cache_v_9, kv_cache_v_2, kv_cache_k_1, kv_cache_v_8, kv_cache_v_4, kv_slice_v_14, kv_slice_k_0, kv_slice_v_6, kv_slice_v_10, kv_cache_k_11, kv_cache_k_5, kv_slice_k_6, kv_slice_k_15, kv_slice_v_1, kv_slice_k_12, kv_cache_v_14], outputs=[kv_cache_v_3, kv_cache_k_2, kv_cache_k_16, kv_cache_k_8, kv_cache_k_10, kv_cache_k_17, kv_cache_v_6, kv_cache_k_4, kv_cache_k_9, kv_cache_k_3, kv_cache_v_0, kv_cache_k_12, kv_cache_v_11, kv_cache_v_5, kv_cache_k_6, kv_cache_k_7, kv_cache_v_10, kv_cache_v_16, kv_cache_v_12, kv_cache_k_14, kv_cache_v_15, kv_cache_k_13, kv_cache_v_7, kv_cache_v_1, kv_cache_v_17, kv_cache_v_13, kv_cache_k_0, kv_cache_k_15, kv_cache_v_9, kv_cache_v_2, kv_cache_k_1, kv_cache_v_8, kv_cache_v_4, kv_cache_k_11, kv_cache_k_5, kv_cache_v_14]}; decode_mask{inputs=[time_step, input_tokens], outputs=[mask_local, mask_global]}; decode_rope{inputs=[input_pos], outputs=[pos_emb_cos, pos_emb_sin, pos_emb_local_sin, pos_emb_local_cos]}; prefill_cache_update_128{inputs=[kv_cache_v_3, kv_cache_k_2, kv_slice_k_16, kv_cache_k_16, kv_cache_k_8, input_pos, kv_cache_k_10, kv_slice_k_10, kv_slice_k_7, kv_slice_k_2, kv_slice_v_11, kv_cache_k_17, kv_cache_v_6, kv_cache_k_4, kv_slice_v_7, kv_cache_k_9, kv_cache_k_3, kv_cache_v_0, kv_slice_k_1, kv_cache_k_12, kv_slice_v_12, kv_cache_v_11, kv_cache_v_5, kv_slice_v_9, kv_cache_k_6, kv_cache_k_7, kv_slice_v_13, kv_slice_v_5, kv_slice_v_3, kv_cache_v_10, kv_cache_v_16, kv_slice_k_13, kv_slice_k_14, kv_cache_v_12, kv_cache_k_14, kv_slice_v_4, kv_cache_v_15, kv_cache_k_13, kv_cache_v_7, kv_cache_v_1, kv_slice_k_17, kv_slice_v_16, kv_slice_v_17, kv_slice_k_8, kv_slice_k_9, kv_slice_v_0, kv_cache_v_17, kv_cache_v_13, kv_cache_k_0, kv_slice_v_2, kv_slice_k_3, kv_slice_k_5, kv_slice_k_11, kv_slice_v_15, kv_cache_k_15, kv_slice_k_4, kv_slice_v_8, kv_cache_v_9, kv_cache_v_2, kv_cache_k_1, kv_cache_v_8, kv_cache_v_4, kv_slice_v_14, kv_slice_k_0, kv_slice_v_6, kv_slice_v_10, kv_cache_k_11, kv_cache_k_5, kv_slice_k_6, kv_slice_k_15, kv_slice_v_1, kv_slice_k_12, kv_cache_v_14], outputs=[kv_cache_v_3, kv_cache_k_2, kv_cache_k_16, kv_cache_k_8, kv_cache_k_10, kv_cache_k_17, kv_cache_v_6, kv_cache_k_4, kv_cache_k_9, kv_cache_k_3, kv_cache_v_0, kv_cache_k_12, kv_cache_v_11, kv_cache_v_5, kv_cache_k_6, kv_cache_k_7, kv_cache_v_10, kv_cache_v_16, kv_cache_v_12, kv_cache_k_14, kv_cache_v_15, kv_cache_k_13, kv_cache_v_7, kv_cache_v_1, kv_cache_v_17, kv_cache_v_13, kv_cache_k_0, kv_cache_k_15, kv_cache_v_9, kv_cache_v_2, kv_cache_k_1, kv_cache_v_8, kv_cache_v_4, kv_cache_k_11, kv_cache_k_5, kv_cache_v_14]}; prefill_mask_128{inputs=[time_step, input_tokens], outputs=[mask_local, mask_global]}; prefill_rope_128{inputs=[input_pos], outputs=[pos_emb_cos, pos_emb_sin, pos_emb_local_sin, pos_emb_local_cos]}] num_signatures=6
+W0000 00:00:1772534911.484797   22114 llm_litert_npu_compiled_model_executor.cc:131] LITERT_LM_NPU_AUX_BACKEND=cpu: using CPU/XNNPACK for TF_LITE_AUX because the current Gemma Qualcomm NPU aux path fails to compile or reload the aux context binary on SM8750/QNN 2.43.0.
+I0000 00:00:1772534911.484809   22114 llm_litert_npu_compiled_model_executor.cc:875] TF_LITE_AUX accelerator=cpu, xnnpack_latest_operators=true
+WARNING: [compiled_model.cc:726] Compiler plugin path is provided in the environment, but the model is pre-compiled. Plugins won't be applied.
+INFO: [compiled_model.cc:740] Flatbuffer model initialized directly from incoming litert model.
+INFO: [compiled_model.cc:864] Applying accelerator NpuAccelerator
+VERBOSE: Replacing 1 out of 1 node(s) with delegate (DispatchDelegate) node, yielding 1 partitions for subgraph 1.
+WARNING: [context_binary_info.cc:223] Context binary (2.40.0) is older than the current SDK (2.43.1). Consider regenerating it for optimal performance and compatibility.
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_0
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_1
+VERBOSE: Replacing 1 out of 1 node(s) with delegate (DispatchDelegate) node, yielding 1 partitions for subgraph 4.
+WARNING: [context_binary_info.cc:223] Context binary (2.40.0) is older than the current SDK (2.43.1). Consider regenerating it for optimal performance and compatibility.
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_0
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_1
+INFO: [compiled_model.cc:900] Applied accelerator NpuAccelerator successfully
+INFO: [compiled_model.cc:864] Applying accelerator CpuAccelerator
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+VERBOSE: Replacing 12 out of 24 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 3 partitions for subgraph 2.
+VERBOSE: Replacing 12 out of 24 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 3 partitions for subgraph 5.
+INFO: [compiled_model.cc:900] Applied accelerator CpuAccelerator successfully
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=0 builtin_code=22 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=1 builtin_code=2 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=2 builtin_code=2 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=3 builtin_code=22 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=4 builtin_code=22 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=5 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=6 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=7 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=8 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=9 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=10 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=11 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=12 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=13 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=14 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=15 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=16 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=17 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=18 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=19 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=20 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=21 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=22 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=23 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=24 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=25 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=26 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=27 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=28 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=29 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=30 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=31 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=32 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=33 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=34 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=35 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=36 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=37 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=38 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=39 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=40 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=2 node=0 builtin_code=22 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=2 node=1 builtin_code=53 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=2 node=7 builtin_code=114 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=2 node=8 builtin_code=2 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=2 node=10 builtin_code=114 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=2 node=11 builtin_code=114 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=2 node=12 builtin_code=2 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=2 node=18 builtin_code=114 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=2 node=19 builtin_code=2 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=2 node=21 builtin_code=114 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=2 node=22 builtin_code=114 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=2 node=23 builtin_code=2 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=0 builtin_code=22 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=1 builtin_code=65 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=2 builtin_code=2 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=3 builtin_code=2 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=4 builtin_code=22 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=5 builtin_code=22 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=6 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=7 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=8 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=9 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=10 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=11 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=12 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=13 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=14 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=15 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=16 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=17 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=18 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=19 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=20 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=21 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=22 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=23 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=24 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=25 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=26 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=27 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=28 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=29 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=30 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=31 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=32 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=33 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=34 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=35 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=36 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=37 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=38 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=39 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=40 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=41 builtin_code=151 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=5 node=0 builtin_code=22 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=5 node=1 builtin_code=53 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=5 node=7 builtin_code=114 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=5 node=8 builtin_code=2 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=5 node=10 builtin_code=114 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=5 node=11 builtin_code=114 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=5 node=12 builtin_code=2 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=5 node=18 builtin_code=114 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=5 node=19 builtin_code=2 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=5 node=21 builtin_code=114 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=5 node=22 builtin_code=114 custom_name=<null>
+WARNING: [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=5 node=23 builtin_code=2 custom_name=<null>
+I0000 00:00:1772534911.501967   22114 llm_litert_npu_compiled_model_executor.cc:892] Created TF_LITE_AUX compiled model for NPU. signatures=[decode_cache_update{inputs=[kv_cache_v_3, kv_cache_k_2, kv_slice_k_16, kv_cache_k_16, kv_cache_k_8, input_pos, kv_cache_k_10, kv_slice_k_10, kv_slice_k_7, kv_slice_k_2, kv_slice_v_11, kv_cache_k_17, kv_cache_v_6, kv_cache_k_4, kv_slice_v_7, kv_cache_k_9, kv_cache_k_3, kv_cache_v_0, kv_slice_k_1, kv_cache_k_12, kv_slice_v_12, kv_cache_v_11, kv_cache_v_5, kv_slice_v_9, kv_cache_k_6, kv_cache_k_7, kv_slice_v_13, kv_slice_v_5, kv_slice_v_3, kv_cache_v_10, kv_cache_v_16, kv_slice_k_13, kv_slice_k_14, kv_cache_v_12, kv_cache_k_14, kv_slice_v_4, kv_cache_v_15, kv_cache_k_13, kv_cache_v_7, kv_cache_v_1, kv_slice_k_17, kv_slice_v_16, kv_slice_v_17, kv_slice_k_8, kv_slice_k_9, kv_slice_v_0, kv_cache_v_17, kv_cache_v_13, kv_cache_k_0, kv_slice_v_2, kv_slice_k_3, kv_slice_k_5, kv_slice_k_11, kv_slice_v_15, kv_cache_k_15, kv_slice_k_4, kv_slice_v_8, kv_cache_v_9, kv_cache_v_2, kv_cache_k_1, kv_cache_v_8, kv_cache_v_4, kv_slice_v_14, kv_slice_k_0, kv_slice_v_6, kv_slice_v_10, kv_cache_k_11, kv_cache_k_5, kv_slice_k_6, kv_slice_k_15, kv_slice_v_1, kv_slice_k_12, kv_cache_v_14], outputs=[kv_cache_v_3, kv_cache_k_2, kv_cache_k_16, kv_cache_k_8, kv_cache_k_10, kv_cache_k_17, kv_cache_v_6, kv_cache_k_4, kv_cache_k_9, kv_cache_k_3, kv_cache_v_0, kv_cache_k_12, kv_cache_v_11, kv_cache_v_5, kv_cache_k_6, kv_cache_k_7, kv_cache_v_10, kv_cache_v_16, kv_cache_v_12, kv_cache_k_14, kv_cache_v_15, kv_cache_k_13, kv_cache_v_7, kv_cache_v_1, kv_cache_v_17, kv_cache_v_13, kv_cache_k_0, kv_cache_k_15, kv_cache_v_9, kv_cache_v_2, kv_cache_k_1, kv_cache_v_8, kv_cache_v_4, kv_cache_k_11, kv_cache_k_5, kv_cache_v_14]}; decode_mask{inputs=[time_step, input_tokens], outputs=[mask_local, mask_global]}; decode_rope{inputs=[input_pos], outputs=[pos_emb_cos, pos_emb_sin, pos_emb_local_sin, pos_emb_local_cos]}; prefill_cache_update_128{inputs=[kv_cache_v_3, kv_cache_k_2, kv_slice_k_16, kv_cache_k_16, kv_cache_k_8, input_pos, kv_cache_k_10, kv_slice_k_10, kv_slice_k_7, kv_slice_k_2, kv_slice_v_11, kv_cache_k_17, kv_cache_v_6, kv_cache_k_4, kv_slice_v_7, kv_cache_k_9, kv_cache_k_3, kv_cache_v_0, kv_slice_k_1, kv_cache_k_12, kv_slice_v_12, kv_cache_v_11, kv_cache_v_5, kv_slice_v_9, kv_cache_k_6, kv_cache_k_7, kv_slice_v_13, kv_slice_v_5, kv_slice_v_3, kv_cache_v_10, kv_cache_v_16, kv_slice_k_13, kv_slice_k_14, kv_cache_v_12, kv_cache_k_14, kv_slice_v_4, kv_cache_v_15, kv_cache_k_13, kv_cache_v_7, kv_cache_v_1, kv_slice_k_17, kv_slice_v_16, kv_slice_v_17, kv_slice_k_8, kv_slice_k_9, kv_slice_v_0, kv_cache_v_17, kv_cache_v_13, kv_cache_k_0, kv_slice_v_2, kv_slice_k_3, kv_slice_k_5, kv_slice_k_11, kv_slice_v_15, kv_cache_k_15, kv_slice_k_4, kv_slice_v_8, kv_cache_v_9, kv_cache_v_2, kv_cache_k_1, kv_cache_v_8, kv_cache_v_4, kv_slice_v_14, kv_slice_k_0, kv_slice_v_6, kv_slice_v_10, kv_cache_k_11, kv_cache_k_5, kv_slice_k_6, kv_slice_k_15, kv_slice_v_1, kv_slice_k_12, kv_cache_v_14], outputs=[kv_cache_v_3, kv_cache_k_2, kv_cache_k_16, kv_cache_k_8, kv_cache_k_10, kv_cache_k_17, kv_cache_v_6, kv_cache_k_4, kv_cache_k_9, kv_cache_k_3, kv_cache_v_0, kv_cache_k_12, kv_cache_v_11, kv_cache_v_5, kv_cache_k_6, kv_cache_k_7, kv_cache_v_10, kv_cache_v_16, kv_cache_v_12, kv_cache_k_14, kv_cache_v_15, kv_cache_k_13, kv_cache_v_7, kv_cache_v_1, kv_cache_v_17, kv_cache_v_13, kv_cache_k_0, kv_cache_k_15, kv_cache_v_9, kv_cache_v_2, kv_cache_k_1, kv_cache_v_8, kv_cache_v_4, kv_cache_k_11, kv_cache_k_5, kv_cache_v_14]}; prefill_mask_128{inputs=[time_step, input_tokens], outputs=[mask_local, mask_global]}; prefill_rope_128{inputs=[input_pos], outputs=[pos_emb_cos, pos_emb_sin, pos_emb_local_sin, pos_emb_local_cos]}]
+I0000 00:00:1772534911.502152   22114 llm_litert_npu_compiled_model_executor.cc:745] ResolveSharedOutputNames signature='prefill_mask_128' auxiliary_outputs=[mask_local, mask_global] gemma_inputs=[embeddings, mask_global, mask_local, pos_emb_cos, pos_emb_local_cos, pos_emb_local_sin, pos_emb_sin] shared_outputs=[mask_local, mask_global]
+I0000 00:00:1772534911.502222   22114 llm_litert_npu_compiled_model_executor.cc:745] ResolveSharedOutputNames signature='decode_mask' auxiliary_outputs=[mask_local, mask_global] gemma_inputs=[embeddings, mask_global, mask_local, pos_emb_cos, pos_emb_local_cos, pos_emb_local_sin, pos_emb_sin] shared_outputs=[mask_local, mask_global]
+I0000 00:00:1772534911.502263   22114 model_resources_litert_lm.cc:67] model_type: TF_LITE_EMBEDDER
+I0000 00:00:1772534911.502284   22114 model_resources_litert_lm.cc:68] litert model size: 174069008
+I0000 00:00:1772534911.502388   22114 llm_litert_npu_compiled_model_executor.cc:774] TF_LITE_EMBEDDER accelerator=npu, qualcomm_log_level=info, htp_performance_mode=burst
+INFO: [compiler_plugin.cc:283] Attempting to load plugin at: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtCompilerPlugin_Qualcomm.so
+INFO: [compiler_plugin.cc:225] Loading plugin at: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtCompilerPlugin_Qualcomm.so
+WARNING: linker: Warning: "/data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtCompilerPlugin_Qualcomm.so" unused DT entry: DT_RPATH (type 0xf arg 0x190d) (ignoring)
+INFO: [compiler_plugin.cc:235] Loaded plugin at: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtCompilerPlugin_Qualcomm.so
+INFO: [compiler_plugin.cc:238] Resolved plugin api at: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtCompilerPlugin_Qualcomm.so
+INFO: [common.h:133] 
+::qnn::Options:
+LogLevel: 3
+BackendType: 2
+Profiling: 0
+UseHtpPreference: false
+UseQint16AsQuint16: false
+EnableWeightSharing: false
+UseConvHMX: true
+UseFoldReLU: true
+HtpPerformanceMode: 2
+DspPerformanceMode: 0
+DumpTensorIds: 
+IrJsonDir: 
+DlcDir: 
+VtcmSize: 0
+HvxThread: 0
+OptimizationLevel: 2
+GraphPriority: 0
+SaverOutputDir: 
+
+INFO: [compiler_plugin.cc:243] Initialize plugin at: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtCompilerPlugin_Qualcomm.so
+INFO: [compiled_model.cc:667] Applying compiler plugins...
+WARNING: [qnn_compiler_plugin.cc:519] SoC model name is not specified.
+INFO: [compiler_plugin.cc:794] Registered 0 transformations.
+INFO: [compiler_plugin.cc:801] Applied transformations.
+INFO: [qnn_manager.cc:125] Loading qnn shared library from "libQnnHtp.so"
+INFO: [qnn_manager.cc:134] Loaded qnn shared library
+INFO: [Qnn] Initializing QNN backend for SoC model: SM8750
+INFO: [Qnn] QNN signedPdSupport override: 0
+INFO: [Qnn] Set HTP performance mode: 2
+INFO: [qnn_compiler_plugin.cc:260] QNN manager created
+     0.0ms [  INFO ]  QnnDsp <I> QnnLog_create started.
+     0.0ms [WARNING]  QnnDsp <W> Initializing HtpProvider
+     0.0ms [  INFO ]  QnnDsp <I> exit with 0
+     0.0ms [  INFO ]  QnnDsp <I> exit with 0
+     0.0ms [  INFO ]  QnnDsp <I> QnnLog_create exit.
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_create started. backend = 0xc73aed58
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_create done successfully. backend = 0xc73aed58
+     0.0ms [  INFO ]  QnnDsp <I> QnnDevice_create started
+     0.0ms [  INFO ]  QnnDsp <I> First connection to QNN stub established!
+     0.0ms [  INFO ]  QnnDsp <I> QnnDevice_create done. device = 0x1. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> htpPerfInfrastructureCreatePowerConfigId started for deviceId: 0, coreId: 0
+
+     0.0ms [  INFO ]  QnnDsp <I> htpPerfInfrastructureCreatePowerConfigId done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> htpPerfInfrastructureSetPowerConfig started for powerConfigId: -1746182704
+
+     0.0ms [  INFO ]  QnnDsp <I> htpPerfInfrastructureSetPowerConfig done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> htpPerfInfrastructureSetPowerConfig started for powerConfigId: -1746182704
+
+     0.0ms [  INFO ]  QnnDsp <I> htpPerfInfrastructureSetPowerConfig done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnContext_createFromBinary started. backend = 0x1, device = 0x1
+     0.0ms [WARNING]  QnnDsp <W> m_CFBCallbackInfoObj is not initialized, return emptyList
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_0 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_1 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> Number of existing contexts: 1, graphs: 2
+     0.0ms [  INFO ]  QnnDsp <I> QnnContext_createFromBinary done successfully. context = 0x1
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_retrieve started. context = 0x1
+     0.0ms [  INFO ]  QnnDsp <I> Number of existing contexts: 1, graphs: 2
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_retrieve done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnContext_createFromBinary started. backend = 0x1, device = 0x1
+     0.0ms [WARNING]  QnnDsp <W> m_CFBCallbackInfoObj is not initialized, return emptyList
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_0 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> graph qnn_partition_1 is loaded 1
+     0.0ms [  INFO ]  QnnDsp <I> Number of existing contexts: 2, graphs: 4
+     0.0ms [  INFO ]  QnnDsp <I> QnnContext_createFromBinary done successfully. context = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_retrieve started. context = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> Number of existing contexts: 2, graphs: 4
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_retrieve done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnLog_create started.
+     0.0ms [  INFO ]  QnnDsp <I> QnnLog_create exit.
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_create started. backend = 0xc73ad4d8
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_create done successfully. backend = 0xc73ad4d8
+     0.0ms [  INFO ]  QnnDsp <I> QnnDevice_create started
+     0.0ms [  INFO ]  QnnDsp <I> QnnDevice_create done. device = 0x2. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> htpPerfInfrastructureCreatePowerConfigId started for deviceId: 0, coreId: 0
+
+     0.0ms [  INFO ]  QnnDsp <I> htpPerfInfrastructureCreatePowerConfigId done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> htpPerfInfrastructureSetPowerConfig started for powerConfigId: -1746182703
+
+     0.0ms [  INFO ]  QnnDsp <I> htpPerfInfrastructureSetPowerConfig done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> htpPerfInfrastructureSetPowerConfig started for powerConfigId: -1746182703
+
+     0.0ms [  INFO ]  QnnDsp <I> htpPerfInfrastructureSetPowerConfig done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig started, backend = 0x2
+     0.0ms [WARNING]  QnnDsp <W> PrepareLibLoader Loading libQnnHtpPrepare.so
+     0.0ms [  INFO ]  QnnDsp <I> First connection to QNN HTP Prepare library established!
+     0.0ms [  INFO ]  c_interface.cc:156:Creating environment (&hexnn_env_priority=192): Create-threads: 1, Priority: c0, hexnn version: hexnn_ver_v2.43.1.260218230411_193851.1fed57INFO: [compiler_plugin.cc:484] Partition strategy: 0
+INFO: [compiler_plugin.cc:652] Partitioned subgraph<0>, selected 9 ops, from a total of 9 ops. resulted in 1 partitions.
+INFO: [compiler_plugin.cc:484] Partition strategy: 0
+INFO: [compiler_plugin.cc:652] Partitioned subgraph<1>, selected 9 ops, from a total of 9 ops. resulted in 1 partitions.
+INFO: [qnn_compiler_plugin.cc:324] Starting QNN Compilation for 2 subgraphs, soc_model=(null)
+INFO: [qnn_compiler_plugin.cc:398] Creating context handle
+f92e
+     0.0ms [  INFO ]  hexagon_nn_env.cc:430:VXU 0: Num HVX threads: 8, Num HMX threads: 1, Num HLX threads: 2
+     0.0ms [  INFO ]  c_interface.cc:166:New env: 0xb400006f62944d50
+3405000.0ms [WARNING]  Output[0] has Datatype 0x32.
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig done successfully. Backend = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig started, backend = 0x2
+  9000.0ms [WARNING]  Output[0] has Datatype 0x32.
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig done successfully. Backend = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig started, backend = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig done successfully. Backend = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig started, backend = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig done successfully. Backend = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig started, backend = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig done successfully. Backend = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig started, backend = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig done successfully. Backend = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig started, backend = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig done successfully. Backend = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig started, backend = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig done successfully. Backend = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig started, backend = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig done successfully. Backend = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig started, backend = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig done successfully. Backend = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig started, backend = 0x2
+  6000.0ms [WARNING]  Output[0] has Datatype 0x32.
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig done successfully. Backend = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig started, backend = 0x2
+  4000.0ms [WARNING]  Output[0] has Datatype 0x32.
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig done successfully. Backend = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig started, backend = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig done successfully. Backend = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig started, backend = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig done successfully. Backend = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig started, backend = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig done successfully. Backend = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig started, backend = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig done successfully. Backend = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig started, backend = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig done successfully. Backend = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig started, backend = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig done successfully. Backend = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig started, backend = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig done successfully. Backend = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig started, backend = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_validateOpConfig done successfully. Backend = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> QnnContext_create started. backend = 0x2, device = 0x2
+     0.0ms [  INFO ]  QnnDsp <I> Number of existing contexts: 3, graphs: 4
+     0.0ms [  INFO ]  QnnDsp <I> QnnContext_create done successfullyINFO: [qnn_compiler_plugin.cc:435] Context handle created
+INFO: [qnn_compiler_plugin.cc:450] Composing graph
+INFO: [qnn_compiler_plugin.cc:454] Entry point name: qnn_partition_0
+. context = 0x3
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_create started for graph qnn_partition_0
+     0.0ms [  INFO ]  graph_registry.cc:553:[DefaultInitStatus] Graph 256 set to default init state
+     0.0ms [WARNING]  QnnDsp <W> Sanitizing the value for hvx_threads and setting to default
+     0.0ms [  INFO ]  QnnDsp <I> Number of existing contexts: 3, graphs: 5
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_create done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor started, graph = 0x5
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor graph 5 
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor done. graph = 0x5, status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor started, graph = 0x5
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor graph 5 
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor done. graph = 0x5, status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor started, graph = 0x5
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor graph 5 
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor done. graph = 0x5, status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode started.
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor started, graph = 0x5
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor graph 5 
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor done. graph = 0x5, status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor started, graph = 0x5
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor graph 5 
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor done. graph = 0x5, status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode started.
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor started, graph = 0x5
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor graph 5 
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor done. graph = 0x5, status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode started.
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor started, graph = 0x5
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor graph 5 
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor done. graph = 0x5, status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor started, graph = 0x5
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor graph 5 
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor done. graph = 0x5, status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode started.
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor started, graph = 0x5
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor graph 5 
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor done. graph = 0x5, status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode started.
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor started, graph = 0x5
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor graph 5 
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor done. graph = 0x5, status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor started, graph = 0x5
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor graph 5 
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor done. graph = 0x5, status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode started.
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor started, graph = 0x5
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor graph 5 
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor done. graph = 0x5, status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode started.
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor started, graph = 0x5
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor graph 5 
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor done. graph = 0x5, status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor started, graph = 0x5
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor graph 5 
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor done. graph = 0x5, status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode started.
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor started, graph = 0x5
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor graph 5 
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor done. graph = 0x5, status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode started.
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor started, graph = 0x5
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor graph 5 
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor done. graph = 0x5, status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode started.
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_finalize started, graph = 0x5
+     0.0ms [  INFO ]  prepare_options.cc:31:STAT: optimization_level=3
+     0.0ms [  INFO ]  prepare_options.cc:337:STAT: soc_type=SM8750
+     0.0ms [  INFO ]  graph_prepare.cc:1121:using no reorder (default)
+     0.0ms [  INFO ]  vtcm_wrapper.cc:81:VtcmWrapper init shared backup buffer is disabled
+     0.0ms [  INFO ]  vtcm_wrapper.cc:104:Allocated 8388608 bit DDR yield buffer 0xb400006d1a00a000.  VTCM is at 0xb400006d1a80d000
+     0.0ms [  INFO ]  vtcm_wrapper.cc:124:VTCM: total_sz=8388608, sz=8388608, off=0, ctx=0 (0xb400006d1a80d000-0xb400006d1b00d000)
+     0.0ms [  INFO ]  vtcm_wrapper.cc:214:0x7fc73ac810 Acquiring Cache
+     0.0ms [  INFO ]  tiler.cc:100:STAT: central tiler kb from frac=512
+     0.0ms [  INFO ]  tiler.cc:103:STAT: central_tile_kb=512
+     0.0ms [  INFO ]  tiler.cc:106:STAT: central_tiler_supertile=1
+     0.0ms [  INFO ]  tiler.cc:107:STAT: central_tiler_frac=4
+     0.0ms [  INFO ]  tiler.cc:108:STAT: central_tiler_concurrency=1
+     0.0ms [  INFO ]  tiler.cc:109:STAT: central_tiler_height=8
+     0.0ms [  INFO ]  tiler.cc:110:STAT: central_tiler_tcm_limit=100
+     0.0ms [WARNING]  tiling.h:242:WARNING:Tried to assign requirement of chunk=0 to dim=0, but 10280000001c (q::Gather.fp16) does not have a valid splitting rule. Defaulting to original dim size (1).
+     0.0ms [WARNING]  tiling.h:242:WARNING:Tried to assign requirement of chunk=0 to dim=1, but 10280000001c (q::Gather.fp16) does not have a valid splitting rule. Defaulting to original dim size (1).
+     0.0ms [WARNING]  tiling.h:242:WARNING:Tried to assign requirement of chunk=0 to dim=2, but 10280000001c (q::Gather.fp16) does not have a valid splitting rule. Defaulting to original dim size (1).
+     0.0ms [WARNING]  tiling.h:242:WARNING:Tried to assign requirement of chunk=0 to dim=0, but 102100000024 (q::Cast) does not have a valid splitting rule. Defaulting to original dim size (1).
+     0.0ms [  INFO ]  graph_prepare.cc:1637:do_prepare2 with num_nsps = 1
+     0.0ms [  INFO ]  graph_prepare.cc:1836:Create supertiles
+     0.0ms [  INFO ]  supertile.cc:363:STAT: num_supertiles=3
+     0.0ms [  INFO ]  supertile.cc:364:STAT: num_subtiles=11
+     0.0ms [  INFO ]  graph_prepare.cc:1898:Scheduling with sched_threshold_ratio = 0.75000, df_max_tcm_ratio = 0.93750, df_sv_max_tcm_ratio = 0.97000
+     0.0ms [  INFO ]  graph_prepare.cc:2071:combine_fill_ops
+     0.0ms [  INFO ]  graph_prepare.cc:2091:marking_weights
+     0.0ms [  INFO ]  graph_prepare.cc:2130:do_split_fork_join_oplist
+     0.0ms [  INFO ]  graph_prepare.cc:2156:assign_blocks_to_spillfill_mgrps
+     0.0ms [  INFO ]  graph_prepare.cc:2158:done assign_blocks_to_spillfill_mgrps
+     0.0ms [  INFO ]  graph_prepare.cc:2438:rewrite_opmap_for_spillfill
+     0.0ms [  INFO ]  graph_prepare.cc:2440:done rewrite_opmap_for_spillfill
+     0.0ms [  INFO ]  graph_prepare.cc:6621:link_source_destructive_operands
+     0.0ms [  INFO ]  graph_prepare.cc:6714:set_tcm_pool
+     0.0ms [  INFO ]  graph_prepare.cc:6716:set_largest_memory_alloc_size
+     0.0ms [  INFO ]  graph_prepare.cc:6719:allocate_tcm_blocks
+     0.0ms [  INFO ]  vtcm_alloc.cc:1913:Running reserving version of VTCM allocator.
+     0.0ms [  INFO ]  vtcm_alloc.cc:1959:Ran 1 internal passes of VTCM allocation.
+     0.0ms [  INFO ]  graph_prepare.cc:6722:done allocate_tcm_blocks
+     0.0ms [  INFO ]  graph_prepare.cc:2461:ALLOCATE SUCCESSFUL
+     0.0ms [  INFO ]  grdep_fillcombine.cc:390:combine overlapping fill: bw_read = 0, bw_overlap = 0 (nan%)
+     0.0ms [  INFO ]  grdep_fillcombine.cc:391:STAT: bw_read=0
+     0.0ms [  INFO ]  grdep_fillcombine.cc:392:STAT: bw_overlap=0
+INFO: [qnn_compiler_plugin.cc:460] Graph composed
+INFO: [qnn_compiler_plugin.cc:450] Composing graph
+INFO: [qnn_compiler_plugin.cc:454] Entry point name: qnn_partition_1
+     0.0ms [  INFO ]  graph_prepare.cc:2692:order_dma_join_operations
+     0.0ms [  INFO ]  graph_prepare.cc:2695:design_spill_fill_area
+     0.0ms [  INFO ]  graph_prepare.cc:2818:do_prepare2_late
+     0.0ms [  INFO ]  graph_prepare.cc:2870:allocate_plain_blocks
+     0.0ms [  INFO ]  mem_overlap.cc:170:graph @0 has 3 x256B of non-tcm alloc
+     0.0ms [  INFO ]  mem_overlap.cc:173:no reused plain allocations in graph
+     0.0ms [  INFO ]  graph_prepare.cc:2986:assign_dma_checkpoints
+     0.0ms [  INFO ]  grdep_spillfill.cc:2301:Assigned checkpoints to 2 dma ops out of 3; max in-flight = 2
+     0.0ms [  INFO ]  graph_prepare.cc:2989:late_construct_ops
+     0.0ms [  INFO ]  graph_prepare.cc:2993:assign_run_checkpoints
+     0.0ms [  INFO ]  grdep_checkpoints.cc:663:Insert 2 Sync op(s)
+     0.0ms [  INFO ]  grdep_checkpoints.cc:765:Assign checkpoints to 20 ops
+     0.0ms [  INFO ]  grdep_checkpoints.cc:794:Done setting up 0 checkpoints
+
+     0.0ms [  INFO ]  graph_prepare.cc:2997:finalize_runlist
+     0.0ms [  INFO ]  grdep_main.cc:1961:STAT: before_unravel_supertiles=38
+     0.0ms [  INFO ]  grdep_main.cc:1962:STAT: after_unravel_supertiles=46
+     0.0ms [  INFO ]  grdep_main.cc:1968:finalize_runlist: in_runlist=34, runlist = 25 + 21 vec + 0 mtx + 0 elt + 0 non-run; pending_dummy_ops = 0, const tensors = 14 of 17
+     0.0ms [  INFO ]  graph_prepare.cc:3002:done finalize_runlist
+     0.0ms [  INFO ]  graph_prepare.cc:3008:Set physical pointers within all tensors
+     0.0ms [  INFO ]  graph_prepare.cc:3012:Done setting physical pointers within all tensors
+     0.0ms [  INFO ]  graph_prepare.cc:3019:STAT: prepare_ms=69
+     0.0ms [  INFO ]  graph_prepare.cc:3020:STAT: prepare_cyc=69665834
+     0.0ms [  INFO ]  graph_prepare.cc:3035:STAT: prepare_mem_free_ms=0
+     0.0ms [  INFO ]  graph_prepare.cc:3036:STAT: prepare_mem_free_cyc=0
+     0.0ms [  INFO ]  graph_prepare.cc:2823:done do_prepare2_late
+     0.0ms [  INFO ]  graph_prepare.cc:2829:compile
+     0.0ms [  INFO ]  graph_prepare.cc:2831:done compile
+     0.0ms [  INFO ]  graph_prepare.cc:2833:os_cleang
+     0.0ms [  INFO ]  graph_prepare.cc:2835:done os_cleang
+     0.0ms [  INFO ]  vtcm_wrapper.cc:233:0x7fc73ac9d8 Releasing Cache
+     0.0ms [  INFO ]  graph.cc:2441:256: Vec workers synced.
+     0.0ms [  INFO ]  QnnDsp <I> Calculating graph buffer for graph of size 335564800
+     0.0ms [  INFO ]  graph_prepare.cc:764:STAT: crated_byte_estimate=2888
+     0.0ms [  INFO ]  fa_alloc.cc:2439:STAT: alloca_pickle_base=12288
+     0.0ms [  INFO ]  fa_alloc.cc:2440:STAT: alloca_pickle_const_extent=335552512
+     0.0ms [  INFO ]  fa_alloc.cc:2441:STAT: alloca_io_tensor=16384
+     0.0ms [  INFO ]  fa_alloc.cc:2442:STAT: alloca_mempool_ddr=768
+     0.0ms [  INFO ]  fa_alloc.cc:2443:STAT: alloca_mempool_spillfill_near=0
+     0.0ms [  INFO ]  fa_alloc.cc:2444:STAT: alloca_mempool_spillfill_far=0
+     0.0ms [  INFO ]  fa_alloc.cc:2445:STAT: alloca_mempool_const=335547904
+     0.0ms [  INFO ]  fa_alloc.cc:2458:STAT: alloca_est_total=335569664
+     0.0ms [  INFO ]  graph_prepare.cc:764:STAT: crated_byte_estimate=2888
+     0.0ms [  INFO ]  fa_alloc.cc:2439:STAT: alloca_pickle_base=12288
+     0.0ms [  INFO ]  fa_alloc.cc:2440:STAT: alloca_pickle_const_extent=335552512
+     0.0ms [  INFO ]  fa_alloc.cc:2441:STAT: alloca_io_tensor=16384
+     0.0ms [  INFO ]  fa_alloc.cc:2442:STAT: alloca_mempool_ddr=768
+     0.0ms [  INFO ]  fa_alloc.cc:2443:STAT: alloca_mempool_spillfill_near=0
+     0.0ms [  INFO ]  fa_alloc.cc:2444:STAT: alloca_mempool_spillfill_far=0
+     0.0ms [  INFO ]  fa_alloc.cc:2445:STAT: alloca_mempool_const=335547904
+     0.0ms [  INFO ]  fa_alloc.cc:2458:STAT: alloca_est_total=335569664
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_finalize done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_create started for graph qnn_partition_1
+     0.0ms [  INFO ]  graph_registry.cc:553:[DefaultInitStatus] Graph 257 set to default init state
+     0.0ms [WARNING]  QnnDsp <W> Sanitizing the value for hvx_threads and setting to default
+     0.0ms [  INFO ]  QnnDsp <I> Number of existing contexts: 3, graphs: 6
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_create done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor started, graph = 0x6
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor graph 6 
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor done. graph = 0x6, status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor started, graph = 0x6
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor graph 6 
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor done. graph = 0x6, status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor started, graph = 0x6
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor graph 6 
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor done. graph = 0x6, status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode started.
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor started, graph = 0x6
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor graph 6 
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor done. graph = 0x6, status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor started, graph = 0x6
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor graph 6 
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor done. graph = 0x6, status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode started.
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor started, graph = 0x6
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor graph 6 
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor done. graph = 0x6, status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode started.
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor started, graph = 0x6
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor graph 6 
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor done. graph = 0x6, status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode started.
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor started, graph = 0x6
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor graph 6 
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor done. graph = 0x6, status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode started.
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor started, graph = 0x6
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor graph 6 
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor done. graph = 0x6, status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor started, graph = 0x6
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor graph 6 
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor done. graph = 0x6, status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode started.
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor started, graph = 0x6
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor graph 6 
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor done. graph = 0x6, status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode started.
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor started, graph = 0x6
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor graph 6 
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor done. graph = 0x6, status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor started, graph = 0x6
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor graph 6 
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor done. graph = 0x6, status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode started.
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor started, graph = 0x6
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor graph 6 
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor done. graph = 0x6, status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode started.
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor started, graph = 0x6
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor graph 6 
+     0.0ms [  INFO ]  QnnDsp <I> QnnTensor_createGraphTensor done. graph = 0x6, status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode started.
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_addNode done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_finalize started, graph = 0x6
+     0.0ms [  INFO ]  prepare_options.cc:31:STAT: optimization_level=3
+     0.0ms [  INFO ]  prepare_options.cc:337:STAT: soc_type=SM8750
+     0.0ms [  INFO ]  graph_prepare.cc:1121:using no reorder (default)
+     0.0ms [  INFO ]  vtcm_wrapper.cc:81:VtcmWrapper init shared backup buffer is disabled
+     0.0ms [  INFO ]  vtcm_wrapper.cc:104:Allocated 8388608 bit DDR yield buffer 0xb400006d2fef1000.  VTCM is at 0xb400006d1a80d000
+     0.0ms [  INFO ]  vtcm_wrapper.cc:124:VTCM: total_sz=8388608, sz=8388608, off=0, ctx=0 (0xb400006d1a80d000-0xb400006d1b00d000)
+     0.0ms [  INFO ]  vtcm_wrapper.cc:214:0x7fc73ac810 Acquiring Cache
+     0.0ms [  INFO ]  tiler.cc:100:STAT: central tiler kb from frac=512
+     0.0ms [  INFO ]  tiler.cc:103:STAT: central_tile_kb=512
+     0.0ms [  INFO ]  tiler.cc:106:STAT: central_tiler_supertile=1
+     0.0ms [  INFO ]  tiler.cc:107:STAT: central_tiler_frac=4
+     0.0ms [  INFO ]  tiler.cc:108:STAT: central_tiler_concurrency=1
+     0.0ms [  INFO ]  tiler.cc:109:STAT: central_tiler_height=8
+     0.0ms [  INFO ]  tiler.cc:110:STAT: central_tiler_tcm_limit=100
+     0.0ms [WARNING]  tiling.h:242:WARNING:Tried to assign requirement of chunk=0 to dim=0, but 102800000030 (q::Gather.fp16) does not have a valid splitting rule. Defaulting to original dim size (1).
+     0.0ms [WARNING]  tiling.h:242:WARNING:Tried to assign requirement of chunk=0 to dim=1, but 102800000030 (q::Gather.fp16) does not have a valid splitting rule. Defaulting to original dim size (1).
+     0.0ms [WARNING]  tiling.h:242:WARNING:Tried to assign requirement of chunk=0 to dim=2, but 102800000030 (q::Gather.fp16) does not have a valid splitting rule. Defaulting to original dim size (128).
+     0.0ms [WARNING]  tiling.h:242:WARNING:Tried to assign requirement of chunk=0 to dim=0, but 102100000038 (q::Cast) does not have a valid splitting rule. Defaulting to original dim size (1).
+     0.0ms [  INFO ]  graph_prepare.cc:1637:do_prepare2 with num_nsps = 1
+     0.0ms [  INFO ]  graph_prepare.cc:1836:Create supertiles
+     0.0ms [  INFO ]  supertile.cc:363:STAT: num_supertiles=21
+     0.0ms [  INFO ]  supertile.cc:364:STAT: num_subtiles=126
+     0.0ms [  INFO ]  graph_prepare.cc:1898:Scheduling with sched_threshold_ratio = 0.75000, df_max_tcm_ratio = 0.93750, df_sv_max_tcm_ratio = 0.97000
+     0.0ms [  INFO ]  graph_prepare.cc:2071:combine_fill_ops
+     0.0ms [  INFO ]  graph_prepare.cc:2091:marking_weights
+     0.0ms [  INFO ]  graph_prepare.cc:2130:do_split_fork_join_oplist
+     0.0ms [  INFO ]  graph_prepare.cc:2156:assign_blocks_to_spillfill_mgrps
+     0.0ms [  INFO ]  graph_prepare.cc:2158:done assign_blocks_to_spillfill_mgrps
+     0.0ms [  INFO ]  graph_prepare.cc:2438:rewrite_opmap_for_spillfill
+     0.0ms [  INFO ]  graph_prepare.cc:2440:done rewrite_opmap_for_spillfill
+     0.0ms [  INFO ]  graph_prepare.cc:6621:link_source_destructive_operands
+     0.0ms [  INFO ]  graph_prepare.cc:6714:set_tcm_pool
+     0.0ms [  INFO ]  graph_prepare.cc:6716:set_largest_memory_alloc_size
+     0.0ms [  INFO ]  graph_prepare.cc:6719:allocate_tcm_blocks
+     0.0ms [  INFO ]  vtcm_alloc.cc:1913:Running reserving version of VTCM allocator.
+     0.0ms [  INFO ]  vtcm_alloc.cc:1959:Ran 1 internal passes of VTCM allocation.
+     0.0ms [  INFO ]  graph_prepare.cc:6722:done allocate_tcm_blocks
+     0.0ms [  INFO ]  graph_prepare.cc:2461:ALLOCATE SUCCESSFUL
+     0.0ms [  INFO ]  grdep_fillcombine.cc:390:combine overlapping fill: bw_read = 0, bw_overlap = 0 (nan%)
+     0.0ms [  INFO ]  grdep_fillcombine.cc:391:STAT: bw_read=0
+     0.0ms [  INFO ]  grdep_fillcombine.cc:392:STAT: bw_overlap=0
+INFO: [qnn_compiler_plugin.cc:460] Graph composed
+INFO: [qnn_compiler_plugin.cc:472] Generating context binary
+     0.0ms [  INFO ]  graph_prepare.cc:2692:order_dma_join_operations
+     0.0ms [  INFO ]  graph_prepare.cc:2695:design_spill_fill_area
+     0.0ms [  INFO ]  graph_prepare.cc:2818:do_prepare2_late
+     0.0ms [  INFO ]  graph_prepare.cc:2870:allocate_plain_blocks
+     0.0ms [  INFO ]  mem_overlap.cc:170:graph @0 has 4 x256B of non-tcm alloc
+     0.0ms [  INFO ]  mem_overlap.cc:173:no reused plain allocations in graph
+     0.0ms [  INFO ]  graph_prepare.cc:2986:assign_dma_checkpoints
+     0.0ms [  INFO ]  grdep_spillfill.cc:2301:Assigned checkpoints to 2 dma ops out of 3; max in-flight = 2
+     0.0ms [  INFO ]  graph_prepare.cc:2989:late_construct_ops
+     0.0ms [  INFO ]  graph_prepare.cc:2993:assign_run_checkpoints
+     0.0ms [  INFO ]  grdep_checkpoints.cc:663:Insert 6 Sync op(s)
+     0.0ms [  INFO ]  grdep_checkpoints.cc:765:Assign checkpoints to 49 ops
+     0.0ms [  INFO ]  grdep_checkpoints.cc:794:Done setting up 0 checkpoints
+
+     0.0ms [  INFO ]  graph_prepare.cc:2997:finalize_runlist
+     0.0ms [  INFO ]  grdep_main.cc:1961:STAT: before_unravel_supertiles=92
+     0.0ms [  INFO ]  grdep_main.cc:1962:STAT: after_unravel_supertiles=197
+     0.0ms [  INFO ]  grdep_main.cc:1968:finalize_runlist: in_runlist=88, runlist = 54 + 143 vec + 0 mtx + 0 elt + 0 non-run; pending_dummy_ops = 0, const tensors = 19 of 39
+     0.0ms [  INFO ]  graph_prepare.cc:3002:done finalize_runlist
+     0.0ms [  INFO ]  graph_prepare.cc:3008:Set physical pointers within all tensors
+     0.0ms [  INFO ]  graph_prepare.cc:3012:Done setting physical pointers within all tensors
+     0.0ms [  INFO ]  graph_prepare.cc:3019:STAT: prepare_ms=85
+     0.0ms [  INFO ]  graph_prepare.cc:3020:STAT: prepare_cyc=85206094
+     0.0ms [  INFO ]  graph_prepare.cc:3035:STAT: prepare_mem_free_ms=0
+     0.0ms [  INFO ]  graph_prepare.cc:3036:STAT: prepare_mem_free_cyc=105
+     0.0ms [  INFO ]  graph_prepare.cc:2823:done do_prepare2_late
+     0.0ms [  INFO ]  graph_prepare.cc:2829:compile
+     0.0ms [  INFO ]  graph_prepare.cc:2831:done compile
+     0.0ms [  INFO ]  graph_prepare.cc:2833:os_cleang
+     0.0ms [  INFO ]  graph_prepare.cc:2835:done os_cleang
+     0.0ms [  INFO ]  vtcm_wrapper.cc:233:0x7fc73ac9d8 Releasing Cache
+     0.0ms [  INFO ]  graph.cc:2441:257: Vec workers synced.
+     0.0ms [  INFO ]  QnnDsp <I> Calculating graph buffer for graph of size 335577088
+     0.0ms [  INFO ]  graph_prepare.cc:764:STAT: crated_byte_estimate=25420
+     0.0ms [  INFO ]  fa_alloc.cc:2439:STAT: alloca_pickle_base=24576
+     0.0ms [  INFO ]  fa_alloc.cc:2440:STAT: alloca_pickle_const_extent=335552512
+     0.0ms [  INFO ]  fa_alloc.cc:2441:STAT: alloca_io_tensor=172032
+     0.0ms [  INFO ]  fa_alloc.cc:2442:STAT: alloca_mempool_ddr=1024
+     0.0ms [  INFO ]  fa_alloc.cc:2443:STAT: alloca_mempool_spillfill_near=0
+     0.0ms [  INFO ]  fa_alloc.cc:2444:STAT: alloca_mempool_spillfill_far=0
+     0.0ms [  INFO ]  fa_alloc.cc:2445:STAT: alloca_mempool_const=335547904
+     0.0ms [  INFO ]  fa_alloc.cc:2458:STAT: alloca_est_total=335725568
+     0.0ms [  INFO ]  graph_prepare.cc:764:STAT: crated_byte_estimate=25420
+     0.0ms [  INFO ]  fa_alloc.cc:2439:STAT: alloca_pickle_base=24576
+     0.0ms [  INFO ]  fa_alloc.cc:2440:STAT: alloca_pickle_const_extent=335552512
+     0.0ms [  INFO ]  fa_alloc.cc:2441:STAT: alloca_io_tensor=172032
+     0.0ms [  INFO ]  fa_alloc.cc:2442:STAT: alloca_mempool_ddr=1024
+     0.0ms [  INFO ]  fa_alloc.cc:2443:STAT: alloca_mempool_spillfill_near=0
+     0.0ms [  INFO ]  fa_alloc.cc:2444:STAT: alloca_mempool_spillfill_far=0
+     0.0ms [  INFO ]  fa_alloc.cc:2445:STAT: alloca_mempool_const=335547904
+     0.0ms [  INFO ]  fa_alloc.cc:2458:STAT: alloca_est_total=335725568
+     0.0ms [  INFO ]  QnnDsp <I> QnnGraph_finalize done. status 0x0
+     0.0ms [  INFO ]  QnnDsp <I> QnnContext_getBinarySize started. context = 0x3
+     0.0ms [  INFO ]  QnnDsp <I> QnnContext_getBinarySize done successfully. context = 0x3
+     0.0ms [  INFO ]  QnnDsp <I> QnnContext_getBinary started. context = 0x3
+     0.0ms [  INFO ]  QnnDsp <I> QnnContext_getBinary done successfully. conteINFO: [qnn_manager.cc:334] Serialized a context bin of size (bytes): 671182848
+
+INFO: [qnn_compiler_plugin.cc:475] Context binary 0 generated
+INFO: [compiled_model.cc:679] 1 compiler plugins were applied successfully: Qualcomm compiler plugin (ver 0.1.0)
+WARNING: [compiled_model.cc:681] Plugin errs: 
+INFO: [compiled_model.cc:1028] JIT compilation changed model, reserializing...
+INFO: [compiled_model.cc:864] Applying accelerator NpuAccelerator
+INFO: [compiled_model.cc:900] Applied accelerator NpuAccelerator successfully
+I0000 00:00:1772534915.136816   22114 llm_litert_npu_compiled_model_executor.cc:745] ResolveSharedOutputNames signature='prefill_rope_128' auxiliary_outputs=[pos_emb_cos, pos_emb_sin, pos_emb_local_sin, pos_emb_local_cos] gemma_inputs=[embeddings, mask_global, mask_local, pos_emb_cos, pos_emb_local_cos, pos_emb_local_sin, pos_emb_sin] shared_outputs=[pos_emb_cos, pos_emb_sin, pos_emb_local_sin, pos_emb_local_cos]
+I0000 00:00:1772534915.136869   22114 llm_litert_npu_compiled_model_executor.cc:745] ResolveSharedOutputNames signature='decode_rope' auxiliary_outputs=[pos_emb_cos, pos_emb_sin, pos_emb_local_sin, pos_emb_local_cos] gemma_inputs=[embeddings, mask_global, mask_local, pos_emb_cos, pos_emb_local_cos, pos_emb_local_sin, pos_emb_sin] shared_outputs=[pos_emb_cos, pos_emb_sin, pos_emb_local_sin, pos_emb_local_cos]
+I0000 00:00:1772534915.136929   22114 llm_litert_npu_compiled_model_executor.cc:183] LITERT_LM_NPU_CACHE_UPDATE_BACKEND=host (default): using executor-side KV cache updates; TF_LITE_AUX only needs mask and RoPE signatures.
+ERROR: Stub operation invoked. This function should not be called. inputs=41 outputs=36 temporaries=0
+ERROR: Node number 0 (g†ëb) failed to invoke.
+ERROR: [litert_compiled_model.cc:161] Failed to invoke
+F0000 00:00:1772534915.177068   22114 litert_lm_advanced_main.cc:257] Check failed: MainHelper(argc, argv) is OK (INTERNAL: result: Inference warmup run for Gemma3 (prefill) failed.Failed to invoke the compiled model) 
+*** Check failure stack trace: ***
+Aborted 

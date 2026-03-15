@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="com.qidk.fastvlm.speech.WhisperKitSttInstrumentedTest" tests="1" failures="0" errors="0" skipped="0" time="5.5" timestamp="2026-03-15T15:21:07" hostname="localhost">
+  <properties>
+    <property name="device" value="Sun for arm64 - 15" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="transcribesShortWavClipOnNpu" classname="com.qidk.fastvlm.speech.WhisperKitSttInstrumentedTest" time="4.888" />
+</testsuite>

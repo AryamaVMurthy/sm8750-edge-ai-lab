@@ -1,0 +1,84 @@
+baseline rc=0 invalid=20 nan= bangs=20 log=/home/aryamavmurthy/work/VLM_App/benchmarks/litert_matrix_20260314/logs/fastvlm_gpu_disablecache_baseline.log
+  !
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb400006fb0e725a0, name=CpuAccelerator
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb400006fb0e6e9b0, name=LiteRT GPU
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb400006fb0e76190, name=CpuAccelerator
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb400006fb0e88100, name=LiteRT GPU
+  I0000 00:00:1772471909.373554   13638 threadpool.cc:46] ThreadPool 'engine': Shutting down...
+  I0000 00:00:1772471909.373615   13722 threadpool.cc:157] ThreadPool 'engine': Worker thread stopped.
+  I0000 00:00:1772471909.373710   13638 threadpool.cc:65] ThreadPool 'engine': Shutdown complete.
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb400006fb0eab250, name=CpuAccelerator
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb400006fb0e6dd70, name=LiteRT GPU
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb400006fb0e74130, name=CpuAccelerator
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb400006fb0e7c0f0, name=LiteRT GPU
+
+cpu_sampler rc=0 invalid= nan= bangs=20 log=/home/aryamavmurthy/work/VLM_App/benchmarks/litert_matrix_20260314/logs/fastvlm_gpu_disablecache_cpu_sampler.log
+  I0000 00:00:1772471916.359337   13737 session_basic.cc:838] RunPrefillAsync status: OK
+  I0000 00:00:1772471916.359691   13737 session_basic.cc:1004] RunDecodeAsync
+  !!!!!!!!!!!!!!!!!!!!
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb4000070a1529f60, name=CpuAccelerator
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb4000070a153b8b0, name=LiteRT GPU
+  I0000 00:00:1772471916.739562   13726 threadpool.cc:46] ThreadPool 'engine': Shutting down...
+  I0000 00:00:1772471916.739596   13737 threadpool.cc:157] ThreadPool 'engine': Worker thread stopped.
+  I0000 00:00:1772471916.739681   13726 threadpool.cc:65] ThreadPool 'engine': Shutdown complete.
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb4000070a155f090, name=CpuAccelerator
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb4000070a1522240, name=LiteRT GPU
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb4000070a1529ef0, name=CpuAccelerator
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb4000070a152fb40, name=LiteRT GPU
+
+ext_tensor rc=0 invalid= nan= bangs=0 log=/home/aryamavmurthy/work/VLM_App/benchmarks/litert_matrix_20260314/logs/fastvlm_gpu_disablecache_ext_tensor.log
+  I0000 00:00:1772471922.635959   13746 threadpool.cc:86] ThreadPool 'engine': Created a worker thread since all 0 worker threads are (supposed to be) busy.
+  I0000 00:00:1772471923.293762   13841 session_basic.cc:838] RunPrefillAsync status: INVALID_ARGUMENT: The byte offset and the total number of bytes to be written must not exceed the size of the output tensor. Byte offset: 0. Bytes per token: 3584. Number of tokens: 274. Output tensor bytes: 2240
+  The byte offset and the total number of bytes to be written must not exceed the size of the output tensor. Byte offset: 0. Bytes per token: 3584. Number of tokens: 274. Output tensor bytes: 2240
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb400007be1188320, name=CpuAccelerator
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb400007be1170290, name=LiteRT GPU
+  I0000 00:00:1772471923.294509   13746 threadpool.cc:46] ThreadPool 'engine': Shutting down...
+  I0000 00:00:1772471923.294542   13841 threadpool.cc:157] ThreadPool 'engine': Worker thread stopped.
+  I0000 00:00:1772471923.294620   13746 threadpool.cc:65] ThreadPool 'engine': Shutdown complete.
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb400007be11a8760, name=CpuAccelerator
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb400007be116a2c0, name=LiteRT GPU
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb400007be1172c90, name=CpuAccelerator
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb400007be117b820, name=LiteRT GPU
+
+ext_tensor_cpu_sampler rc=0 invalid= nan= bangs=0 log=/home/aryamavmurthy/work/VLM_App/benchmarks/litert_matrix_20260314/logs/fastvlm_gpu_disablecache_ext_tensor_cpu_sampler.log
+  I0000 00:00:1772471929.175070   13845 threadpool.cc:86] ThreadPool 'engine': Created a worker thread since all 0 worker threads are (supposed to be) busy.
+  I0000 00:00:1772471929.835840   13856 session_basic.cc:838] RunPrefillAsync status: INVALID_ARGUMENT: The byte offset and the total number of bytes to be written must not exceed the size of the output tensor. Byte offset: 0. Bytes per token: 3584. Number of tokens: 274. Output tensor bytes: 2240
+  The byte offset and the total number of bytes to be written must not exceed the size of the output tensor. Byte offset: 0. Bytes per token: 3584. Number of tokens: 274. Output tensor bytes: 2240
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb400007ce2437590, name=CpuAccelerator
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb400007ce2420530, name=LiteRT GPU
+  I0000 00:00:1772471929.836454   13845 threadpool.cc:46] ThreadPool 'engine': Shutting down...
+  I0000 00:00:1772471929.836475   13856 threadpool.cc:157] ThreadPool 'engine': Worker thread stopped.
+  I0000 00:00:1772471929.836540   13845 threadpool.cc:65] ThreadPool 'engine': Shutdown complete.
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb400007ce2458d80, name=CpuAccelerator
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb400007ce2419ae0, name=LiteRT GPU
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb400007ce2423160, name=CpuAccelerator
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb400007ce242bd60, name=LiteRT GPU
+
+no_weight_convert rc=0 invalid=20 nan= bangs=20 log=/home/aryamavmurthy/work/VLM_App/benchmarks/litert_matrix_20260314/logs/fastvlm_gpu_disablecache_no_weight_convert.log
+  !
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb40000703006e5e0, name=CpuAccelerator
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb40000703006e1f0, name=LiteRT GPU
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb400007030073890, name=CpuAccelerator
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb400007030084ca0, name=LiteRT GPU
+  I0000 00:00:1772471944.154081   13860 threadpool.cc:46] ThreadPool 'engine': Shutting down...
+  I0000 00:00:1772471944.154125   13881 threadpool.cc:157] ThreadPool 'engine': Worker thread stopped.
+  I0000 00:00:1772471944.154234   13860 threadpool.cc:65] ThreadPool 'engine': Shutdown complete.
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb4000070300a7e60, name=CpuAccelerator
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb40000703006a0c0, name=LiteRT GPU
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb400007030072630, name=CpuAccelerator
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb400007030078520, name=LiteRT GPU
+
+combo rc=0 invalid= nan= bangs=0 log=/home/aryamavmurthy/work/VLM_App/benchmarks/litert_matrix_20260314/logs/fastvlm_gpu_disablecache_combo.log
+  I0000 00:00:1772471957.355127   13886 threadpool.cc:86] ThreadPool 'engine': Created a worker thread since all 0 worker threads are (supposed to be) busy.
+  I0000 00:00:1772471958.015898   13908 session_basic.cc:838] RunPrefillAsync status: INVALID_ARGUMENT: The byte offset and the total number of bytes to be written must not exceed the size of the output tensor. Byte offset: 0. Bytes per token: 3584. Number of tokens: 274. Output tensor bytes: 2240
+  The byte offset and the total number of bytes to be written must not exceed the size of the output tensor. Byte offset: 0. Bytes per token: 3584. Number of tokens: 274. Output tensor bytes: 2240
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb400007284791720, name=CpuAccelerator
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb40000728477af80, name=LiteRT GPU
+  I0000 00:00:1772471958.016524   13886 threadpool.cc:46] ThreadPool 'engine': Shutting down...
+  I0000 00:00:1772471958.016561   13908 threadpool.cc:157] ThreadPool 'engine': Worker thread stopped.
+  I0000 00:00:1772471958.016645   13886 threadpool.cc:65] ThreadPool 'engine': Shutdown complete.
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb4000072847b3300, name=CpuAccelerator
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb4000072847755d0, name=LiteRT GPU
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb40000728477d670, name=CpuAccelerator
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb400007284785f60, name=LiteRT GPU
+

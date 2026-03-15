@@ -1,0 +1,164 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1772478001.467037   24222 litert_lm_lib.cc:113] Model path: /data/local/tmp/graphpilot_edge/gemma3-1b-it-int4.litertlm
+I0000 00:00:1772478001.467174   24222 litert_lm_lib.cc:127] Choose backend: gpu_artisan
+I0000 00:00:1772478001.467184   24222 litert_lm_lib.cc:244] executor_settings: backend: GPU_ARTISAN
+backend_config:
+num_output_candidates: 1
+wait_for_weight_uploads: false
+num_decode_steps_per_sync: 1
+sequence_batch_size: 0
+supported_lora_ranks: vector of 0 elements: []
+max_top_k: 1
+enable_decode_logits: false
+enable_external_embeddings: false
+use_submodel: false
+
+max_tokens: 0
+activation_data_type: Not set
+max_num_images: 1
+lora_rank: 0
+cache_dir: 
+cache_file: Not set
+litert_dispatch_lib_dir: Not set
+model_assets: model_path: /data/local/tmp/graphpilot_edge/gemma3-1b-it-int4.litertlm
+fake_weights_mode: FAKE_WEIGHTS_NONE
+
+advanced_settings: prefill_batch_sizes: []
+num_output_candidates: 1
+configure_magic_numbers: true
+verify_magic_numbers: false
+clear_kv_cache_before_prefill: true
+num_logits_to_print_after_decode: 4
+gpu_madvise_original_shared_tensors: true
+is_benchmark: false
+preferred_device_substr: 
+num_threads_to_upload: -1
+num_threads_to_compile: -1
+convert_weights_on_gpu: true
+wait_for_weights_conversion_complete_in_benchmark: true
+optimize_shader_compilation: true
+cache_compiled_shaders_only: false
+share_constant_tensors: true
+sampler_handles_input: true
+allow_src_quantized_fc_conv_ops: Not set
+
+
+I0000 00:00:1772478001.467199   24222 litert_lm_lib.cc:251] vision_executor_settings: not set
+I0000 00:00:1772478001.467202   24222 litert_lm_lib.cc:257] audio_executor_settings: not set
+I0000 00:00:1772478001.467205   24222 litert_lm_lib.cc:712] Creating engine
+I0000 00:00:1772478001.467215   24222 litert_lm_loader.cc:125] LitertLmLoader::Initialize
+I0000 00:00:1772478001.467226   24222 litert_lm_loader.cc:148] mmap_status is ok
+I0000 00:00:1772478001.467233   24222 litert_lm_loader.cc:154] status: OK
+I0000 00:00:1772478001.467236   24222 litert_lm_loader.cc:155] major_version: 1
+I0000 00:00:1772478001.467240   24222 litert_lm_loader.cc:156] minor_version: 0
+I0000 00:00:1772478001.467244   24222 litert_lm_loader.cc:157] patch_version: 0
+I0000 00:00:1772478001.467248   24222 litert_lm_loader.cc:208] section_index: 0
+I0000 00:00:1772478001.467252   24222 litert_lm_loader.cc:209] section_data_type: LlmMetadataProto
+I0000 00:00:1772478001.467255   24222 litert_lm_loader.cc:211] section_begin_offset: 16384
+I0000 00:00:1772478001.467259   24222 litert_lm_loader.cc:212] section_end_offset: 16498
+I0000 00:00:1772478001.467263   24222 litert_lm_loader.cc:208] section_index: 1
+I0000 00:00:1772478001.467268   24222 litert_lm_loader.cc:209] section_data_type: SP_Tokenizer
+I0000 00:00:1772478001.467272   24222 litert_lm_loader.cc:211] section_begin_offset: 32768
+I0000 00:00:1772478001.467276   24222 litert_lm_loader.cc:212] section_end_offset: 4721842
+I0000 00:00:1772478001.467282   24222 litert_lm_loader.cc:189] model_type: TF_LITE_PREFILL_DECODE
+I0000 00:00:1772478001.467288   24222 litert_lm_loader.cc:208] section_index: 2
+I0000 00:00:1772478001.467293   24222 litert_lm_loader.cc:209] section_data_type: TFLiteModel
+I0000 00:00:1772478001.467298   24222 litert_lm_loader.cc:211] section_begin_offset: 4734976
+I0000 00:00:1772478001.467303   24222 litert_lm_loader.cc:212] section_end_offset: 584413712
+W0000 00:00:1772478001.515143   24222 litert_lm_loader.h:143] TFLite model type: TF_LITE_PREFILL_DECODE not found for backend constraints. Skipping.
+W0000 00:00:1772478001.515213   24222 litert_lm_loader.h:143] TFLite model type: TF_LITE_VISION_ENCODER not found for backend constraints. Skipping.
+W0000 00:00:1772478001.515225   24222 litert_lm_loader.h:143] TFLite model type: TF_LITE_AUDIO_ENCODER_HW not found for backend constraints. Skipping.
+I0000 00:00:1772478001.515294   24222 engine_settings.cc:98] The Main backend constraint is not set.
+I0000 00:00:1772478001.515309   24222 engine_settings.cc:297] The validated engine settings: EngineSettings: 
+  MainExecutorSettings: backend: GPU_ARTISAN
+backend_config:
+num_output_candidates: 1
+wait_for_weight_uploads: false
+num_decode_steps_per_sync: 1
+sequence_batch_size: 0
+supported_lora_ranks: vector of 0 elements: []
+max_top_k: 1
+enable_decode_logits: false
+enable_external_embeddings: false
+use_submodel: false
+
+max_tokens: 4096
+activation_data_type: Not set
+max_num_images: 1
+lora_rank: 0
+cache_dir: 
+cache_file: Not set
+litert_dispatch_lib_dir: Not set
+model_assets: model_path: /data/local/tmp/graphpilot_edge/gemma3-1b-it-int4.litertlm
+fake_weights_mode: FAKE_WEIGHTS_NONE
+
+advanced_settings: prefill_batch_sizes: [14]
+num_output_candidates: 1
+configure_magic_numbers: true
+verify_magic_numbers: false
+clear_kv_cache_before_prefill: true
+num_logits_to_print_after_decode: 4
+gpu_madvise_original_shared_tensors: true
+is_benchmark: false
+preferred_device_substr: 
+num_threads_to_upload: -1
+num_threads_to_compile: -1
+convert_weights_on_gpu: true
+wait_for_weights_conversion_complete_in_benchmark: true
+optimize_shader_compilation: true
+cache_compiled_shaders_only: false
+share_constant_tensors: true
+sampler_handles_input: true
+allow_src_quantized_fc_conv_ops: true
+
+  LlmMetadata: goo.gle/debugstr    
+start_token {
+  token_ids {
+    ids: 2
+  }
+}
+stop_tokens {
+  token_ids {
+    ids: 106
+  }
+}
+stop_tokens {
+  token_ids {
+    ids: 1
+  }
+}
+prompt_templates {
+  user {
+    prefix: "<start_of_turn>user\n"
+    suffix: "<end_of_turn>\n"
+  }
+  model {
+    prefix: "<start_of_turn>model\n"
+    suffix: "<end_of_turn>\n"
+  }
+}
+sampler_params {
+}
+llm_model_type {
+  gemma3 {
+  }
+}
+jinja_prompt_template: "{{ bos_token }}\n{%- if messages[0][\'role\'] == \'system\' -%}\n    {%- if messages[0][\'content\'] is string -%}\n        {%- set first_user_prefix = messages[0][\'content\'] + \'\\n\\n\' -%}\n    {%- else -%}\n        {%- set first_user_prefix = messages[0][\'content\'][0][\'text\'] + \'\\n\\n\' -%}\n    {%- endif -%}\n    {%- set loop_messages = messages[1:] -%}\n{%- else -%}\n    {%- set first_user_prefix = \"\" -%}\n    {%- set loop_messages = messages -%}\n{%- endif -%}\n{%- for message in loop_messages -%}\n    {%- if (message[\'role\'] == \'user\') != (loop.index0 % 2 == 0) -%}\n        {{ raise_exception(\"Conversation roles must alternate user/assistant/user/assistant/...\") }}\n    {%- endif -%}\n    {%- if (message[\'role\'] == \'assistant\') -%}\n        {%- set role = \"model\" -%}\n    {%- else -%}\n        {%- set role = message[\'role\'] -%}\n    {%- endif -%}\n    {{ \'<start_of_turn>\' + role + \'\n\' + (first_user_prefix if loop.first else \"\") }}\n    {%- if message[\'content\'] is string -%}\n        {{ message[\'content\'] | trim }}\n    {%- elif message[\'content\'] is iterable -%}\n        {%- for item in message[\'content\'] -%}\n            {%- if item[\'type\'] == \'image\' -%}\n                {{ \'<start_of_image>\' }}\n            {%- elif item[\'type\'] == \'text\' -%}\n                {{ item[\'text\'] | trim }}\n            {%- endif -%}\n        {%- endfor -%}\n    {%- else -%}\n        {{ raise_exception(\"Invalid content type\") }}\n    {%- endif -%}\n    {{ \'<end_of_turn>\n\' }}\n{%- endfor -%}\n{%- if add_generation_prompt -%}\n    {{\'<start_of_turn>model\\n\'}}\n{%- endif -%}"
+  BenchmarkParams: Not set
+  VisionExecutorSettings: Not set
+  AudioExecutorSettings: Not set
+
+I0000 00:00:1772478001.515912   24222 engine_impl.cc:83] Setting dispatch library path from model_path parent: /data/local/tmp/graphpilot_edge
+I0000 00:00:1772478001.515924   24222 engine_impl.cc:85] Setting compiler plugin path from model_path parent: /data/local/tmp/graphpilot_edge
+INFO: [environment.cc:30] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:52] RegisterAccelerator: ptr=0xb40000716c94abb0, name=NpuAccelerator
+INFO: [auto_registration.cc:160] NPU accelerator registered.
+INFO: [auto_registration.cc:243] Loading GPU accelerator(libLiteRtGpuAccelerator.so).
+INFO: [accelerator_registry.cc:52] RegisterAccelerator: ptr=0xb40000716c94a0c0, name=LiteRT GPU
+INFO: [auto_registration.cc:251] Dynamically loaded GPU accelerator(libLiteRtGpuAccelerator.so) registered.
+INFO: [accelerator_registry.cc:52] RegisterAccelerator: ptr=0xb40000716c949090, name=CpuAccelerator
+INFO: [auto_registration.cc:283] CPU accelerator registered.
+F0000 00:00:1772478001.532062   24222 litert_lm_advanced_main.cc:252] Check failed: MainHelper(argc, argv) is OK (INVALID_ARGUMENT: Unsupported backend: 2) 
+*** Check failure stack trace: ***
+Aborted 
+rc=134

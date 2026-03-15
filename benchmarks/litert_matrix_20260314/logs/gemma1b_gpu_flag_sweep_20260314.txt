@@ -1,0 +1,27 @@
+baseline rc=1 invalid= nan= pad= log=/home/aryamavmurthy/work/VLM_App/benchmarks/litert_matrix_20260314/logs/gemma1b_gpu_baseline_clean.log
+  ERROR: Unknown command line flag 'cache_dir'
+
+cpu_sampler rc=1 invalid= nan= pad= log=/home/aryamavmurthy/work/VLM_App/benchmarks/litert_matrix_20260314/logs/gemma1b_gpu_cpu_sampler_clean.log
+  ERROR: Unknown command line flag 'cache_dir'
+
+ext_tensor rc=1 invalid= nan= pad= log=/home/aryamavmurthy/work/VLM_App/benchmarks/litert_matrix_20260314/logs/gemma1b_gpu_ext_tensor_clean.log
+  ERROR: Unknown command line flag 'cache_dir'
+
+ext_tensor_cpu_sampler rc=1 invalid= nan= pad= log=/home/aryamavmurthy/work/VLM_App/benchmarks/litert_matrix_20260314/logs/gemma1b_gpu_ext_tensor_cpu_sampler_clean.log
+  ERROR: Unknown command line flag 'cache_dir'
+
+no_weight_convert rc=1 invalid= nan= pad= log=/home/aryamavmurthy/work/VLM_App/benchmarks/litert_matrix_20260314/logs/gemma1b_gpu_no_weight_convert_clean.log
+  ERROR: Unknown command line flag 'cache_dir'
+
+no_weight_convert_cpu_sampler rc=1 invalid= nan= pad= log=/home/aryamavmurthy/work/VLM_App/benchmarks/litert_matrix_20260314/logs/gemma1b_gpu_no_weight_convert_cpu_sampler_clean.log
+  ERROR: Unknown command line flag 'cache_dir'
+
+no_share_consts rc=1 invalid= nan= pad= log=/home/aryamavmurthy/work/VLM_App/benchmarks/litert_matrix_20260314/logs/gemma1b_gpu_no_share_consts_clean.log
+  ERROR: Unknown command line flag 'cache_dir'
+
+sampler_no_input rc=1 invalid= nan= pad= log=/home/aryamavmurthy/work/VLM_App/benchmarks/litert_matrix_20260314/logs/gemma1b_gpu_sampler_no_input_clean.log
+  ERROR: Unknown command line flag 'cache_dir'
+
+combo rc=1 invalid= nan= pad= log=/home/aryamavmurthy/work/VLM_App/benchmarks/litert_matrix_20260314/logs/gemma1b_gpu_combo_clean.log
+  ERROR: Unknown command line flag 'cache_dir'
+

@@ -1,0 +1,759 @@
+--------- beginning of main
+03-03 10:21:27.102 17819 17819 I native  : I0000 00:00:1772533287.102042   17819 litert_lm_lib.cc:141] Model path: /data/local/tmp/litert_matrix_20260314/models/gemma3-270m-it-q8.qualcomm.sm8750.litertlm
+03-03 10:21:27.102 17819 17819 I native  : I0000 00:00:1772533287.102197   17819 litert_lm_lib.cc:155] Choose backend: npu
+03-03 10:21:27.102 17819 17819 I native  : I0000 00:00:1772533287.102206   17819 litert_lm_lib.cc:290] executor_settings: backend: NPU
+03-03 10:21:27.102 17819 17819 I native  : backend_config:
+03-03 10:21:27.102 17819 17819 I native  : num_output_candidates: 1
+03-03 10:21:27.102 17819 17819 I native  : wait_for_weight_uploads: false
+03-03 10:21:27.102 17819 17819 I native  : num_decode_steps_per_sync: 1
+03-03 10:21:27.102 17819 17819 I native  : sequence_batch_size: 0
+03-03 10:21:27.102 17819 17819 I native  : supported_lora_ranks: vector of 0 elements: []
+03-03 10:21:27.102 17819 17819 I native  : max_top_k: 1
+03-03 10:21:27.102 17819 17819 I native  : enable_decode_logits: false
+03-03 10:21:27.102 17819 17819 I native  : enable_external_embeddings: false
+03-03 10:21:27.102 17819 17819 I native  : use_submodel: false
+03-03 10:21:27.102 17819 17819 I native  : 
+03-03 10:21:27.102 17819 17819 I native  : max_tokens: 32
+03-03 10:21:27.102 17819 17819 I native  : activation_data_type: Not set
+03-03 10:21:27.102 17819 17819 I native  : max_num_images: 0
+03-03 10:21:27.102 17819 17819 I native  : lora_rank: 0
+03-03 10:21:27.102 17819 17819 I native  : cache_dir: 
+03-03 10:21:27.102 17819 17819 I native  : cache_file: Not set
+03-03 10:21:27.102 17819 17819 I native  : litert_dispatch_lib_dir: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs
+03-03 10:21:27.102 17819 17819 I native  : litert_runtime_lib_dir: Not set
+03-03 10:21:27.102 17819 17819 I native  : model_assets: model_path: /data/local/tmp/litert_matrix_20260314/models/gemma3-270m-it-q8.qualcomm.sm8750.litertlm
+03-03 10:21:27.102 17819 17819 I native  : fake_weights_mode: FAKE_WEIGHTS_NONE
+03-03 10:21:27.102 17819 17819 I native  : 
+03-03 10:21:27.102 17819 17819 I native  : advanced_settings: Not set
+03-03 10:21:27.102 17819 17819 I native  : 
+03-03 10:21:27.102 17819 17819 I native  : I0000 00:00:1772533287.102221   17819 litert_lm_lib.cc:297] vision_executor_settings: not set
+03-03 10:21:27.102 17819 17819 I native  : I0000 00:00:1772533287.102224   17819 litert_lm_lib.cc:303] audio_executor_settings: not set
+03-03 10:21:27.102 17819 17819 I native  : I0000 00:00:1772533287.102228   17819 litert_lm_lib.cc:758] Creating engine
+03-03 10:21:27.102 17819 17819 I native  : I0000 00:00:1772533287.102238   17819 litert_lm_loader.cc:125] LitertLmLoader::Initialize
+03-03 10:21:27.102 17819 17819 I native  : I0000 00:00:1772533287.102261   17819 litert_lm_loader.cc:148] mmap_status is ok
+03-03 10:21:27.102 17819 17819 I native  : I0000 00:00:1772533287.102267   17819 litert_lm_loader.cc:154] status: OK
+03-03 10:21:27.102 17819 17819 I native  : I0000 00:00:1772533287.102270   17819 litert_lm_loader.cc:155] major_version: 1
+03-03 10:21:27.102 17819 17819 I native  : I0000 00:00:1772533287.102274   17819 litert_lm_loader.cc:156] minor_version: 4
+03-03 10:21:27.102 17819 17819 I native  : I0000 00:00:1772533287.102277   17819 litert_lm_loader.cc:157] patch_version: 0
+03-03 10:21:27.102 17819 17819 I native  : I0000 00:00:1772533287.102281   17819 litert_lm_loader.cc:208] section_index: 0
+03-03 10:21:27.102 17819 17819 I native  : I0000 00:00:1772533287.102284   17819 litert_lm_loader.cc:209] section_data_type: LlmMetadataProto
+03-03 10:21:27.102 17819 17819 I native  : I0000 00:00:1772533287.102286   17819 litert_lm_loader.cc:211] section_begin_offset: 16384
+03-03 10:21:27.102 17819 17819 I native  : I0000 00:00:1772533287.102289   17819 litert_lm_loader.cc:212] section_end_offset: 16501
+03-03 10:21:27.102 17819 17819 I native  : I0000 00:00:1772533287.102292   17819 litert_lm_loader.cc:208] section_index: 1
+03-03 10:21:27.102 17819 17819 I native  : I0000 00:00:1772533287.102296   17819 litert_lm_loader.cc:209] section_data_type: SP_Tokenizer
+03-03 10:21:27.102 17819 17819 I native  : I0000 00:00:1772533287.102299   17819 litert_lm_loader.cc:211] section_begin_offset: 32768
+03-03 10:21:27.102 17819 17819 I native  : I0000 00:00:1772533287.102303   17819 litert_lm_loader.cc:212] section_end_offset: 4721840
+03-03 10:21:27.102 17819 17819 I native  : I0000 00:00:1772533287.102306   17819 litert_lm_loader.cc:189] model_type: TF_LITE_EMBEDDER
+03-03 10:21:27.102 17819 17819 I native  : I0000 00:00:1772533287.102311   17819 litert_lm_loader.cc:208] section_index: 2
+03-03 10:21:27.102 17819 17819 I native  : I0000 00:00:1772533287.102314   17819 litert_lm_loader.cc:209] section_data_type: TFLiteModel
+03-03 10:21:27.102 17819 17819 I native  : I0000 00:00:1772533287.102317   17819 litert_lm_loader.cc:211] section_begin_offset: 4734976
+03-03 10:21:27.102 17819 17819 I native  : I0000 00:00:1772533287.102319   17819 litert_lm_loader.cc:212] section_end_offset: 178803984
+03-03 10:21:27.102 17819 17819 I native  : I0000 00:00:1772533287.102322   17819 litert_lm_loader.cc:189] model_type: TF_LITE_AUX
+03-03 10:21:27.102 17819 17819 I native  : I0000 00:00:1772533287.102325   17819 litert_lm_loader.cc:208] section_index: 3
+03-03 10:21:27.102 17819 17819 I native  : I0000 00:00:1772533287.102328   17819 litert_lm_loader.cc:209] section_data_type: TFLiteModel
+03-03 10:21:27.102 17819 17819 I native  : I0000 00:00:1772533287.102330   17819 litert_lm_loader.cc:211] section_begin_offset: 178814976
+03-03 10:21:27.102 17819 17819 I native  : I0000 00:00:1772533287.102333   17819 litert_lm_loader.cc:212] section_end_offset: 179164880
+03-03 10:21:27.102 17819 17819 I native  : I0000 00:00:1772533287.102336   17819 litert_lm_loader.cc:189] model_type: TF_LITE_PREFILL_DECODE
+03-03 10:21:27.102 17819 17819 I native  : I0000 00:00:1772533287.102339   17819 litert_lm_loader.cc:208] section_index: 4
+03-03 10:21:27.102 17819 17819 I native  : I0000 00:00:1772533287.102341   17819 litert_lm_loader.cc:209] section_data_type: TFLiteModel
+03-03 10:21:27.102 17819 17819 I native  : I0000 00:00:1772533287.102344   17819 litert_lm_loader.cc:211] section_begin_offset: 179175424
+03-03 10:21:27.102 17819 17819 I native  : I0000 00:00:1772533287.102347   17819 litert_lm_loader.cc:212] section_end_offset: 461331632
+03-03 10:21:27.151 17819 17819 W native  : W0000 00:00:1772533287.151417   17819 litert_lm_loader.h:143] TFLite model type: TF_LITE_PREFILL_DECODE not found for backend constraints. Skipping.
+03-03 10:21:27.151 17819 17819 W native  : W0000 00:00:1772533287.151486   17819 litert_lm_loader.h:143] TFLite model type: TF_LITE_VISION_ENCODER not found for backend constraints. Skipping.
+03-03 10:21:27.151 17819 17819 W native  : W0000 00:00:1772533287.151497   17819 litert_lm_loader.h:143] TFLite model type: TF_LITE_AUDIO_ENCODER_HW not found for backend constraints. Skipping.
+03-03 10:21:27.151 17819 17819 I native  : I0000 00:00:1772533287.151552   17819 engine_settings.cc:98] The Main backend constraint is not set.
+03-03 10:21:27.152 17819 17819 I native  : I0000 00:00:1772533287.151567   17819 engine_settings.cc:297] The validated engine settings: EngineSettings: 
+03-03 10:21:27.152 17819 17819 I native  :   MainExecutorSettings: backend: NPU
+03-03 10:21:27.152 17819 17819 I native  : backend_config:
+03-03 10:21:27.152 17819 17819 I native  : num_output_candidates: 1
+03-03 10:21:27.152 17819 17819 I native  : wait_for_weight_uploads: false
+03-03 10:21:27.152 17819 17819 I native  : num_decode_steps_per_sync: 1
+03-03 10:21:27.152 17819 17819 I native  : sequence_batch_size: 0
+03-03 10:21:27.152 17819 17819 I native  : supported_lora_ranks: vector of 0 elements: []
+03-03 10:21:27.152 17819 17819 I native  : max_top_k: 1
+03-03 10:21:27.152 17819 17819 I native  : enable_decode_logits: false
+03-03 10:21:27.152 17819 17819 I native  : enable_external_embeddings: false
+03-03 10:21:27.152 17819 17819 I native  : use_submodel: false
+03-03 10:21:27.152 17819 17819 I native  : 
+03-03 10:21:27.152 17819 17819 I native  : max_tokens: 32
+03-03 10:21:27.152 17819 17819 I native  : activation_data_type: Not set
+03-03 10:21:27.152 17819 17819 I native  : max_num_images: 0
+03-03 10:21:27.152 17819 17819 I native  : lora_rank: 0
+03-03 10:21:27.152 17819 17819 I native  : cache_dir: 
+03-03 10:21:27.152 17819 17819 I native  : cache_file: Not set
+03-03 10:21:27.152 17819 17819 I native  : litert_dispatch_lib_dir: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs
+03-03 10:21:27.152 17819 17819 I native  : litert_runtime_lib_dir: Not set
+03-03 10:21:27.152 17819 17819 I native  : model_assets: model_path: /data/local/tmp/litert_matrix_20260314/models/gemma3-270m-it-q8.qualcomm.sm8750.litertlm
+03-03 10:21:27.152 17819 17819 I native  : fake_weights_mode: FAKE_WEIGHTS_NONE
+03-03 10:21:27.152 17819 17819 I native  : 
+03-03 10:21:27.152 17819 17819 I native  : advanced_settings: prefill_batch_sizes: [7]
+03-03 10:21:27.152 17819 17819 I native  : num_output_candidates: 1
+03-03 10:21:27.152 17819 17819 I native  : configure_magic_numbers: true
+03-03 10:21:27.152 17819 17819 I native  : verify_magic_numbers: false
+03-03 10:21:27.152 17819 17819 I native  : clear_kv_cache_before_prefill: true
+03-03 10:21:27.152 17819 17819 I native  : num_logits_to_print_after_decode: 0
+03-03 10:21:27.152 17819 17819 I native  : gpu_madvise_original_shared_tensors: true
+03-03 10:21:27.152 17819 17819 I native  : is_benchmark: false
+03-03 10:21:27.152 17819 17819 I native  : preferred_device_substr: 
+03-03 10:21:27.152 17819 17819 I native  : num_threads_to_upload: -1
+03-03 10:21:27.152 17819 17819 I native  : num_threads_to_compile: -1
+03-03 10:21:27.152 17819 17819 I native  : convert_weights_on_gpu: true
+03-03 10:21:27.152 17819 17819 I native  : wait_for_weights_conversion_complete_in_benchmark: true
+03-03 10:21:27.152 17819 17819 I native  : optimize_shader_compilation: true
+03-03 10:21:27.152 17819 17819 I native  : cache_compiled_shaders_only: false
+03-03 10:21:27.152 17819 17819 I native  : share_constant_tensors: true
+03-03 10:21:27.152 17819 17819 I native  : sampler_handles_input: true
+03-03 10:21:27.152 17819 17819 I native  : allow_src_quantized_fc_conv_ops: true
+03-03 10:21:27.152 17819 17819 I native  : 
+03-03 10:21:27.152 17819 17819 I native  :   LlmMetadata: goo.gle/debugproto  
+03-03 10:21:27.152 17819 17819 I native  : start_token {
+03-03 10:21:27.152 17819 17819 I native  :   token_ids {
+03-03 10:21:27.152 17819 17819 I native  :     ids: 2
+03-03 10:21:27.152 17819 17819 I native  :   }
+03-03 10:21:27.152 17819 17819 I native  : }
+03-03 10:21:27.152 17819 17819 I native  : stop_tokens {
+03-03 10:21:27.152 17819 17819 I native  :   token_ids {
+03-03 10:21:27.152 17819 17819 I native  :     ids: 106
+03-03 10:21:27.152 17819 17819 I native  :   }
+03-03 10:21:27.152 17819 17819 I native  : }
+03-03 10:21:27.152 17819 17819 I native  : stop_tokens {
+03-03 10:21:27.152 17819 17819 I native  :   token_ids {
+03-03 10:21:27.152 17819 17819 I native  :     ids: 1
+03-03 10:21:27.152 17819 17819 I native  :   }
+03-03 10:21:27.152 17819 17819 I native  : }
+03-03 10:21:27.152 17819 17819 I native  : prompt_templates {
+03-03 10:21:27.152 17819 17819 I native  :   user {
+03-03 10:21:27.152 17819 17819 I native  :     prefix: "<start_of_turn>user\n"
+03-03 10:21:27.152 17819 17819 I native  :     suffix: "<end_of_turn>\n"
+03-03 10:21:27.152 17819 17819 I native  :   }
+03-03 10:21:27.152 17819 17819 I native  :   model {
+03-03 10:21:27.152 17819 17819 I native  :     prefix: "<start_of_turn>model\n"
+03-03 10:21:27.152 17819 17819 I native  :     suffix: "<end_of_turn>\n"
+03-03 10:21:27.152 17819 17819 I native  :   }
+03-03 10:21:27.152 17819 17819 I native  : }
+03-03 10:21:27.152 17819 17819 I native  : sampler_params {
+03-03 10:21:27.152 17819 17819 I native  : }
+03-03 10:21:27.152 17819 17819 I native  : max_num_tokens: 4096
+03-03 10:21:27.152 17819 17819 I native  : llm_model_type {
+03-03 10:21:27.152 17819 17819 I native  :   gemma3 {
+03-03 10:21:27.152 17819 17819 I native  :   }
+03-03 10:21:27.152 17819 17819 I native  : }
+03-03 10:21:27.152 17819 17819 I native  : jinja_prompt_template: "{{ bos_token }}\n{%- if messages[0][\'role\'] == \'system\' -%}\n    {%- if messages[0][\'content\'] is string -%}\n        {%- set first_user_prefix = messages[0][\'content\'] + \'\\n\\n\' -%}\n    {%- else -%}\n        {%- set first_user_prefix = messages[0][\'content\'][0][\'text\'] + \'\\n\\n\' -%}\n    {%- endif -%}\n    {%- set loop_messages = messages[1:] -%}\n{%- else -%}\n    {%- set first_user_prefix = \"\" -%}\n    {%- set loop_messages = messages -%}\n{%- endif -%}\n{%- for message in loop_messages -%}\n    {%- if (message[\'role\'] == \'user\') != (loop.index0 % 2 == 0) -%}\n        {{ raise_exception(\"Conversation roles must alternate user/assistant/user/assistant/...\") }}\n    {%- endif -%}\n    {%- if (message[\'role\'] == \'assistant\') -%}\n        {%- set role = \"model\" -%}\n    {%- else -%}\n        {%- set role = message[\'role\'] -%}\n    {%- endif -%}\n    {{ \'<start_of_turn>\' + role + \'\n\' + (first_user_prefix if loop.first else \"\") }}\n    {%- if message[\'content\'] is string -%}\n        {{ message[\'content\'] | trim }}\n    {%- elif message[\'content\'] is iterable -%}\n        {%- for item in message[\'content\'] -%}\n            {%- if item[\'type\'] == \'image\' -%}\n                {{ \'<start_of_image>\' }}\n            {%- elif item[\'type\'] == \'text\' -%}\n                {{ item[\'text\'] | trim }}\n            {%- endif -%}\n        {%- endfor -%}\n    {%- else -%}\n        {{ raise_exception(\"Invalid content type\") }}\n    {%- endif -%}\n    {{ \'<end_of_turn>\n\' }}\n{%- endfor -%}\n{%- if add_generation_prompt -%}\n    {{\'<start_of_turn>model\\n\'}}\n{%- endif -%}"
+03-03 10:21:27.152 17819 17819 I native  :   BenchmarkParams: Not set
+03-03 10:21:27.152 17819 17819 I native  :   VisionExecutorSettings: Not set
+03-03 10:21:27.152 17819 17819 I native  :   AudioExecutorSettings: Not set
+03-03 10:21:27.152 17819 17819 I native  : 
+03-03 10:21:27.152 17819 17819 I native  : I0000 00:00:1772533287.152162   17819 engine_impl.cc:83] Setting dispatch library path from main_executor_settings: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs
+03-03 10:21:27.152 17819 17819 I native  : I0000 00:00:1772533287.152173   17819 engine_impl.cc:85] Setting compiler plugin path from main_executor_settings: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs
+03-03 10:21:27.152 17819 17819 I litert  : [environment.cc:30] Creating LiteRT environment with options
+03-03 10:21:27.152 17819 17819 I litert  : [accelerator_registry.cc:52] RegisterAccelerator: ptr=0xb4000070c8410f70, name=NpuAccelerator
+03-03 10:21:27.152 17819 17819 I litert  : [auto_registration.cc:160] NPU accelerator registered.
+03-03 10:21:27.152 17819 17819 I litert  : [auto_registration.cc:243] Loading GPU accelerator(libLiteRtGpuAccelerator.so).
+03-03 10:21:27.152 17819 17819 I litert  : [auto_registration.cc:243] Loading GPU accelerator(libLiteRtClGlAccelerator.so).
+03-03 10:21:27.152 17819 17819 I litert  : [auto_registration.cc:243] Loading GPU accelerator(libLiteRtOpenClAccelerator.so).
+03-03 10:21:27.152 17819 17819 I litert  : [auto_registration.cc:243] Loading GPU accelerator(libLiteRtWebGpuAccelerator.so).
+03-03 10:21:27.153 17819 17819 I litert  : [auto_registration.cc:243] Loading GPU accelerator(libLiteRtVulkanAccelerator.so).
+03-03 10:21:27.153 17819 17819 W litert  : [auto_registration.cc:272] GPU accelerator could not be loaded and registered.
+03-03 10:21:27.153 17819 17819 I litert  : [accelerator_registry.cc:52] RegisterAccelerator: ptr=0xb4000070c8411210, name=CpuAccelerator
+03-03 10:21:27.153 17819 17819 I litert  : [auto_registration.cc:283] CPU accelerator registered.
+03-03 10:21:27.153 17819 17819 I native  : I0000 00:00:1772533287.153528   17819 model_resources_litert_lm.cc:67] model_type: TF_LITE_PREFILL_DECODE
+03-03 10:21:27.153 17819 17819 I native  : I0000 00:00:1772533287.153548   17819 model_resources_litert_lm.cc:68] litert model size: 282156208
+03-03 10:21:27.153 17819 17819 W litert  : [compiled_model.cc:726] Compiler plugin path is provided in the environment, but the model is pre-compiled. Plugins won't be applied.
+03-03 10:21:27.153 17819 17819 I litert  : [compiled_model.cc:740] Flatbuffer model initialized directly from incoming litert model.
+03-03 10:21:27.153 17819 17819 I tflite  : Initialized TensorFlow Lite runtime.
+03-03 10:21:27.154 17819 17819 I litert  : [compiled_model.cc:864] Applying accelerator NpuAccelerator
+03-03 10:21:27.154 17819 17819 I litert  : [litert_dispatch.cc:185] Loading shared library: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtDispatch_Qualcomm.so
+03-03 10:21:27.154 17819 17819 I litert  : [litert_dispatch.cc:133] Loaded LiteRT runtime with RTLD_GLOBAL: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRt.so
+03-03 10:21:27.154 17819 17819 I litert  : [litert_dispatch.cc:160] Promoted caller library to RTLD_GLOBAL: /data/local/tmp/litert_matrix_20260314/bin/litert_lm_advanced_main
+03-03 10:21:27.155 17819 17819 I litert  : [litert_dispatch.cc:210] Dispatch shared library loaded successfully.
+03-03 10:21:27.155 17819 17819 I litert  : [litert_dispatch.cc:229] LiteRtDispatchGetApi succeeded.
+03-03 10:21:27.155 17819 17819 I litert  : [common.h:133] 
+03-03 10:21:27.155 17819 17819 I litert  : ::qnn::Options:
+03-03 10:21:27.155 17819 17819 I litert  : LogLevel: 3
+03-03 10:21:27.155 17819 17819 I litert  : BackendType: 2
+03-03 10:21:27.155 17819 17819 I litert  : Profiling: 0
+03-03 10:21:27.155 17819 17819 I litert  : UseHtpPreference: false
+03-03 10:21:27.155 17819 17819 I litert  : UseQint16AsQuint16: false
+03-03 10:21:27.155 17819 17819 I litert  : EnableWeightSharing: false
+03-03 10:21:27.155 17819 17819 I litert  : UseConvHMX: true
+03-03 10:21:27.155 17819 17819 I litert  : UseFoldReLU: true
+03-03 10:21:27.155 17819 17819 I litert  : HtpPerformanceMode: 2
+03-03 10:21:27.155 17819 17819 I litert  : DspPerformanceMode: 0
+03-03 10:21:27.155 17819 17819 I litert  : DumpTensorIds: 
+03-03 10:21:27.155 17819 17819 I litert  : IrJsonDir: 
+03-03 10:21:27.155 17819 17819 I litert  : DlcDir: 
+03-03 10:21:27.155 17819 17819 I litert  : VtcmSize: 0
+03-03 10:21:27.155 17819 17819 I litert  : HvxThread: 0
+03-03 10:21:27.155 17819 17819 I litert  : OptimizationLevel: 2
+03-03 10:21:27.155 17819 17819 I litert  : GraphPriority: 0
+03-03 10:21:27.155 17819 17819 I litert  : SaverOutputDir: 
+03-03 10:21:27.155 17819 17819 I litert  : [qnn_manager.cc:420] Adding shared library dir to path: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs
+03-03 10:21:27.155 17819 17819 I litert  : [dynamic_loading.cc:132] dir already in LD_LIBRARY_PATH
+03-03 10:21:27.155 17819 17819 I litert  : [qnn_manager.cc:404] Using absolute QNN library path: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libQnnSystem.so
+03-03 10:21:27.157 17819 17819 I litert  : [qnn_manager.cc:404] Using absolute QNN library path: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libQnnHtp.so
+03-03 10:21:27.157 17819 17819 I litert  : [qnn_manager.cc:125] Loading qnn shared library from "/data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libQnnHtp.so"
+03-03 10:21:27.157 17819 17819 I litert  : [qnn_manager.cc:134] Loaded qnn shared library
+03-03 10:21:27.158 17819 17819 I qnn     : INFO: [Qnn] Initializing QNN backend for SoC model: SM8750
+03-03 10:21:27.158 17819 17819 I qnn     : INFO: [Qnn] QNN signedPdSupport override: 0
+03-03 10:21:27.158 17819 17819 I DMABUFHEAPS: Using DMA-BUF heap named: system
+03-03 10:21:27.158 17819 17819 I litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/rpcmem_android.c:210: set up allocator 0xb4000070084011d0 for DMA buf heap system, ION heap system, heap mask 0x2000000, flags 0x1, legacy flags 0x1
+03-03 10:21:27.158 17819 17819 I litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/fastrpc_config.c:336: Reading configuration file: litert_lm_advanced_main.debugconfig
+03-03 10:21:27.159 17819 17819 I litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/fastrpc_config.c:367: fastrpc_config_init: Couldn't find file litert_lm_advanced_main.debugconfig, errno (No such file or directory) at /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs, /data/local/tmp/litert_matrix_20260314/runtime_clean/hexagon-v79, /system
+03-03 10:21:27.159 17819 17819 I litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/fastrpc_apps_user.c:4933: fastrpc_apps_user_init done  with default domain:3 and &fastrpc_trace:0x6fa5953680
+03-03 10:21:27.159 17819 17819 I litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/fastrpc_apps_user.c:5047: multidsplib_env_init: libcdsprpc.so loaded
+03-03 10:21:27.159 17819 17819 W litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/fastrpc_apps_user.c:2543:Warning: remote_handle_control: Non-domain usage of FastRPC will be deprecated, use domains to offload to DSP using FastRPC
+03-03 10:21:27.159 17819 17819 I litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/fastrpc_apps_user.c:3649: open_device_node: no access to default device of domain 3, open thru HAL, (sess_id 0)
+03-03 10:21:27.156 17819 17819 W litert_lm_advan: type=1400 audit(0.0:1016): avc:  denied  { search } for  name="/" dev="sde9" ino=2 scontext=u:r:shell:s0 tcontext=u:object_r:adsprpcd_file:s0 tclass=dir permissive=0
+03-03 10:21:27.159 17819 17819 I dsp-client: DspClient.cpp (57): DspClient: AIDL HAL found, using AIDL interface
+03-03 10:21:27.156 17819 17819 W litert_lm_advan: type=1400 audit(0.0:1017): avc:  denied  { search } for  name="/" dev="sde9" ino=2 scontext=u:r:shell:s0 tcontext=u:object_r:adsprpcd_file:s0 tclass=dir permissive=0
+03-03 10:21:27.156 17819 17819 W litert_lm_advan: type=1400 audit(0.0:1018): avc:  denied  { search } for  name="/" dev="sde9" ino=2 scontext=u:r:shell:s0 tcontext=u:object_r:adsprpcd_file:s0 tclass=dir permissive=0
+03-03 10:21:27.156 17819 17819 W litert_lm_advan: type=1400 audit(0.0:1019): avc:  denied  { getattr } for  path="/vendor/dsp" dev="sde9" ino=2 scontext=u:r:shell:s0 tcontext=u:object_r:adsprpcd_file:s0 tclass=dir permissive=0
+03-03 10:21:27.156 17819 17819 W litert_lm_advan: type=1400 audit(0.0:1020): avc:  denied  { search } for  name="/" dev="sde9" ino=2 scontext=u:r:shell:s0 tcontext=u:object_r:adsprpcd_file:s0 tclass=dir permissive=0
+03-03 10:21:27.156 17819 17819 W litert_lm_advan: type=1400 audit(0.0:1021): avc:  denied  { search } for  name="/" dev="sde9" ino=2 scontext=u:r:shell:s0 tcontext=u:object_r:adsprpcd_file:s0 tclass=dir permissive=0
+03-03 10:21:27.160  1656  1656 E dsp-manager: DspManager.cpp (57): Error: close_fastrpc_dev: close dev 7 failed (Bad file descriptor)
+03-03 10:21:27.160  1656  1656 I dsp-manager: DspManager.cpp (146): ~DspManager: closed dev 7 on domain 3
+03-03 10:21:27.160 17819 17819 W BpBinder: Linking to death on vendor.qti.hardware.dsp.IDspService but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+03-03 10:21:27.160  1656  1656 I dsp-manager: DspManager.cpp (86): openSession: device fd 7 opened for domain 3
+03-03 10:21:27.160 17819 17819 I dsp-client: DspClient.cpp (179): openSession: dup-ing of device fd 9 success, Success
+03-03 10:21:27.160 17819 17819 I dsp-client: DspClient.cpp (227): open_hal_session: opened device fd 9 for domain 3
+03-03 10:21:27.160 17819 17819 I litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/fastrpc_apps_user.c:3679: close_device_node: close device 9 thru HAL on domain 3
+03-03 10:21:27.160  1656  1656 E dsp-manager: DspManager.cpp (57): Error: close_fastrpc_dev: close dev 7 failed (Bad file descriptor)
+03-03 10:21:27.160  1656  1656 I dsp-manager: DspManager.cpp (121): closeSession: closedev success on domain 3, fd 7, err 0
+03-03 10:21:27.160 17819 17819 I dsp-client: DspClient.cpp (244): close_hal_session: closed device fd 9 on domain 3
+03-03 10:21:27.160 17819 17819 I litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/fastrpc_apps_user.c:2863: remote_session_control Unsigned PD enable 1 request for domain 3
+03-03 10:21:27.160 17819 17819 I litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/fastrpc_apps_user.c:2846: remote_session_control DSP info request for domain 3, thread priority -1, stack size 17408
+03-03 10:21:27.160 17819 17819 I litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/fastrpc_apps_user.c:3649: open_device_node: no access to default device of domain 3, open thru HAL, (sess_id 0)
+--------- beginning of kernel
+03-03 10:21:27.161 17819 17819 W audit   : audit_lost=784 audit_rate_limit=5 audit_backlog_limit=64
+03-03 10:21:27.161 17819 17819 E audit   : rate limit exceeded
+03-03 10:21:27.162   934   934 I servicemanager: Caller(pid=17819,uid=2000,sid=u:r:shell:s0) Found vendor.qti.hardware.dsp.IDspService/default in device VINTF manifest.
+03-03 10:21:27.160  1656  1656 I dsp-manager: DspManager.cpp (86): openSession: device fd 7 opened for domain 3
+03-03 10:21:27.160 17819 17819 I dsp-client: DspClient.cpp (179): openSession: dup-ing of device fd 9 success, Permission denied
+03-03 10:21:27.160 17819 17819 I dsp-client: DspClient.cpp (227): open_hal_session: opened device fd 9 for domain 3
+03-03 10:21:27.160 17819 17819 I litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/fastrpc_apps_user.c:3679: close_device_node: close device 9 thru HAL on domain 3
+03-03 10:21:27.160  1656  1656 E dsp-manager: DspManager.cpp (57): Error: close_fastrpc_dev: close dev 7 failed (Bad file descriptor)
+03-03 10:21:27.160  1656  1656 I dsp-manager: DspManager.cpp (121): closeSession: closedev success on domain 3, fd 7, err 0
+03-03 10:21:27.160 17819 17819 I dsp-client: DspClient.cpp (244): close_hal_session: closed device fd 9 on domain 3
+03-03 10:21:27.160 17819 17819 I litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/fastrpc_apps_user.c:3649: open_device_node: no access to default device of domain 3, open thru HAL, (sess_id 0)
+03-03 10:21:27.160  1656  1656 I dsp-manager: DspManager.cpp (86): openSession: device fd 7 opened for domain 3
+03-03 10:21:27.160 17819 17819 I dsp-client: DspClient.cpp (179): openSession: dup-ing of device fd 9 success, Permission denied
+03-03 10:21:27.160 17819 17819 I dsp-client: DspClient.cpp (227): open_hal_session: opened device fd 9 for domain 3
+03-03 10:21:27.160 17819 17819 E litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/fastrpc_apps_user.c:3846: Error 0xd: open_shell failed for domain 3 search paths used are /usr/lib/dsp/, /vendor/dsp/, /vendor/dsp/xdsp/ (errno Permission denied)
+03-03 10:21:27.160 17819 17819 W libc    : Access denied finding property "persist.vendor.fastrpc.process.attrs"
+03-03 10:21:27.160 17819 17819 W libc    : Access denied finding property "persist.vendor.fastrpc.process.clockvote"
+03-03 10:21:27.162  2144  2195 I cdsprpcd: vendor/qcom/proprietary/adsprpc/src/apps_std_imp.c:1023: Successfully opened file /vendor/dsp/cdsp/fastrpc_shell_unsigned_3
+03-03 10:21:27.189 17819 17819 I litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/fastrpc_apps_user.c:3926: Created user PD on domain 3, dbg_trace 0x0, enabled attr=> RPC timeout:0, Dbg Mode:N, CRC:N, Unsigned:Y, Signed:N, Adapt QOS:N, PD dump: (Config:N, Dbg:N), Perf: (Kernel:N, DSP:N), Iregion:N, QTF:N, UAF:N userPD initmem len:0x500000, Log pkt: N
+03-03 10:21:27.191 17819 17820 I litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/fastrpc_apps_user.c:717: Successfully set remote user thread priority to 192 and stack size to 17408 for domain 3
+03-03 10:21:27.191 17819 17820 I litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/listener_android.c:119: listener thread starting
+03-03 10:21:27.191 17819 17819 I litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/fastrpc_apps_user.c:4658: persist_buf_init allocation done for persist_buf 0x6f8c58a000 size 1048576
+03-03 10:21:27.191 17819 17819 I litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/fastrpc_apps_user.c:4668: persist_buf_init mapping done for persist_buf 0x6f8c58a000 fd 13 of size 1048576 on domain 3
+03-03 10:21:27.192 17819 17819 E litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/fastrpc_apps_user.c:3881: Error 0x8000043e: fastrpc_enable_kernel_optimizations failed for domain 3 (Success)
+03-03 10:21:27.192 17819 17819 E litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/log_config.c:608:Error : Unable to add watcher for folder /system/vendor/lib/rfsa/adsp : errno is Permission denied
+03-03 10:21:27.192 17819 17819 E litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/log_config.c:608:Error : Unable to add watcher for folder /vendor/lib64/rfs/dsp : errno is Permission denied
+03-03 10:21:27.192 17819 17819 E litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/log_config.c:608:Error : Unable to add watcher for folder /vendor/lib/rfsa/adsp : errno is Permission denied
+03-03 10:21:27.192 17819 17819 I litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/fastrpc_perf.c:292: fastrpc_perf_init: enabled systrace 0x0 and RPC traces (kernel 0, dsp 0) with frequency 1000
+03-03 10:21:27.192 17819 17821 I litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/log_config.c:360: file_watcher_thread starting for domain 3
+03-03 10:21:27.193 17819 17821 W litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/log_config.c:380:file_watcher_thread: Couldn't find file litert_lm_advanced_main.farf, errno (No such file or directory) at ;/vendor/lib64/rfs/dsp;/vendor/lib/rfsa/adsp;/vendor/lib/rfsa/dsp;/vendor/dsp;
+03-03 10:21:27.194 17819 17820 I litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/mod_table.c:701: open_mod_table_open_from_static: reverse module apps_std opened with handle 0xa59563e8 (idx 0)
+03-03 10:21:27.195 17819 17820 D litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/apps_std_imp.c:382: apps_std_fopen_fd done for /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/cdsp/./libQnnHtpV79Skel.so with       fopen:14us, read:0us, rpc_alloc:0us,       mmap:0us fd 0x0 error_code 0x2
+03-03 10:21:27.195 17819 17820 D litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/apps_std_imp.c:382: apps_std_fopen_fd done for /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/./libQnnHtpV79Skel.so with       fopen:10us, read:0us, rpc_alloc:0us,       mmap:0us fd 0x0 error_code 0x2
+03-03 10:21:27.195 17819 17820 D litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/apps_std_imp.c:382: apps_std_fopen_fd done for /data/local/tmp/litert_matrix_20260314/runtime_clean/hexagon-v79/cdsp/./libQnnHtpV79Skel.so with       fopen:11us, read:0us, rpc_alloc:0us,       mmap:0us fd 0x0 error_code 0x2
+03-03 10:21:27.204 17819 17820 D litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/apps_std_imp.c:382: apps_std_fopen_fd done for /data/local/tmp/litert_matrix_20260314/runtime_clean/hexagon-v79/./libQnnHtpV79Skel.so with       fopen:20us, read:8960us, rpc_alloc:149us,       mmap:355us fd 0x13 error_code 0x0
+03-03 10:21:27.204 17819 17820 I litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/apps_std_imp.c:1160: Successfully opened file /data/local/tmp/litert_matrix_20260314/runtime_clean/hexagon-v79/./libQnnHtpV79Skel.so
+03-03 10:21:27.205 17819 17820 I litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/mod_table.c:701: open_mod_table_open_from_static: reverse module apps_mem opened with handle 0xa59564e8 (idx 1)
+03-03 10:21:27.246 17819 17819 I litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/fastrpc_apps_user.c:1786: remote_handle64_open: opened handle 0xb400006fc84c5b50 (remote 0x2d60b0) for file:///libQnnHtpV79Skel.so?qnn_skel_handle_invoke&_modver=1.0&_dom=cdsp on domain 3 (spawn time 32189 us, load time 53991 us), refs 1
+03-03 10:21:27.256 17819 17819 I litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/fastrpc_apps_user.c:1786: remote_handle64_open: opened handle 0xb400006fc84c5390 (remote 0x2d6840) for file:///libdspqueue_rpc_skel.so?dspqueue_rpc_skel_handle_invoke&_modver=1.0&_dom=cdsp&_session=0 on domain 3 (spawn time 1 us, load time 224 us), refs 2
+03-03 10:21:27.256 17819 17819 I litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/fastrpc_notif.c:103: fastrpc_notif_domain_init: FastRPC notification worker thread launched
+03-03 10:21:27.257 17819 17819 I litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/fastrpc_apps_user.c:2999: remote_session_control Register PD status notification request for domain 3
+03-03 10:21:27.257 17819 17822 I litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/fastrpc_apps_user.c:2186: get_remote_notif_response: received status notification 0 for domain 3, session 0
+03-03 10:21:27.258 17819 17819 E litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/fastrpc_apps_user.c:1468: Error 0x80000414: remote_handle64_invoke failed for handle 0xb400006fc84c5390, interface libdspqueue_rpc_skel.so method 3 on domain 3 (sc 0x3010100) (errno Success) (user err 0x80000414)
+03-03 10:21:27.258 17819 17819 I litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/dspqueue/dspqueue_cpu.c:638: dspqueue_create: created Queue 0, 0xb400007008402510, DSP 0x00000000 for domain 3
+03-03 10:21:27.259 17819 17819 I qnn     : INFO: [Qnn] Set HTP performance mode: 2
+03-03 10:21:27.260 17819 17819 I litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/fastrpc_apps_user.c:2012: manage_poll_qos: poll mode updated to 3 for domain 3, handle 0xb400006fc84c5b50 for timeout 9999
+03-03 10:21:27.260 17819 17819 I litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/fastrpc_apps_user.c:2496: remote_handle_control_domain: requested QOS 3, latency 9999 for domain 3 handle 0xb400006fc84c5b50
+03-03 10:21:27.260 17819 17824 I litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/fastrpc_latency.c:98: fastrpc_latency_thread_handler started for QoS with activity window 100 ms
+03-03 10:21:27.263 17819 17819 I qcom,fastrpc 32300000.remoteproc-cdsp: glink-edge.fastrpcglink-apps-dsp.-1.-1: updated poll mode to 3, timeout 9999
+03-03 10:21:27.261 17819 17819 I litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/fastrpc_apps_user.c:2496: remote_handle_control_domain: requested QOS 1, latency 0 for domain 3 handle 0xb400006fc84c5b50
+03-03 10:21:27.263 17819 17819 I litert  : [compiled_model.cc:900] Applied accelerator NpuAccelerator successfully
+03-03 10:21:27.264 17819 17819 I litert  : [environment.cc:30] Creating LiteRT environment with options
+03-03 10:21:27.264 17819 17819 W litert  : [auto_registration.cc:164] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorInvalidArgument.
+03-03 10:21:27.264 17819 17819 I litert  : [auto_registration.cc:243] Loading GPU accelerator(libLiteRtGpuAccelerator.so).
+03-03 10:21:27.265 17819 17819 I litert  : [auto_registration.cc:243] Loading GPU accelerator(libLiteRtClGlAccelerator.so).
+03-03 10:21:27.267 17819 17819 I litert  : [auto_registration.cc:243] Loading GPU accelerator(libLiteRtOpenClAccelerator.so).
+03-03 10:21:27.268 17819 17819 I litert  : [auto_registration.cc:243] Loading GPU accelerator(libLiteRtWebGpuAccelerator.so).
+03-03 10:21:27.269 17819 17819 I litert  : [auto_registration.cc:243] Loading GPU accelerator(libLiteRtVulkanAccelerator.so).
+03-03 10:21:27.270 17819 17819 W litert  : [auto_registration.cc:272] GPU accelerator could not be loaded and registered.
+03-03 10:21:27.271 17819 17819 I litert  : [accelerator_registry.cc:52] RegisterAccelerator: ptr=0xb4000070c840f530, name=CpuAccelerator
+03-03 10:21:27.271 17819 17819 I litert  : [auto_registration.cc:283] CPU accelerator registered.
+03-03 10:21:27.309 17819 17819 I native  : I0000 00:00:1772533287.309137   17819 model_resources_litert_lm.cc:67] model_type: TF_LITE_AUX
+03-03 10:21:27.309 17819 17819 I native  : I0000 00:00:1772533287.309201   17819 model_resources_litert_lm.cc:68] litert model size: 349904
+03-03 10:21:27.309 17819 17819 I native  : I0000 00:00:1772533287.309914   17819 llm_litert_npu_compiled_model_executor.cc:866] Creating TF_LITE_AUX compiled model for NPU. signatures=[decode_cache_update{inputs=[kv_cache_v_3, kv_cache_k_2, kv_slice_k_16, kv_cache_k_16, kv_cache_k_8, input_pos, kv_cache_k_10, kv_slice_k_10, kv_slice_k_7, kv_slice_k_2, kv_slice_v_11, kv_cache_k_17, kv_cache_v_6, kv_cache_k_4, kv_slice_v_7, kv_cache_k_9, kv_cache_k_3, kv_cache_v_0, kv_slice_k_1, kv_cache_k_12, kv_slice_v_12, kv_cache_v_11, kv_cache_v_5, kv_slice_v_9, kv_cache_k_6, kv_cache_k_7, kv_slice_v_13, kv_slice_v_5, kv_slice_v_3, kv_cache_v_10, kv_cache_v_16, kv_slice_k_13, kv_slice_k_14, kv_cache_v_12, kv_cache_k_14, kv_slice_v_4, kv_cache_v_15, kv_cache_k_13, kv_cache_v_7, kv_cache_v_1, kv_slice_k_17, kv_slice_v_16, kv_slice_v_17, kv_slice_k_8, kv_slice_k_9, kv_slice_v_0, kv_cache_v_17, kv_cache_v_13, kv_cache_k_0, kv_slice_v_2, kv_slice_k_3, kv_slice_k_5, kv_slice_k_11, kv_slice_v_15, kv_cache_k_15, kv_slice_k_4, kv_slice_v_8, kv_cache_v_9, kv_cache_v_2, kv_cache_k_1, kv_cache_v_8, kv_cache_v_4, kv_slice_v_14, kv_slice_k_0, kv_slice_v_6, kv_slice_v_10, kv_cache_k_11, kv_cache_k_5, kv_slice_k_6, kv_slice_k_15, kv_slice_v_1, kv_slice_k_12, kv_cache_v_14], outputs=[kv_cache_v_3, kv_cache_k_2, kv_cache_k_16, kv_cache_k_8, kv_cache_k_10, kv_cache_k_17, kv_cache_v_6, kv_cache_k_4, kv_cache_k_9, kv_cache_k_3, kv_cache_v_0, kv_cache_k_12, kv_cache_v_11, kv_cache_v_5, kv_cache_k_6, kv_cache_k_7, kv_cache_v_10, kv_cache_v_16, kv_cache_v_12, kv_cache_k_14, kv_cache_v_15, kv_cache_k_13, kv_cache_v_7, kv_cache_v_1, kv_cache_v_17, kv_cache_v_13, kv_cache_k_0, kv_cache_k_15, kv_cache_v_9, kv_cache_v_2, kv_cache_k_1, kv_cache_v_8, kv_cache_v_4, kv_cache_k_11, kv_cache_k_5, kv_cache_v_14]}; decode_mask{inputs=[time_step, input_tokens], outputs=[mask_local, mask_global]}; decode_rope{inputs=[input_pos], outputs=[pos_emb_cos, pos_emb_sin, pos_emb_local_sin, pos_emb_local_cos]}; prefill_cache_update_128{inputs=[kv_cache_v_3, kv_cache_k_2, kv_slice_k_16, kv_cache_k_16, kv_cache_k_8, input_pos, kv_cache_k_10, kv_slice_k_10, kv_slice_k_7, kv_slice_k_2, kv_slice_v_11, kv_cache_k_17, kv_cache_v_6, kv_cache_k_4, kv_slice_v_7, kv_cache_k_9, kv_cache_k_3, kv_cache_v_0, kv_slice_k_1, kv_cache_k_12, kv_slice_v_12, kv_cache_v_11, kv_cache_v_5, kv_slice_v_9, kv_cache_k_6, kv_cache_k_7, kv_slice_v_13, kv_slice_v_5, kv_slice_v_3, kv_cache_v_10, kv_cache_v_16, kv_slice_k_13, kv_slice_k_14, kv_cache_v_12, kv_cache_k_14, kv_slice_v_4, kv_cache_v_15, kv_cache_k_13, kv_cache_v_7, kv_cache_v_1, kv_slice_k_17, kv_slice_v_16, kv_slice_v_17, kv_slice_k_8, kv_slice_k_9, kv_slice_v_0, kv_cache_v_17, kv_cache_v_13, kv_cache_k_0, kv_slice_v_2, kv_slice_k_3, kv_slice_k_5, kv_slice_k_11, kv_slice_v_15, kv_cache_k_15, kv_slice_k_4, kv_slice_v_8, kv_cache_v_9, kv_cache_v_2, kv_cache_k_1, kv_cache_v_8, kv_cache_v_4, kv_slice_v_14, kv_slice_k_0, kv_slice_v_6, kv_slice_v_10, kv_cache_k_11, kv_cache_k_5, kv_slice_k_6, kv_slice_k_15, kv_slice_v_1, kv_slice_k_12, kv_cache_v_14], outputs=[kv_cache_v_3, kv_cache_k_2, kv_cache_k_16, kv_cache_k_8, kv_cache_k_10, kv_cache_k_17, kv_cache_v_6, kv_cache_k_4, kv_cache_k_9, kv_cache_k_3, kv_cache_v_0, kv_cache_k_12, kv_cache_v_11, kv_cache_v_5, kv_cache_k_6, kv_cache_k_7, kv_cache_v_10, kv_cache_v_16, kv_cache_v_12, kv_cache_k_14, kv_cache_v_15, kv_cache_k_13, kv_cache_v_7, kv_cache_v_1, kv_cache_v_17, kv_cache_v_13, kv_cache_k_0, kv_cache_k_15, kv_cache_v_9, kv_cache_v_2, kv_cache_k_1, kv_cache_v_8, kv_cache_v_4, kv_cache_k_11, kv_cache_k_5, kv_cache_v_14]}; prefill_mask_128{inputs=[time_step, input_tokens], outputs=[mask_local, mask_global]}; prefill_rope_128{inputs=[input_pos], outputs=[pos_emb_cos, pos_emb_sin, pos_emb_local_sin, pos_emb_local_cos]}] num_signatures=6
+03-03 10:21:27.309 17819 17819 W native  : W0000 00:00:1772533287.309953   17819 llm_litert_npu_compiled_model_executor.cc:131] LITERT_LM_NPU_AUX_BACKEND=cpu: using CPU/XNNPACK for TF_LITE_AUX because the current Gemma Qualcomm NPU aux path fails to compile or reload the aux context binary on SM8750/QNN 2.43.0.
+03-03 10:21:27.309 17819 17819 I native  : I0000 00:00:1772533287.309992   17819 llm_litert_npu_compiled_model_executor.cc:875] TF_LITE_AUX accelerator=cpu, xnnpack_latest_operators=true
+03-03 10:21:27.310 17819 17819 W litert  : [compiled_model.cc:726] Compiler plugin path is provided in the environment, but the model is pre-compiled. Plugins won't be applied.
+03-03 10:21:27.310 17819 17819 I litert  : [compiled_model.cc:740] Flatbuffer model initialized directly from incoming litert model.
+03-03 10:21:27.310 17819 17819 I litert  : [compiled_model.cc:864] Applying accelerator NpuAccelerator
+03-03 10:21:27.310 17819 17819 I tflite  : Replacing 1 out of 1 node(s) with delegate (DispatchDelegate) node, yielding 1 partitions for subgraph 1.
+03-03 10:21:27.310 17819 17819 W litert  : [context_binary_info.cc:223] Context binary (2.40.0) is older than the current SDK (2.43.1). Consider regenerating it for optimal performance and compatibility.
+03-03 10:21:27.310 17819 17819 I litert  : [context_binary_info.cc:111] Found qnn graph: qnn_partition_0
+03-03 10:21:27.310 17819 17819 I litert  : [context_binary_info.cc:111] Found qnn graph: qnn_partition_1
+03-03 10:21:27.316 17819 17819 I tflite  : Replacing 1 out of 1 node(s) with delegate (DispatchDelegate) node, yielding 1 partitions for subgraph 4.
+03-03 10:21:27.316 17819 17819 W litert  : [context_binary_info.cc:223] Context binary (2.40.0) is older than the current SDK (2.43.1). Consider regenerating it for optimal performance and compatibility.
+03-03 10:21:27.316 17819 17819 I litert  : [context_binary_info.cc:111] Found qnn graph: qnn_partition_0
+03-03 10:21:27.316 17819 17819 I litert  : [context_binary_info.cc:111] Found qnn graph: qnn_partition_1
+03-03 10:21:27.324 17819 17819 I litert  : [compiled_model.cc:900] Applied accelerator NpuAccelerator successfully
+03-03 10:21:27.324 17819 17819 I litert  : [compiled_model.cc:864] Applying accelerator CpuAccelerator
+03-03 10:21:27.324 17819 17819 W libc    : Access denied finding property "ro.hardware.chipname"
+03-03 10:21:27.324 17819 17819 I tflite  : Created TensorFlow Lite XNNPACK delegate for CPU.
+03-03 10:21:27.324 17819 17819 I tflite  : Replacing 12 out of 24 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 3 partitions for subgraph 2.
+03-03 10:21:27.325 17819 17819 I tflite  : Replacing 12 out of 24 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 3 partitions for subgraph 5.
+03-03 10:21:27.325 17819 17819 I litert  : [compiled_model.cc:900] Applied accelerator CpuAccelerator successfully
+03-03 10:21:27.325 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=0 builtin_code=22 custom_name=<null>
+03-03 10:21:27.325 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=1 builtin_code=2 custom_name=<null>
+03-03 10:21:27.325 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=2 builtin_code=2 custom_name=<null>
+03-03 10:21:27.325 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=3 builtin_code=22 custom_name=<null>
+03-03 10:21:27.325 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=4 builtin_code=22 custom_name=<null>
+03-03 10:21:27.325 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=5 builtin_code=151 custom_name=<null>
+03-03 10:21:27.325 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=6 builtin_code=151 custom_name=<null>
+03-03 10:21:27.325 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=7 builtin_code=151 custom_name=<null>
+03-03 10:21:27.325 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=8 builtin_code=151 custom_name=<null>
+03-03 10:21:27.325 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=9 builtin_code=151 custom_name=<null>
+03-03 10:21:27.325 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=10 builtin_code=151 custom_name=<null>
+03-03 10:21:27.325 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=11 builtin_code=151 custom_name=<null>
+03-03 10:21:27.325 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=12 builtin_code=151 custom_name=<null>
+03-03 10:21:27.325 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=13 builtin_code=151 custom_name=<null>
+03-03 10:21:27.325 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=14 builtin_code=151 custom_name=<null>
+03-03 10:21:27.325 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=15 builtin_code=151 custom_name=<null>
+03-03 10:21:27.325 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=16 builtin_code=151 custom_name=<null>
+03-03 10:21:27.325 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=17 builtin_code=151 custom_name=<null>
+03-03 10:21:27.325 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=18 builtin_code=151 custom_name=<null>
+03-03 10:21:27.325 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=19 builtin_code=151 custom_name=<null>
+03-03 10:21:27.325 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=20 builtin_code=151 custom_name=<null>
+03-03 10:21:27.325 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=21 builtin_code=151 custom_name=<null>
+03-03 10:21:27.325 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=22 builtin_code=151 custom_name=<null>
+03-03 10:21:27.325 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=23 builtin_code=151 custom_name=<null>
+03-03 10:21:27.325 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=24 builtin_code=151 custom_name=<null>
+03-03 10:21:27.325 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=25 builtin_code=151 custom_name=<null>
+03-03 10:21:27.325 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=26 builtin_code=151 custom_name=<null>
+03-03 10:21:27.325 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=27 builtin_code=151 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=28 builtin_code=151 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=29 builtin_code=151 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=30 builtin_code=151 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=31 builtin_code=151 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=32 builtin_code=151 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=33 builtin_code=151 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=34 builtin_code=151 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=35 builtin_code=151 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=36 builtin_code=151 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=37 builtin_code=151 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=38 builtin_code=151 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=39 builtin_code=151 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=0 node=40 builtin_code=151 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=2 node=0 builtin_code=22 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=2 node=1 builtin_code=53 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=2 node=7 builtin_code=114 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=2 node=8 builtin_code=2 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=2 node=10 builtin_code=114 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=2 node=11 builtin_code=114 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=2 node=12 builtin_code=2 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=2 node=18 builtin_code=114 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=2 node=19 builtin_code=2 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=2 node=21 builtin_code=114 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=2 node=22 builtin_code=114 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=2 node=23 builtin_code=2 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=0 builtin_code=22 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=1 builtin_code=65 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=2 builtin_code=2 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=3 builtin_code=2 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=4 builtin_code=22 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=5 builtin_code=22 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=6 builtin_code=151 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=7 builtin_code=151 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=8 builtin_code=151 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=9 builtin_code=151 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=10 builtin_code=151 custom_name=<null>
+03-03 10:21:27.326 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=11 builtin_code=151 custom_name=<null>
+03-03 10:21:27.327 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=12 builtin_code=151 custom_name=<null>
+03-03 10:21:27.327 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=13 builtin_code=151 custom_name=<null>
+03-03 10:21:27.327 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=14 builtin_code=151 custom_name=<null>
+03-03 10:21:27.327 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=15 builtin_code=151 custom_name=<null>
+03-03 10:21:27.327 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=16 builtin_code=151 custom_name=<null>
+03-03 10:21:27.327 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=17 builtin_code=151 custom_name=<null>
+03-03 10:21:27.327 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=18 builtin_code=151 custom_name=<null>
+03-03 10:21:27.327 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=19 builtin_code=151 custom_name=<null>
+03-03 10:21:27.327 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=20 builtin_code=151 custom_name=<null>
+03-03 10:21:27.327 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=21 builtin_code=151 custom_name=<null>
+03-03 10:21:27.327 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=22 builtin_code=151 custom_name=<null>
+03-03 10:21:27.327 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=23 builtin_code=151 custom_name=<null>
+03-03 10:21:27.327 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=24 builtin_code=151 custom_name=<null>
+03-03 10:21:27.327 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=25 builtin_code=151 custom_name=<null>
+03-03 10:21:27.327 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=26 builtin_code=151 custom_name=<null>
+03-03 10:21:27.327 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=27 builtin_code=151 custom_name=<null>
+03-03 10:21:27.327 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=28 builtin_code=151 custom_name=<null>
+03-03 10:21:27.327 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=29 builtin_code=151 custom_name=<null>
+03-03 10:21:27.327 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=30 builtin_code=151 custom_name=<null>
+03-03 10:21:27.327 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=31 builtin_code=151 custom_name=<null>
+03-03 10:21:27.327 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=32 builtin_code=151 custom_name=<null>
+03-03 10:21:27.327 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=33 builtin_code=151 custom_name=<null>
+03-03 10:21:27.327 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=34 builtin_code=151 custom_name=<null>
+03-03 10:21:27.327 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=35 builtin_code=151 custom_name=<null>
+03-03 10:21:27.327 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=36 builtin_code=151 custom_name=<null>
+03-03 10:21:27.327 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=37 builtin_code=151 custom_name=<null>
+03-03 10:21:27.327 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=38 builtin_code=151 custom_name=<null>
+03-03 10:21:27.327 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=39 builtin_code=151 custom_name=<null>
+03-03 10:21:27.327 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=40 builtin_code=151 custom_name=<null>
+03-03 10:21:27.327 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=3 node=41 builtin_code=151 custom_name=<null>
+03-03 10:21:27.327 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=5 node=0 builtin_code=22 custom_name=<null>
+03-03 10:21:27.327 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=5 node=1 builtin_code=53 custom_name=<null>
+03-03 10:21:27.327 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=5 node=7 builtin_code=114 custom_name=<null>
+03-03 10:21:27.328 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=5 node=8 builtin_code=2 custom_name=<null>
+03-03 10:21:27.328 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=5 node=10 builtin_code=114 custom_name=<null>
+03-03 10:21:27.328 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=5 node=11 builtin_code=114 custom_name=<null>
+03-03 10:21:27.328 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=5 node=12 builtin_code=2 custom_name=<null>
+03-03 10:21:27.328 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=5 node=18 builtin_code=114 custom_name=<null>
+03-03 10:21:27.328 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=5 node=19 builtin_code=2 custom_name=<null>
+03-03 10:21:27.328 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=5 node=21 builtin_code=114 custom_name=<null>
+03-03 10:21:27.328 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=5 node=22 builtin_code=114 custom_name=<null>
+03-03 10:21:27.328 17819 17819 W litert  : [compiled_model.cc:947] Non-delegated op remains after accelerator application: subgraph=5 node=23 builtin_code=2 custom_name=<null>
+03-03 10:21:27.328 17819 17819 I native  : I0000 00:00:1772533287.328346   17819 llm_litert_npu_compiled_model_executor.cc:892] Created TF_LITE_AUX compiled model for NPU. signatures=[decode_cache_update{inputs=[kv_cache_v_3, kv_cache_k_2, kv_slice_k_16, kv_cache_k_16, kv_cache_k_8, input_pos, kv_cache_k_10, kv_slice_k_10, kv_slice_k_7, kv_slice_k_2, kv_slice_v_11, kv_cache_k_17, kv_cache_v_6, kv_cache_k_4, kv_slice_v_7, kv_cache_k_9, kv_cache_k_3, kv_cache_v_0, kv_slice_k_1, kv_cache_k_12, kv_slice_v_12, kv_cache_v_11, kv_cache_v_5, kv_slice_v_9, kv_cache_k_6, kv_cache_k_7, kv_slice_v_13, kv_slice_v_5, kv_slice_v_3, kv_cache_v_10, kv_cache_v_16, kv_slice_k_13, kv_slice_k_14, kv_cache_v_12, kv_cache_k_14, kv_slice_v_4, kv_cache_v_15, kv_cache_k_13, kv_cache_v_7, kv_cache_v_1, kv_slice_k_17, kv_slice_v_16, kv_slice_v_17, kv_slice_k_8, kv_slice_k_9, kv_slice_v_0, kv_cache_v_17, kv_cache_v_13, kv_cache_k_0, kv_slice_v_2, kv_slice_k_3, kv_slice_k_5, kv_slice_k_11, kv_slice_v_15, kv_cache_k_15, kv_slice_k_4, kv_slice_v_8, kv_cache_v_9, kv_cache_v_2, kv_cache_k_1, kv_cache_v_8, kv_cache_v_4, kv_slice_v_14, kv_slice_k_0, kv_slice_v_6, kv_slice_v_10, kv_cache_k_11, kv_cache_k_5, kv_slice_k_6, kv_slice_k_15, kv_slice_v_1, kv_slice_k_12, kv_cache_v_14], outputs=[kv_cache_v_3, kv_cache_k_2, kv_cache_k_16, kv_cache_k_8, kv_cache_k_10, kv_cache_k_17, kv_cache_v_6, kv_cache_k_4, kv_cache_k_9, kv_cache_k_3, kv_cache_v_0, kv_cache_k_12, kv_cache_v_11, kv_cache_v_5, kv_cache_k_6, kv_cache_k_7, kv_cache_v_10, kv_cache_v_16, kv_cache_v_12, kv_cache_k_14, kv_cache_v_15, kv_cache_k_13, kv_cache_v_7, kv_cache_v_1, kv_cache_v_17, kv_cache_v_13, kv_cache_k_0, kv_cache_k_15, kv_cache_v_9, kv_cache_v_2, kv_cache_k_1, kv_cache_v_8, kv_cache_v_4, kv_cache_k_11, kv_cache_k_5, kv_cache_v_14]}; decode_mask{inputs=[time_step, input_tokens], outputs=[mask_local, mask_global]}; decode_rope{inputs=[input_pos], outputs=[pos_emb_cos, pos_emb_sin, pos_emb_local_sin, pos_emb_local_cos]}; prefill_cache_update_128{inputs=[kv_cache_v_3, kv_cache_k_2, kv_slice_k_16, kv_cache_k_16, kv_cache_k_8, input_pos, kv_cache_k_10, kv_slice_k_10, kv_slice_k_7, kv_slice_k_2, kv_slice_v_11, kv_cache_k_17, kv_cache_v_6, kv_cache_k_4, kv_slice_v_7, kv_cache_k_9, kv_cache_k_3, kv_cache_v_0, kv_slice_k_1, kv_cache_k_12, kv_slice_v_12, kv_cache_v_11, kv_cache_v_5, kv_slice_v_9, kv_cache_k_6, kv_cache_k_7, kv_slice_v_13, kv_slice_v_5, kv_slice_v_3, kv_cache_v_10, kv_cache_v_16, kv_slice_k_13, kv_slice_k_14, kv_cache_v_12, kv_cache_k_14, kv_slice_v_4, kv_cache_v_15, kv_cache_k_13, kv_cache_v_7, kv_cache_v_1, kv_slice_k_17, kv_slice_v_16, kv_slice_v_17, kv_slice_k_8, kv_slice_k_9, kv_slice_v_0, kv_cache_v_17, kv_cache_v_13, kv_cache_k_0, kv_slice_v_2, kv_slice_k_3, kv_slice_k_5, kv_slice_k_11, kv_slice_v_15, kv_cache_k_15, kv_slice_k_4, kv_slice_v_8, kv_cache_v_9, kv_cache_v_2, kv_cache_k_1, kv_cache_v_8, kv_cache_v_4, kv_slice_v_14, kv_slice_k_0, kv_slice_v_6, kv_slice_v_10, kv_cache_k_11, kv_cache_k_5, kv_slice_k_6, kv_slice_k_15, kv_slice_v_1, kv_slice_k_12, kv_cache_v_14], outputs=[kv_cache_v_3, kv_cache_k_2, kv_cache_k_16, kv_cache_k_8, kv_cache_k_10, kv_cache_k_17, kv_cache_v_6, kv_cache_k_4, kv_cache_k_9, kv_cache_k_3, kv_cache_v_0, kv_cache_k_12, kv_cache_v_11, kv_cache_v_5, kv_cache_k_6, kv_cache_k_7, kv_cache_v_10, kv_cache_v_16, kv_cache_v_12, kv_cache_k_14, kv_cache_v_15, kv_cache_k_13, kv_cache_v_7, kv_cache_v_1, kv_cache_v_17, kv_cache_v_13, kv_cache_k_0, kv_cache_k_15, kv_cache_v_9, kv_cache_v_2, kv_cache_k_1, kv_cache_v_8, kv_cache_v_4, kv_cache_k_11, kv_cache_k_5, kv_cache_v_14]}; prefill_mask_128{inputs=[time_step, input_tokens], outputs=[mask_local, mask_global]}; prefill_rope_128{inputs=[input_pos], outputs=[pos_emb_cos, pos_emb_sin, pos_emb_local_sin, pos_emb_local_cos]}]
+03-03 10:21:27.328 17819 17819 I native  : I0000 00:00:1772533287.328532   17819 llm_litert_npu_compiled_model_executor.cc:745] ResolveSharedOutputNames signature='prefill_mask_128' auxiliary_outputs=[mask_local, mask_global] gemma_inputs=[embeddings, mask_global, mask_local, pos_emb_cos, pos_emb_local_cos, pos_emb_local_sin, pos_emb_sin] shared_outputs=[mask_local, mask_global]
+03-03 10:21:27.328 17819 17819 I native  : I0000 00:00:1772533287.328594   17819 llm_litert_npu_compiled_model_executor.cc:745] ResolveSharedOutputNames signature='decode_mask' auxiliary_outputs=[mask_local, mask_global] gemma_inputs=[embeddings, mask_global, mask_local, pos_emb_cos, pos_emb_local_cos, pos_emb_local_sin, pos_emb_sin] shared_outputs=[mask_local, mask_global]
+03-03 10:21:27.328 17819 17819 I native  : I0000 00:00:1772533287.328634   17819 model_resources_litert_lm.cc:67] model_type: TF_LITE_EMBEDDER
+03-03 10:21:27.328 17819 17819 I native  : I0000 00:00:1772533287.328646   17819 model_resources_litert_lm.cc:68] litert model size: 174069008
+03-03 10:21:27.328 17819 17819 I native  : I0000 00:00:1772533287.328753   17819 llm_litert_npu_compiled_model_executor.cc:774] TF_LITE_EMBEDDER accelerator=npu, qualcomm_log_level=info, htp_performance_mode=burst
+03-03 10:21:27.328 17819 17819 I litert  : [compiler_plugin.cc:283] Attempting to load plugin at: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtCompilerPlugin_Qualcomm.so
+03-03 10:21:27.328 17819 17819 I litert  : [compiler_plugin.cc:225] Loading plugin at: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtCompilerPlugin_Qualcomm.so
+03-03 10:21:27.329 17819 17819 W linker  : Warning: "/data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtCompilerPlugin_Qualcomm.so" unused DT entry: DT_RPATH (type 0xf arg 0x190d) (ignoring)
+03-03 10:21:27.329 17819 17819 I litert  : [compiler_plugin.cc:235] Loaded plugin at: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtCompilerPlugin_Qualcomm.so
+03-03 10:21:27.329 17819 17819 I litert  : [compiler_plugin.cc:238] Resolved plugin api at: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtCompilerPlugin_Qualcomm.so
+03-03 10:21:27.329 17819 17819 I litert  : [common.h:133] 
+03-03 10:21:27.329 17819 17819 I litert  : ::qnn::Options:
+03-03 10:21:27.329 17819 17819 I litert  : LogLevel: 3
+03-03 10:21:27.329 17819 17819 I litert  : BackendType: 2
+03-03 10:21:27.329 17819 17819 I litert  : Profiling: 0
+03-03 10:21:27.329 17819 17819 I litert  : UseHtpPreference: false
+03-03 10:21:27.329 17819 17819 I litert  : UseQint16AsQuint16: false
+03-03 10:21:27.329 17819 17819 I litert  : EnableWeightSharing: false
+03-03 10:21:27.329 17819 17819 I litert  : UseConvHMX: true
+03-03 10:21:27.329 17819 17819 I litert  : UseFoldReLU: true
+03-03 10:21:27.329 17819 17819 I litert  : HtpPerformanceMode: 2
+03-03 10:21:27.329 17819 17819 I litert  : DspPerformanceMode: 0
+03-03 10:21:27.329 17819 17819 I litert  : DumpTensorIds: 
+03-03 10:21:27.329 17819 17819 I litert  : IrJsonDir: 
+03-03 10:21:27.329 17819 17819 I litert  : DlcDir: 
+03-03 10:21:27.329 17819 17819 I litert  : VtcmSize: 0
+03-03 10:21:27.329 17819 17819 I litert  : HvxThread: 0
+03-03 10:21:27.329 17819 17819 I litert  : OptimizationLevel: 2
+03-03 10:21:27.329 17819 17819 I litert  : GraphPriority: 0
+03-03 10:21:27.329 17819 17819 I litert  : SaverOutputDir: 
+03-03 10:21:27.329 17819 17819 I litert  : [compiler_plugin.cc:243] Initialize plugin at: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtCompilerPlugin_Qualcomm.so
+03-03 10:21:27.329 17819 17819 I litert  : [compiled_model.cc:667] Applying compiler plugins...
+03-03 10:21:27.329 17819 17819 W litert  : [qnn_compiler_plugin.cc:519] SoC model name is not specified.
+03-03 10:21:27.329 17819 17819 I litert  : [compiler_plugin.cc:794] Registered 0 transformations.
+03-03 10:21:27.329 17819 17819 I litert  : [compiler_plugin.cc:801] Applied transformations.
+03-03 10:21:27.329 17819 17819 I litert  : [qnn_manager.cc:125] Loading qnn shared library from "libQnnHtp.so"
+03-03 10:21:27.329 17819 17819 I litert  : [qnn_manager.cc:134] Loaded qnn shared library
+03-03 10:21:27.329 17819 17819 I qnn     : INFO: [Qnn] Initializing QNN backend for SoC model: SM8750
+03-03 10:21:27.330 17819 17819 I qnn     : INFO: [Qnn] QNN signedPdSupport override: 0
+03-03 10:21:27.330 17819 17819 I qnn     : INFO: [Qnn] Set HTP performance mode: 2
+03-03 10:21:27.330 17819 17819 I litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/fastrpc_apps_user.c:2012: manage_poll_qos: poll mode updated to 3 for domain 3, handle 0xb400006fc84c5b50 for timeout 9999
+03-03 10:21:27.330 17819 17819 I litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/fastrpc_apps_user.c:2496: remote_handle_control_domain: requested QOS 3, latency 9999 for domain 3 handle 0xb400006fc84c5b50
+03-03 10:21:27.330 17819 17819 I litert_lm_advanced_main: vendor/qcom/proprietary/adsprpc/src/fastrpc_apps_user.c:2496: remote_handle_control_domain: requested QOS 1, latency 0 for domain 3 handle 0xb400006fc84c5b50
+03-03 10:21:27.330 17819 17819 I litert  : [qnn_compiler_plugin.cc:260] QNN manager created
+03-03 10:21:27.333 17819 17819 I qcom,fastrpc 32300000.remoteproc-cdsp: glink-edge.fastrpcglink-apps-dsp.-1.-1: updated poll mode to 3, timeout 9999
+03-03 10:21:27.403 17776 17776 W ServiceManagerCppClient: Waited one second for android.hardware.secure_element.ISecureElement/eSE1 (is service started? Number of threads started in the threadpool: 16. Are binder threads started and available?)
+03-03 10:21:27.404   934 17839 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.secure_element.ISecureElement/eSE1": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+03-03 10:21:27.406   934   934 I servicemanager: Caller(pid=17776,uid=1068,sid=u:r:secure_element:s0:c44,c260,c512,c768) Since 'android.hardware.secure_element.ISecureElement/eSE1' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+03-03 10:21:27.407 17839 17839 I servicemanager: Caller(pid=17776,uid=1068,sid=u:r:secure_element:s0:c44,c260,c512,c768) Tried to start aidl service android.hardware.secure_element.ISecureElement/eSE1 as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+03-03 10:21:27.777  4415  4419 I mmid    : select timeout: wait for receiving msg
+03-03 10:21:28.031 17819 17819 I litert  : [compiler_plugin.cc:484] Partition strategy: 0
+03-03 10:21:28.032 17819 17819 I litert  : [compiler_plugin.cc:652] Partitioned subgraph<0>, selected 9 ops, from a total of 9 ops. resulted in 1 partitions.
+--------- beginning of system
+03-03 10:21:28.347  2505  2585 W ActivityManager: Timeout executing service: ServiceRecord{927d831 u0 com.android.se/.SecureElementService c:com.android.se}
+03-03 10:21:28.350  2505 17840 D ActivityManager: created ANR temporary file:/data/anr/temp_anr_8473107855330432158.txt
+03-03 10:21:28.351  2505 17841 D ActivityManager: created ANR temporary file:/data/anr/temp_anr_1205281239538984710.txt
+03-03 10:21:28.351  2505 17841 I ActivityManager: Collecting stacks for pid 17776 into temporary file temp_anr_1205281239538984710.txt
+03-03 10:21:28.351  2505 17840 I ActivityManager: Collecting stacks for pid 17776 into temporary file temp_anr_8473107855330432158.txt
+03-03 10:21:28.353  2505 17841 E android.os.Debug: Failed to get binder state info for pid: 17776 status: -2: Socket operation on non-socket
+03-03 10:21:28.354  2505 17841 I system_server: libdebuggerd_client: started dumping process 17776
+03-03 10:21:28.354  2505 17840 E android.os.Debug: Failed to get binder state info for pid: 17776 status: -2: Socket operation on non-socket
+03-03 10:21:28.355  1176  1176 I tombstoned: registered intercept for pid 17776 and type kDebuggerdJavaBacktrace
+03-03 10:21:28.355  2505 17840 I system_server: libdebuggerd_client: started dumping process 17776
+03-03 10:21:28.355 17776 17777 I com.android.se: Thread[2,tid=17777,WaitingInMainSignalCatcherLoop,Thread*=0xb400007943679f50,peer=0x14080020,"Signal Catcher"]: reacting to signal 3
+03-03 10:21:28.355  1176  1176 W tombstoned: pid 17776 already registered, type kDebuggerdJavaBacktrace
+03-03 10:21:28.355 17776 17777 I com.android.se: 
+03-03 10:21:28.355  2505 17840 E system_server: libdebuggerd_client: unexpected registration response: 0
+03-03 10:21:28.358  2505 17840 W ActivityManager: Dumping Java threads failed, initiating native stack dump.
+03-03 10:21:28.359  2505 17842 I ActivityManager: dumpStackTraces pids=null
+03-03 10:21:28.360  2505 17842 I ActivityManager: Dumping to /data/anr/anr_2026-03-03-10-21-28-359
+03-03 10:21:28.360  2505 17840 E android.os.Debug: Failed to get binder state info for pid: 17776 status: -2: Success
+03-03 10:21:28.361  2505 17840 I system_server: libdebuggerd_client: started dumping process 17776
+03-03 10:21:28.361  1176  1176 I tombstoned: registered intercept for pid 17776 and type kDebuggerdNativeBacktrace
+03-03 10:21:28.361 17776 17776 I libc    : Requested dump for pid 17776 (com.android.se)
+03-03 10:21:28.381 17847 17847 E crash_dump64: failed to get the guest state header for thread 17776: Bad address
+03-03 10:21:28.381 17847 17847 E crash_dump64: failed to get the guest state header for thread 17777: Bad address
+03-03 10:21:28.381 17847 17847 E crash_dump64: failed to get the guest state header for thread 17778: Bad address
+03-03 10:21:28.381 17847 17847 E crash_dump64: failed to get the guest state header for thread 17779: Bad address
+03-03 10:21:28.381 17847 17847 E crash_dump64: failed to get the guest state header for thread 17780: Bad address
+03-03 10:21:28.381 17847 17847 E crash_dump64: failed to get the guest state header for thread 17781: Bad address
+03-03 10:21:28.381 17847 17847 E crash_dump64: failed to get the guest state header for thread 17782: Bad address
+03-03 10:21:28.381 17847 17847 E crash_dump64: failed to get the guest state header for thread 17783: Bad address
+03-03 10:21:28.381 17847 17847 E crash_dump64: failed to get the guest state header for thread 17784: Bad address
+03-03 10:21:28.381 17847 17847 E crash_dump64: failed to get the guest state header for thread 17785: Bad address
+03-03 10:21:28.381 17847 17847 E crash_dump64: failed to get the guest state header for thread 17787: Bad address
+03-03 10:21:28.381 17847 17847 E crash_dump64: failed to get the guest state header for thread 17846: Bad address
+03-03 10:21:28.388 17847 17847 I crash_dump64: obtaining output fd from tombstoned, type: kDebuggerdNativeBacktrace
+03-03 10:21:28.388  1176  1176 I tombstoned: received crash request for pid 17776
+03-03 10:21:28.388  1176  1176 I tombstoned: found intercept fd 513 for pid 17776 and type kDebuggerdNativeBacktrace
+03-03 10:21:28.388 17847 17847 I crash_dump64: performing dump of process 17776 (target tid = 17776)
+03-03 10:21:28.388  2505  2587 I ActivityManager: Process PhantomProcessRecord {de1a414 17845:17776:crash_dump64/1068} died
+03-03 10:21:28.402  1176  1176 I tombstoned: received crash request for pid 17776
+03-03 10:21:28.402  1176  1176 I tombstoned: found intercept fd 512 for pid 17776 and type kDebuggerdJavaBacktrace
+03-03 10:21:28.402 17776 17777 I com.android.se: Wrote stack traces to tombstoned
+03-03 10:21:28.402  1176  1176 W tombstoned: skipping tombstone file creation due to intercept
+03-03 10:21:28.402  2505 17841 I system_server: libdebuggerd_client: done dumping process 17776
+03-03 10:21:28.404 17776 17776 W ServiceManagerCppClient: Waited one second for android.hardware.secure_element.ISecureElement/eSE1 (is service started? Number of threads started in the threadpool: 16. Are binder threads started and available?)
+03-03 10:21:28.404   934 17850 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.secure_element.ISecureElement/eSE1": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+03-03 10:21:28.407   934   934 I servicemanager: Caller(pid=17776,uid=1068,sid=u:r:secure_element:s0:c44,c260,c512,c768) Since 'android.hardware.secure_element.ISecureElement/eSE1' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+03-03 10:21:28.430  2505 17840 I system_server: libdebuggerd_client: done dumping process 17776
+03-03 10:21:28.430  1176  1176 W tombstoned: skipping tombstone file creation due to intercept
+03-03 10:21:28.433  2505 17842 I ActivityManager: dumpStackTraces nativepids=null
+03-03 10:21:28.433  2505 17842 I ActivityManager: dumpStackTraces extraPids=null
+03-03 10:21:28.434  2505 17842 I ActivityManager: Done dumping
+03-03 10:21:28.439  2505 17842 E ActivityManager: ANR in com.android.se
+03-03 10:21:28.439  2505 17842 E ActivityManager: PID: 17776
+03-03 10:21:28.439  2505 17842 E ActivityManager: Reason: executing service com.android.se/.SecureElementService, waited 20020ms
+03-03 10:21:28.439  2505 17842 E ActivityManager: ErrorId: 119e0365-d24f-40b8-8e46-b5236e45cf4e
+03-03 10:21:28.439  2505 17842 E ActivityManager: Frozen: false
+03-03 10:21:28.439  2505 17842 E ActivityManager: Load: 0.0 / 0.0 / 0.0
+03-03 10:21:28.439  2505 17842 E ActivityManager: ----- Output from /proc/pressure/memory -----
+03-03 10:21:28.439  2505 17842 E ActivityManager: some avg10=0.00 avg60=0.00 avg300=0.00 total=3029333
+03-03 10:21:28.439  2505 17842 E ActivityManager: full avg10=0.00 avg60=0.00 avg300=0.00 total=3018257
+03-03 10:21:28.439  2505 17842 E ActivityManager: ----- End output from /proc/pressure/memory -----
+03-03 10:21:28.439  2505 17842 E ActivityManager: ----- Output from /proc/pressure/cpu -----
+03-03 10:21:28.439  2505 17842 E ActivityManager: some avg10=0.00 avg60=0.01 avg300=0.00 total=33921981
+03-03 10:21:28.439  2505 17842 E ActivityManager: full avg10=0.00 avg60=0.00 avg300=0.00 total=0
+03-03 10:21:28.439  2505 17842 E ActivityManager: ----- End output from /proc/pressure/cpu -----
+03-03 10:21:28.439  2505 17842 E ActivityManager: ----- Output from /proc/pressure/io -----
+03-03 10:21:28.439  2505 17842 E ActivityManager: some avg10=0.00 avg60=0.00 avg300=0.00 total=2300134
+03-03 10:21:28.439  2505 17842 E ActivityManager: full avg10=0.00 avg60=0.00 avg300=0.00 total=1755220
+03-03 10:21:28.439  2505 17842 E ActivityManager: ----- End output from /proc/pressure/io -----
+03-03 10:21:28.439  2505 17842 E ActivityManager: 
+03-03 10:21:28.439  2505 17842 E ActivityManager: CPU usage from 23931ms to 0ms ago (2026-03-03 10:21:04.420 to 2026-03-03 10:21:28.351):
+03-03 10:21:28.439  2505 17842 E ActivityManager:   0.4% 2505/system_server: 0.1% user + 0.2% kernel / faults: 430 minor
+03-03 10:21:28.439  2505 17842 E ActivityManager:   0.3% 1/init: 0.1% user + 0.2% kernel / faults: 662 minor
+03-03 10:21:28.439  2505 17842 E ActivityManager:   0.1% 934/servicemanager: 0% user + 0% kernel / faults: 92 minor
+03-03 10:21:28.439  2505 17842 E ActivityManager:   0% 2346/adbd: 0% user + 0% kernel / faults: 1456 minor
+03-03 10:21:28.439  2505 17842 E ActivityManager:   0% 17/rcuog/0: 0% user + 0% kernel
+03-03 10:21:28.439  2505 17842 E ActivityManager:   0% 932/logd: 0% user + 0% kernel / faults: 102 minor
+03-03 10:21:28.439  2505 17842 E ActivityManager:   0% 10129/kworker/u16:0-ufs_clkscaling_0: 0% user + 0% kernel / faults: 2 minor
+03-03 10:21:28.439  2505 17842 E ActivityManager:   0% 12213/kworker/u16:1-ufs_clkscaling_0: 0% user + 0% kernel
+03-03 10:21:28.439  2505 17842 E ActivityManager:   0% 17124/kworker/u16:4-memlat_wq: 0% user + 0% kernel / faults: 12 minor
+03-03 10:21:28.439  2505 17842 E ActivityManager:   0% 16/rcu_preempt: 0% user + 0% kernel
+03-03 10:21:28.439  2505 17842 E ActivityManager: 1% TOTAL: 0.6% user + 0.3% kernel + 0% irq + 0% softirq
+03-03 10:21:28.439  2505 17842 E ActivityManager: CPU usage from 5431610ms to 5431610ms ago (1970-01-01 00:00:00.000 to 1970-01-01 00:00:00.000) with 0% awake:
+03-03 10:21:28.439  2505 17842 E ActivityManager: 0% TOTAL: 0% user + 0% kernel
+03-03 10:21:28.439  2505 17842 I ActivityManager: Killing 17776:com.android.se/1068 (adj -800): bg anr
+03-03 10:21:28.440  2505 17842 D ActivityManager: Completed ANR of com.android.se in 89ms, latency 2ms
+03-03 10:21:28.445  2505  3677 I ActivityManager: Process com.android.se (pid 17776) has died: pers PER 
+03-03 10:21:28.445  1469  1469 I Zygote  : Process 17776 exited due to signal 9 (Killed)
+03-03 10:21:28.446  2505  3677 W ActivityManager: Scheduling restart of crashed service com.android.se/.SecureElementService in 0ms for persistent
+03-03 10:21:28.446  1673  1673 I vendor.qti.hardware.servicetrackeraidl-service: killProcess is called for pid : 17776
+03-03 10:21:28.446  1673  1673 I vendor.qti.hardware.servicetrackeraidl-service: process with pid 17776 is service
+03-03 10:21:28.446  2505  2587 I libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_1068/pid_17776
+03-03 10:21:28.446  2505  2587 E libprocessgroup: Failed to write 1 to /sys/fs/cgroup/uid_1068/pid_17776/cgroup.kill: No such file or directory
+03-03 10:21:28.446  2505  2587 E libprocessgroup: Failed to open /sys/fs/cgroup/uid_1068/pid_17776/cgroup.procs: No such file or directory
+03-03 10:21:28.446  2505  3677 W ActivityManager: Re-adding persistent process ProcessRecord{6c60e4f 17776:com.android.se/1068}
+03-03 10:21:28.447  2505  2575 D DisplayManagerService: Drop pending events for gone uid 1068
+03-03 10:21:28.447  1468  1530 I netd    : tetherGetStats() -> {[]} <0.42ms>
+03-03 10:21:28.451  1469  1469 D Zygote  : Forked child process 17851
+03-03 10:21:28.453  2505  2586 I ActivityManager: Start proc 17851:com.android.se/1068 for restart com.android.se
+03-03 10:21:28.456 17851 17851 I com.android.se: Using CollectorTypeCMC GC.
+03-03 10:21:28.457 17851 17851 E com.android.se: Not starting debugger since process cannot load the jdwp agent.
+03-03 10:21:28.458 17851 17851 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+03-03 10:21:28.460  2505  3677 D CompatibilityInfo: mCompatibilityFlags - 0
+03-03 10:21:28.461  2505  3677 D CompatibilityInfo: applicationDensity - 480
+03-03 10:21:28.461  2505  3677 D CompatibilityInfo: applicationScale - 1.0
+03-03 10:21:28.465 17851 17851 D nativeloader: Configuring clns-shared-7 for other apk /system/app/SecureElement/SecureElement.apk. target_sdk_version=35, uses_libraries=, library_path=/system/app/SecureElement/lib/arm64:/system/lib64:/system_ext/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.android.se:/system/app/SecureElement:/system/lib64:/system_ext/lib64
+03-03 10:21:28.465 17851 17851 D CompatChangeReporter: Compat change id reported: 202956589; UID 1068; state: ENABLED
+03-03 10:21:28.467 17851 17851 I Perf    : Connecting to perf service.
+03-03 10:21:28.468 17851 17851 V GraphicsEnvironment: Currently set values for:
+03-03 10:21:28.468 17851 17851 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+03-03 10:21:28.468 17851 17851 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+03-03 10:21:28.468 17851 17851 V GraphicsEnvironment: Global.Settings values are invalid: number of packages: 0, number of values: 0
+03-03 10:21:28.469 17851 17851 E ANDR-PERF-CLIENT-SYS: death recipent object is fine
+03-03 10:21:28.469 17851 17851 W com.android.se: AIBinder_linkToDeath is being called with a non-null cookie and no onUnlink callback set. This might not be intended. AIBinder_DeathRecipient_setOnUnlinked should be called first.
+03-03 10:21:28.470 17851 17851 I SecureElementService: main onCreate
+03-03 10:21:28.470 17851 17851 I SecureElementService: Check if terminal eSE1 is available.
+03-03 10:21:28.471   934 17863 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.secure_element.ISecureElement/eSE1": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+03-03 10:21:28.698 17819 17819 I litert  : [compiler_plugin.cc:484] Partition strategy: 0
+03-03 10:21:28.699 17819 17819 I litert  : [compiler_plugin.cc:652] Partitioned subgraph<1>, selected 9 ops, from a total of 9 ops. resulted in 1 partitions.
+03-03 10:21:28.699 17819 17819 I litert  : [qnn_compiler_plugin.cc:324] Starting QNN Compilation for 2 subgraphs, soc_model=(null)
+03-03 10:21:28.700 17819 17819 I litert  : [qnn_compiler_plugin.cc:398] Creating context handle
+03-03 10:21:28.700 17819 17819 I litert  : [qnn_compiler_plugin.cc:435] Context handle created
+03-03 10:21:28.700 17819 17819 I litert  : [qnn_compiler_plugin.cc:450] Composing graph
+03-03 10:21:28.700 17819 17819 I litert  : [qnn_compiler_plugin.cc:454] Entry point name: qnn_partition_0
+03-03 10:21:29.471 17851 17851 W ServiceManagerCppClient: Waited one second for android.hardware.secure_element.ISecureElement/eSE1 (is service started? Number of threads started in the threadpool: 16. Are binder threads started and available?)
+03-03 10:21:29.472   934 17864 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.secure_element.ISecureElement/eSE1": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+03-03 10:21:29.474   934   934 I servicemanager: Caller(pid=17851,uid=1068,sid=u:r:secure_element:s0:c44,c260,c512,c768) Since 'android.hardware.secure_element.ISecureElement/eSE1' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+03-03 10:21:29.475 17864 17864 I servicemanager: Caller(pid=17851,uid=1068,sid=u:r:secure_element:s0:c44,c260,c512,c768) Tried to start aidl service android.hardware.secure_element.ISecureElement/eSE1 as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+03-03 10:21:29.586 17819 17819 I litert  : [qnn_compiler_plugin.cc:460] Graph composed
+03-03 10:21:29.586 17819 17819 I litert  : [qnn_compiler_plugin.cc:450] Composing graph
+03-03 10:21:29.586 17819 17819 I litert  : [qnn_compiler_plugin.cc:454] Entry point name: qnn_partition_1
+03-03 10:21:30.400     1     1 I init    : starting service 'vendor.secure_element'...
+03-03 10:21:30.409     1     1 I init    : ... started service 'vendor.secure_element' has pid 17865
+03-03 10:21:30.424 17865 17865 D GPTEE   : [TEE_client_api.cpp:49 initTEEC] initTEEC
+03-03 10:21:30.424 17865 17865 E android.hardware.secure_element-service.qti: eseGetVendorId: Unknown eSE HW
+03-03 10:21:30.424 17865 17865 E GPQeSE-HAL: Unknown ese vendor
+03-03 10:21:30.424 17865 17865 E GPQeSE-HAL: Failed on initalize eSE TA
+03-03 10:21:30.429     1     1 I init    : Service 'vendor.secure_element' (pid 17865) exited with status 1
+03-03 10:21:30.429     1     1 I init    : Sending signal 9 to service 'vendor.secure_element' (pid 17865) process group...
+03-03 10:21:30.429     1     1 I libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_1000/pid_17865
+03-03 10:21:30.429     1     1 E init    : process with updatable components 'vendor.secure_element' exited 4 times in 4 minutes
+03-03 10:21:30.430     1     1 I init    : processing action (sys.init.updatable_crashing=1) from (/system/etc/init/flags_health_check.rc:10)
+03-03 10:21:30.430     1     1 I init    : starting service 'exec 1023 (/system/bin/flags_health_check UPDATABLE_CRASHING)'...
+03-03 10:21:30.433     1     1 I init    : ... started service 'exec 1023 (/system/bin/flags_health_check UPDATABLE_CRASHING)' has pid 17866
+03-03 10:21:30.433     1     1 I init    : SVC_EXEC service 'exec 1023 (/system/bin/flags_health_check UPDATABLE_CRASHING)' pid 17866 (uid 1000 gid 1000+0 context default) started; waiting...
+03-03 10:21:30.438 17866 17866 I flags_health_check: ServerConfigurableFlagsReset reset_mode value: 1
+03-03 10:21:30.439 17866 17866 I flags_health_check: ServerConfigurableFlagsReset updatable crashing detected, resetting flags.
+03-03 10:21:30.450 17819 17819 I litert  : [qnn_compiler_plugin.cc:460] Graph composed
+03-03 10:21:30.451 17819 17819 I litert  : [qnn_compiler_plugin.cc:472] Generating context binary
+03-03 10:21:30.471 17851 17851 W ServiceManagerCppClient: Waited one second for android.hardware.secure_element.ISecureElement/eSE1 (is service started? Number of threads started in the threadpool: 16. Are binder threads started and available?)
+03-03 10:21:30.475   934   934 I servicemanager: Caller(pid=17851,uid=1068,sid=u:r:secure_element:s0:c44,c260,c512,c768) Since 'android.hardware.secure_element.ISecureElement/eSE1' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+03-03 10:21:30.473   934 17867 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.secure_element.ISecureElement/eSE1": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+03-03 10:21:30.476 17867 17867 I servicemanager: Caller(pid=17851,uid=1068,sid=u:r:secure_element:s0:c44,c260,c512,c768) Tried to start aidl service android.hardware.secure_element.ISecureElement/eSE1 as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+03-03 10:21:30.780  4415  4419 I mmid    : select timeout: wait for receiving msg
+03-03 10:21:30.866 17819 17819 I litert  : [qnn_manager.cc:334] Serialized a context bin of size (bytes): 671182848
+03-03 10:21:30.866 17819 17819 I litert  : [qnn_compiler_plugin.cc:475] Context binary 0 generated
+03-03 10:21:30.981 17819 17819 I litert  : [compiled_model.cc:679] 1 compiler plugins were applied successfully: Qualcomm compiler plugin (ver 0.1.0)
+03-03 10:21:30.981 17819 17819 W litert  : [compiled_model.cc:681] Plugin errs: 
+03-03 10:21:30.981 17819 17819 I litert  : [compiled_model.cc:1028] JIT compilation changed model, reserializing...
+03-03 10:21:31.019 17819 17819 I litert  : [compiled_model.cc:864] Applying accelerator NpuAccelerator
+03-03 10:21:31.020 17819 17819 I litert  : [compiled_model.cc:900] Applied accelerator NpuAccelerator successfully
+03-03 10:21:31.020 17819 17819 I native  : I0000 00:00:1772533291.020100   17819 llm_litert_npu_compiled_model_executor.cc:745] ResolveSharedOutputNames signature='prefill_rope_128' auxiliary_outputs=[pos_emb_cos, pos_emb_sin, pos_emb_local_sin, pos_emb_local_cos] gemma_inputs=[embeddings, mask_global, mask_local, pos_emb_cos, pos_emb_local_cos, pos_emb_local_sin, pos_emb_sin] shared_outputs=[pos_emb_cos, pos_emb_sin, pos_emb_local_sin, pos_emb_local_cos]
+03-03 10:21:31.020 17819 17819 I native  : I0000 00:00:1772533291.020151   17819 llm_litert_npu_compiled_model_executor.cc:745] ResolveSharedOutputNames signature='decode_rope' auxiliary_outputs=[pos_emb_cos, pos_emb_sin, pos_emb_local_sin, pos_emb_local_cos] gemma_inputs=[embeddings, mask_global, mask_local, pos_emb_cos, pos_emb_local_cos, pos_emb_local_sin, pos_emb_sin] shared_outputs=[pos_emb_cos, pos_emb_sin, pos_emb_local_sin, pos_emb_local_cos]
+03-03 10:21:31.020 17819 17819 I native  : I0000 00:00:1772533291.020210   17819 llm_litert_npu_compiled_model_executor.cc:183] LITERT_LM_NPU_CACHE_UPDATE_BACKEND=host (default): using executor-side KV cache updates; TF_LITE_AUX only needs mask and RoPE signatures.
+03-03 10:21:31.020 17819 17819 E tflite  : Stub operation invoked. This function should not be called. inputs=41 outputs=36 temporaries=0
+03-03 10:21:31.020 17819 17819 E tflite  : Node number 0 (÷ÌD]) failed to invoke.
+03-03 10:21:31.020 17819 17819 E litert  : [litert_compiled_model.cc:161] Failed to invoke
+03-03 10:21:31.061 17819 17819 F native  : F0000 00:00:1772533291.061420   17819 litert_lm_advanced_main.cc:257] Check failed: MainHelper(argc, argv) is OK (INTERNAL: result: Inference warmup run for Gemma3 (prefill) failed.Failed to invoke the compiled model) 
+03-03 10:21:31.061 17819 17819 F native  : terminating.
+03-03 10:21:31.061 17819 17819 F native  : F0000 00:00:1772533291.061420   17819 litert_lm_advanced_main.cc:257] Check failed: MainHelper(argc, argv) is OK (INTERNAL: result: Inference warmup run for Gemma3 (prefill) failed.Failed to invoke the compiled model) 
+03-03 10:21:31.061 17819 17819 F native  : terminating.
+--------- beginning of crash
+03-03 10:21:31.061 17819 17819 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 17819 (litert_lm_advan), pid 17819 (litert_lm_advan)
+03-03 10:21:31.096 17870 17870 E crash_dump64: failed to get the guest state header for thread 17819: Bad address
+03-03 10:21:31.096 17870 17870 E crash_dump64: failed to get the guest state header for thread 17820: Bad address
+03-03 10:21:31.096 17870 17870 E crash_dump64: failed to get the guest state header for thread 17821: Bad address
+03-03 10:21:31.096 17870 17870 E crash_dump64: failed to get the guest state header for thread 17822: Bad address
+03-03 10:21:31.097 17870 17870 E crash_dump64: failed to get the guest state header for thread 17823: Bad address
+03-03 10:21:31.097 17870 17870 E crash_dump64: failed to get the guest state header for thread 17824: Bad address
+03-03 10:21:31.097 17870 17870 E crash_dump64: failed to get the guest state header for thread 17828: Bad address
+03-03 10:21:31.097 17870 17870 E crash_dump64: failed to get the guest state header for thread 17829: Bad address
+03-03 10:21:31.097 17870 17870 E crash_dump64: failed to get the guest state header for thread 17830: Bad address
+03-03 10:21:31.097 17870 17870 E crash_dump64: failed to get the guest state header for thread 17831: Bad address
+03-03 10:21:31.097 17870 17870 E crash_dump64: failed to get the guest state header for thread 17832: Bad address
+03-03 10:21:31.097 17870 17870 E crash_dump64: failed to get the guest state header for thread 17833: Bad address
+03-03 10:21:31.097 17870 17870 E crash_dump64: failed to get the guest state header for thread 17834: Bad address
+03-03 10:21:31.097 17870 17870 E crash_dump64: failed to get the guest state header for thread 17835: Bad address
+03-03 10:21:31.098 17870 17870 E crash_dump64: failed to get the guest state header for thread 17836: Bad address
+03-03 10:21:31.098 17870 17870 E crash_dump64: failed to get the guest state header for thread 17837: Bad address
+03-03 10:21:31.098 17870 17870 E crash_dump64: failed to get the guest state header for thread 17838: Bad address
+03-03 10:21:31.106 17870 17870 I crash_dump64: obtaining output fd from tombstoned, type: kDebuggerdTombstoneProto
+03-03 10:21:31.106  1176  1176 I tombstoned: received crash request for pid 17819
+03-03 10:21:31.107 17870 17870 I crash_dump64: performing dump of process 17819 (target tid = 17819)
+03-03 10:21:31.161   939   939 I logd    : logdr: UID=2000 GID=2000 PID=17870 n tail=500 logMask=8 pid=17819 start=0ns deadline=0ns
+03-03 10:21:31.162   939   939 I logd    : logdr: UID=2000 GID=2000 PID=17870 n tail=500 logMask=1 pid=17819 start=0ns deadline=0ns
+03-03 10:21:31.163 17870 17870 E libprotobuf-native: [libprotobuf ERROR external/protobuf/src/google/protobuf/wire_format_lite.cc:618] String field 'LogMessage.message' contains invalid UTF-8 data when serializing a protocol buffer. Use the 'bytes' type if you intend to send raw bytes. 
+03-03 10:21:31.163 17870 17870 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+03-03 10:21:31.163 17870 17870 F DEBUG   : Build fingerprint: 'qti/sun/sun:15/AQ3A.240801.002/eng.lnxbui.00000000.000000:userdebug/test-keys'
+03-03 10:21:31.163 17870 17870 F DEBUG   : Revision: '0'
+03-03 10:21:31.163 17870 17870 F DEBUG   : ABI: 'arm64'
+03-03 10:21:31.163 17870 17870 F DEBUG   : Timestamp: 2026-03-03 10:21:31.113674438+0000
+03-03 10:21:31.163 17870 17870 F DEBUG   : Process uptime: 5s
+03-03 10:21:31.163 17870 17870 F DEBUG   : Cmdline: /data/local/tmp/litert_matrix_20260314/bin/litert_lm_advanced_main --backend=npu --model_path=/data/local/tmp/litert_matrix_20260314/models/gemma3-270m-it-q8.qualcomm.sm8750.litertlm --litert_dispatch_lib_dir=/data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs --input_prompt=Reply exactly with OK. --expected_output=OK. --max_num_tokens=32
+03-03 10:21:31.163 17870 17870 F DEBUG   : pid: 17819, tid: 17819, name: litert_lm_advan  >>> /data/local/tmp/litert_matrix_20260314/bin/litert_lm_advanced_main <<<
+03-03 10:21:31.163 17870 17870 F DEBUG   : uid: 2000
+03-03 10:21:31.163 17870 17870 F DEBUG   : tagged_addr_ctrl: 0000000000000001 (PR_TAGGED_ADDR_ENABLE)
+03-03 10:21:31.163 17870 17870 F DEBUG   : pac_enabled_keys: 000000000000000f (PR_PAC_APIAKEY, PR_PAC_APIBKEY, PR_PAC_APDAKEY, PR_PAC_APDBKEY)
+03-03 10:21:31.163 17870 17870 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+03-03 10:21:31.163 17870 17870 F DEBUG   : Abort message: 'F0000 00:00:1772533291.061420   17819 litert_lm_advanced_main.cc:257] Check failed: MainHelper(argc, argv) is OK (INTERNAL: result: Inference warmup run for Gemma3 (prefill) failed.Failed to invoke the compiled model) '
+03-03 10:21:31.163 17870 17870 F DEBUG   :     x0  0000000000000000  x1  000000000000459b  x2  0000000000000006  x3  0000007ff272f010
+03-03 10:21:31.163 17870 17870 F DEBUG   :     x4  4b69ff092d666d68  x5  4b69ff092d666d68  x6  4b69ff092d666d68  x7  0000000000000000
+03-03 10:21:31.163 17870 17870 F DEBUG   :     x8  00000000000000f0  x9  000000724d708468  x10 ffffff80ffffffdf  x11 0000005d43ff0a8d
+03-03 10:21:31.163 17870 17870 F DEBUG   :     x12 0000005d44b3e39c  x13 000000000000000b  x14 0000005d43fc481a  x15 000000184e91eff8
+03-03 10:21:31.163 17870 17870 F DEBUG   :     x16 000000724d7bfff8  x17 000000724d7a9e40  x18 0000007273ab8000  x19 000000000000459b
+03-03 10:21:31.163 17870 17870 F DEBUG   :     x20 000000000000459b  x21 00000000ffffffff  x22 0000007ff272f718  x23 0000007ff272f750
+03-03 10:21:31.163 17870 17870 F DEBUG   :     x24 0000000000000000  x25 0000000000000000  x26 0000000000000000  x27 0000000000000000
+03-03 10:21:31.163 17870 17870 F DEBUG   :     x28 0000000000000000  x29 0000007ff272f090
+03-03 10:21:31.163 17870 17870 F DEBUG   :     lr  000000724d745128  sp  0000007ff272eff0  pc  000000724d745158  pst 0000000000001000
+03-03 10:21:31.163 17870 17870 F DEBUG   : 7 total frames
+03-03 10:21:31.163 17870 17870 F DEBUG   : backtrace:
+03-03 10:21:31.163 17870 17870 F DEBUG   :   NOTE: Function names and BuildId information is missing for some frames due
+03-03 10:21:31.163 17870 17870 F DEBUG   :   NOTE: to unreadable libraries. For unwinds of apps, only shared libraries
+03-03 10:21:31.163 17870 17870 F DEBUG   :   NOTE: found under the lib/ directory are readable.
+03-03 10:21:31.163 17870 17870 F DEBUG   :   NOTE: On this device, run setenforce 0 to make the libraries readable.
+03-03 10:21:31.163 17870 17870 F DEBUG   :   NOTE: Unreadable libraries:
+03-03 10:21:31.163 17870 17870 F DEBUG   :   NOTE:   /data/local/tmp/litert_matrix_20260314/bin/litert_lm_advanced_main
+03-03 10:21:31.163 17870 17870 F DEBUG   :       #00 pc 0000000000060158  /apex/com.android.runtime/lib64/bionic/libc.so (abort+172) (BuildId: f98650a65aa2ec2d87236752af90aa7e)
+03-03 10:21:31.163 17870 17870 F DEBUG   :       #01 pc 0000000000d2bc00  /data/local/tmp/litert_matrix_20260314/bin/litert_lm_advanced_main
+03-03 10:21:31.163 17870 17870 F DEBUG   :       #02 pc 0000000000d2c074  /data/local/tmp/litert_matrix_20260314/bin/litert_lm_advanced_main
+03-03 10:21:31.163 17870 17870 F DEBUG   :       #03 pc 0000000000d2bde8  /data/local/tmp/litert_matrix_20260314/bin/litert_lm_advanced_main
+03-03 10:21:31.163 17870 17870 F DEBUG   :       #04 pc 0000000000d2bd7c  /data/local/tmp/litert_matrix_20260314/bin/litert_lm_advanced_main
+03-03 10:21:31.163 17870 17870 F DEBUG   :       #05 pc 000000000043253c  /data/local/tmp/litert_matrix_20260314/bin/litert_lm_advanced_main
+03-03 10:21:31.163 17870 17870 F DEBUG   :       #06 pc 0000000000059ac0  /apex/com.android.runtime/lib64/bionic/libc.so (__libc_init+120) (BuildId: f98650a65aa2ec2d87236752af90aa7e)
+03-03 10:21:31.168  2505  3288 W NativeCrashListener: Couldn't find ProcessRecord for pid 17819
+03-03 10:21:31.168 17870 17870 E crash_dump64: AM data write failed: Broken pipe
+03-03 10:21:31.172  1176  1176 E tombstoned: Tombstone written to: tombstone_24
+03-03 10:21:31.173  2505  3106 E NativeTombstoneManager: Tombstone's UID (2000) not an app, ignoring
+03-03 10:21:31.176  2505  3106 I DropBoxManagerService: add tag=SYSTEM_TOMBSTONE_PROTO_WITH_HEADERS isTagEnabled=true flags=0x4
+03-03 10:21:31.203  2505  3106 E NativeTombstoneManager: Tombstone's UID (2000) not an app, ignoring
+03-03 10:21:31.207  2505  3106 I BootReceiver: Copying /data/tombstones/tombstone_24 to DropBox (SYSTEM_TOMBSTONE)
+03-03 10:21:31.207  2505  3106 I DropBoxManagerService: add tag=SYSTEM_TOMBSTONE isTagEnabled=true flags=0x6
+03-03 10:21:31.474 17851 17851 W ServiceManagerCppClient: Waited one second for android.hardware.secure_element.ISecureElement/eSE1 (is service started? Number of threads started in the threadpool: 16. Are binder threads started and available?)
+03-03 10:21:31.478   934   934 I servicemanager: Caller(pid=17851,uid=1068,sid=u:r:secure_element:s0:c44,c260,c512,c768) Since 'android.hardware.secure_element.ISecureElement/eSE1' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+03-03 10:21:31.477   934 17875 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.secure_element.ISecureElement/eSE1": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+03-03 10:21:31.480 17875 17875 I servicemanager: Caller(pid=17851,uid=1068,sid=u:r:secure_element:s0:c44,c260,c512,c768) Tried to start aidl service android.hardware.secure_element.ISecureElement/eSE1 as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+03-03 10:21:32.479 17851 17851 W ServiceManagerCppClient: Waited one second for android.hardware.secure_element.ISecureElement/eSE1 (is service started? Number of threads started in the threadpool: 16. Are binder threads started and available?)
+03-03 10:21:32.483   934   934 I servicemanager: Caller(pid=17851,uid=1068,sid=u:r:secure_element:s0:c44,c260,c512,c768) Since 'android.hardware.secure_element.ISecureElement/eSE1' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+03-03 10:21:32.481   934 17876 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.secure_element.ISecureElement/eSE1": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+03-03 10:21:32.485 17876 17876 I servicemanager: Caller(pid=17851,uid=1068,sid=u:r:secure_element:s0:c44,c260,c512,c768) Tried to start aidl service android.hardware.secure_element.ISecureElement/eSE1 as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+03-03 10:21:33.483 17851 17851 W ServiceManagerCppClient: Waited one second for android.hardware.secure_element.ISecureElement/eSE1 (is service started? Number of threads started in the threadpool: 16. Are binder threads started and available?)
+03-03 10:21:33.487   934   934 I servicemanager: Caller(pid=17851,uid=1068,sid=u:r:secure_element:s0:c44,c260,c512,c768) Since 'android.hardware.secure_element.ISecureElement/eSE1' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+03-03 10:21:33.485   934 17877 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.secure_element.ISecureElement/eSE1": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+03-03 10:21:33.489 17877 17877 I servicemanager: Caller(pid=17851,uid=1068,sid=u:r:secure_element:s0:c44,c260,c512,c768) Tried to start aidl service android.hardware.secure_element.ISecureElement/eSE1 as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+03-03 10:21:33.786  4415  4419 I mmid    : select timeout: wait for receiving msg
+03-03 10:21:34.487 17851 17851 W ServiceManagerCppClient: Waited one second for android.hardware.secure_element.ISecureElement/eSE1 (is service started? Number of threads started in the threadpool: 16. Are binder threads started and available?)
+03-03 10:21:34.491   934   934 I servicemanager: Caller(pid=17851,uid=1068,sid=u:r:secure_element:s0:c44,c260,c512,c768) Since 'android.hardware.secure_element.ISecureElement/eSE1' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+03-03 10:21:34.490   934 17878 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.secure_element.ISecureElement/eSE1": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+03-03 10:21:34.493 17878 17878 I servicemanager: Caller(pid=17851,uid=1068,sid=u:r:secure_element:s0:c44,c260,c512,c768) Tried to start aidl service android.hardware.secure_element.ISecureElement/eSE1 as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+03-03 10:21:35.409     1     1 I init    : starting service 'vendor.secure_element'...
+03-03 10:21:35.417     1     1 I init    : ... started service 'vendor.secure_element' has pid 17879
+03-03 10:21:35.433 17879 17879 D GPTEE   : [TEE_client_api.cpp:49 initTEEC] initTEEC
+03-03 10:21:35.434 17879 17879 E android.hardware.secure_element-service.qti: eseGetVendorId: Unknown eSE HW
+03-03 10:21:35.434 17879 17879 E GPQeSE-HAL: Unknown ese vendor
+03-03 10:21:35.434 17879 17879 E GPQeSE-HAL: Failed on initalize eSE TA
+03-03 10:21:35.437     1     1 I init    : Service 'vendor.secure_element' (pid 17879) exited with status 1
+03-03 10:21:35.437     1     1 I init    : Sending signal 9 to service 'vendor.secure_element' (pid 17879) process group...
+03-03 10:21:35.438     1     1 I libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_1000/pid_17879
+03-03 10:21:35.438     1     1 E init    : process with updatable components 'vendor.secure_element' exited 4 times in 4 minutes
+03-03 10:21:35.438     1     1 I init    : processing action (sys.init.updatable_crashing=1) from (/system/etc/init/flags_health_check.rc:10)
+03-03 10:21:35.438     1     1 I init    : starting service 'exec 1024 (/system/bin/flags_health_check UPDATABLE_CRASHING)'...
+03-03 10:21:35.441 17880 17880 I flags_health_check: ServerConfigurableFlagsReset reset_mode value: 1
+03-03 10:21:35.441 17880 17880 I flags_health_check: ServerConfigurableFlagsReset updatable crashing detected, resetting flags.
+03-03 10:21:35.444     1     1 I init    : ... started service 'exec 1024 (/system/bin/flags_health_check UPDATABLE_CRASHING)' has pid 17880
+03-03 10:21:35.444     1     1 I init    : SVC_EXEC service 'exec 1024 (/system/bin/flags_health_check UPDATABLE_CRASHING)' pid 17880 (uid 1000 gid 1000+0 context default) started; waiting...
+03-03 10:21:35.492 17851 17851 W ServiceManagerCppClient: Waited one second for android.hardware.secure_element.ISecureElement/eSE1 (is service started? Number of threads started in the threadpool: 16. Are binder threads started and available?)
+03-03 10:21:35.495   934   934 I servicemanager: Caller(pid=17851,uid=1068,sid=u:r:secure_element:s0:c44,c260,c512,c768) Since 'android.hardware.secure_element.ISecureElement/eSE1' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+03-03 10:21:35.494   934 17881 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.secure_element.ISecureElement/eSE1": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+03-03 10:21:35.497 17881 17881 I servicemanager: Caller(pid=17851,uid=1068,sid=u:r:secure_element:s0:c44,c260,c512,c768) Tried to start aidl service android.hardware.secure_element.ISecureElement/eSE1 as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+03-03 10:21:36.496 17851 17851 W ServiceManagerCppClient: Waited one second for android.hardware.secure_element.ISecureElement/eSE1 (is service started? Number of threads started in the threadpool: 16. Are binder threads started and available?)
+03-03 10:21:36.499   934 17882 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.secure_element.ISecureElement/eSE1": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+03-03 10:21:36.500   934   934 I servicemanager: Caller(pid=17851,uid=1068,sid=u:r:secure_element:s0:c44,c260,c512,c768) Since 'android.hardware.secure_element.ISecureElement/eSE1' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+03-03 10:21:36.502 17882 17882 I servicemanager: Caller(pid=17851,uid=1068,sid=u:r:secure_element:s0:c44,c260,c512,c768) Tried to start aidl service android.hardware.secure_element.ISecureElement/eSE1 as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+03-03 10:21:36.792  4415  4419 I mmid    : select timeout: wait for receiving msg
+03-03 10:21:37.501 17851 17851 W ServiceManagerCppClient: Waited one second for android.hardware.secure_element.ISecureElement/eSE1 (is service started? Number of threads started in the threadpool: 16. Are binder threads started and available?)
+03-03 10:21:37.504   934 17883 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.secure_element.ISecureElement/eSE1": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+03-03 10:21:37.505   934   934 I servicemanager: Caller(pid=17851,uid=1068,sid=u:r:secure_element:s0:c44,c260,c512,c768) Since 'android.hardware.secure_element.ISecureElement/eSE1' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+03-03 10:21:37.507 17883 17883 I servicemanager: Caller(pid=17851,uid=1068,sid=u:r:secure_element:s0:c44,c260,c512,c768) Tried to start aidl service android.hardware.secure_element.ISecureElement/eSE1 as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+03-03 10:21:37.771   939   939 I logd    : logdr: UID=2000 GID=2000 PID=17884 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns

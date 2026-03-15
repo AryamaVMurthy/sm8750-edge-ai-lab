@@ -1,0 +1,126 @@
+INFO: [environment.cc:30] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:52] RegisterAccelerator: ptr=0xb40000766bb03b70, name=NpuAccelerator
+INFO: [auto_registration.cc:160] NPU accelerator registered.
+INFO: [auto_registration.cc:243] Loading GPU accelerator(/data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtGpuAccelerator.so).
+WARNING: [auto_registration.cc:258] GPU accelerator(/data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtGpuAccelerator.so) accelerator-def registration failed: ERROR: [external/litert/litert/runtime/accelerators/auto_registration.cc:140]
+└ Could not load shared library /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtGpuAccelerator.so: dlopen failed: library "/data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtGpuAccelerator.so" not found.
+WARNING: [auto_registration.cc:275] GPU accelerator(/data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtGpuAccelerator.so) function-pointer registration failed: ERROR: [external/litert/litert/runtime/accelerators/auto_registration.cc:127]
+└ ERROR: [external/litert/litert/cc/internal/litert_shared_library.h:140]
+└ Could not load symbol LiteRtRegisterGpuAccelerator: undefined symbol: LiteRtRegisterGpuAccelerator.
+INFO: [auto_registration.cc:243] Loading GPU accelerator(/data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtClGlAccelerator.so).
+WARNING: [auto_registration.cc:258] GPU accelerator(/data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtClGlAccelerator.so) accelerator-def registration failed: ERROR: [external/litert/litert/runtime/accelerators/auto_registration.cc:140]
+└ Could not load shared library /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtClGlAccelerator.so: dlopen failed: library "/data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtClGlAccelerator.so" not found.
+WARNING: [auto_registration.cc:275] GPU accelerator(/data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtClGlAccelerator.so) function-pointer registration failed: ERROR: [external/litert/litert/runtime/accelerators/auto_registration.cc:127]
+└ ERROR: [external/litert/litert/cc/internal/litert_shared_library.h:140]
+└ Could not load symbol LiteRtRegisterGpuAccelerator: undefined symbol: LiteRtRegisterGpuAccelerator.
+INFO: [auto_registration.cc:243] Loading GPU accelerator(/data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtOpenClAccelerator.so).
+WARNING: [auto_registration.cc:258] GPU accelerator(/data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtOpenClAccelerator.so) accelerator-def registration failed: ERROR: [external/litert/litert/runtime/accelerators/auto_registration.cc:140]
+└ Could not load shared library /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtOpenClAccelerator.so: dlopen failed: library "/data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtOpenClAccelerator.so" not found.
+WARNING: [auto_registration.cc:275] GPU accelerator(/data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtOpenClAccelerator.so) function-pointer registration failed: ERROR: [external/litert/litert/runtime/accelerators/auto_registration.cc:127]
+└ ERROR: [external/litert/litert/cc/internal/litert_shared_library.h:140]
+└ Could not load symbol LiteRtRegisterGpuAccelerator: undefined symbol: LiteRtRegisterGpuAccelerator.
+INFO: [auto_registration.cc:243] Loading GPU accelerator(/data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtWebGpuAccelerator.so).
+WARNING: [auto_registration.cc:258] GPU accelerator(/data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtWebGpuAccelerator.so) accelerator-def registration failed: ERROR: [external/litert/litert/runtime/accelerators/auto_registration.cc:140]
+└ Could not load shared library /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtWebGpuAccelerator.so: dlopen failed: library "/data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtWebGpuAccelerator.so" not found.
+WARNING: [auto_registration.cc:275] GPU accelerator(/data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtWebGpuAccelerator.so) function-pointer registration failed: ERROR: [external/litert/litert/runtime/accelerators/auto_registration.cc:127]
+└ ERROR: [external/litert/litert/cc/internal/litert_shared_library.h:140]
+└ Could not load symbol LiteRtRegisterGpuAccelerator: undefined symbol: LiteRtRegisterGpuAccelerator.
+INFO: [auto_registration.cc:243] Loading GPU accelerator(/data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtVulkanAccelerator.so).
+WARNING: [auto_registration.cc:258] GPU accelerator(/data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtVulkanAccelerator.so) accelerator-def registration failed: ERROR: [external/litert/litert/runtime/accelerators/auto_registration.cc:140]
+└ Could not load shared library /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtVulkanAccelerator.so: dlopen failed: library "/data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtVulkanAccelerator.so" not found.
+WARNING: [auto_registration.cc:275] GPU accelerator(/data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtVulkanAccelerator.so) function-pointer registration failed: ERROR: [external/litert/litert/runtime/accelerators/auto_registration.cc:127]
+└ ERROR: [external/litert/litert/cc/internal/litert_shared_library.h:140]
+└ Could not load symbol LiteRtRegisterGpuAccelerator: undefined symbol: LiteRtRegisterGpuAccelerator.
+WARNING: [auto_registration.cc:281] GPU accelerator could not be loaded and registered.
+INFO: [accelerator_registry.cc:52] RegisterAccelerator: ptr=0xb40000766bb031d0, name=CpuAccelerator
+INFO: [auto_registration.cc:292] CPU accelerator registered.
+INFO: [compiler_plugin.cc:281] Attempting to load plugin at: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtCompilerPlugin_Qualcomm.so
+INFO: [compiler_plugin.cc:223] Loading plugin at: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtCompilerPlugin_Qualcomm.so
+WARNING: linker: Warning: "/data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtCompilerPlugin_Qualcomm.so" unused DT entry: DT_RPATH (type 0xf arg 0x190d) (ignoring)
+INFO: [compiler_plugin.cc:233] Loaded plugin at: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtCompilerPlugin_Qualcomm.so
+INFO: [compiler_plugin.cc:236] Resolved plugin api at: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtCompilerPlugin_Qualcomm.so
+INFO: [compiler_plugin.cc:241] Initialize plugin at: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtCompilerPlugin_Qualcomm.so
+INFO: [compiled_model.cc:569] Applying compiler plugins...
+WARNING: [qnn_compiler_plugin.cc:519] SoC model name is not specified.
+INFO: [compiler_plugin.cc:797] Registered 0 transformations.
+INFO: [compiler_plugin.cc:804] Applied transformations.
+INFO: [qnn_manager.cc:125] Loading qnn shared library from "libQnnHtp.so"
+INFO: [qnn_manager.cc:134] Loaded qnn shared library
+INFO: [Qnn] Initializing QNN backend for SoC model: SM8750
+INFO: [Qnn] QNN signedPdSupport override: 1
+WARNING: [Qnn] Skipping QNN device platform info config because LITERT_QNN_DISABLE_DEVICE_PLATFORM_INFO is enabled.
+ERROR: [Qnn] failed to call device create, 14001
+ERROR: [Qnn] Failed to create device handle.
+ERROR: [qnn_compiler_plugin.cc:257] Failed to set up QNN manager
+INFO: [compiled_model.cc:581] 0 compiler plugins were applied successfully: 
+WARNING: [compiled_model.cc:583] Plugin errs: Qualcomm compiler plugin (ver 0.1.0) ERROR: [external/litert/litert/compiler/plugin/compiler_plugin.cc:442]
+INFO: [compiled_model.cc:900] JIT compilation changed model, reserializing...
+INFO: Initialized TensorFlow Lite runtime.
+INFO: [litert_dispatch.cc:131] Loading shared library: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtDispatch_Qualcomm.so
+ERROR: [dispatch_api.cc:99] Failed to parse qnn options, using default settings. ERROR: [external/litert/litert/cc/litert_opaque_options.h:143]
+INFO: [qnn_manager.cc:420] Adding shared library dir to path: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs
+INFO: [dynamic_loading.cc:132] dir already in LD_LIBRARY_PATH
+INFO: [qnn_manager.cc:404] Using absolute QNN library path: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libQnnSystem.so
+INFO: [qnn_manager.cc:404] Using absolute QNN library path: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libQnnHtp.so
+INFO: [qnn_manager.cc:125] Loading qnn shared library from "/data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libQnnHtp.so"
+INFO: [qnn_manager.cc:134] Loaded qnn shared library
+INFO: [Qnn] Initializing QNN backend for SoC model: SM8750
+INFO: [Qnn] QNN signedPdSupport override: 1
+WARNING: [Qnn] Skipping QNN device platform info config because LITERT_QNN_DISABLE_DEVICE_PLATFORM_INFO is enabled.
+ERROR: [Qnn] failed to call device create, 14001
+ERROR: [Qnn] Failed to create device handle.
+ERROR: [dispatch_api.cc:106] Failed to set up QNN manager
+ERROR: [dispatch_delegate.cc:114] Failed to initialize Dispatch API: ERROR: [external/litert/litert/runtime/dispatch/dispatch_delegate.cc:179]
+ERROR: Restored original execution plan after delegate application failure.
+INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb40000766bb031d0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb40000766bb03b70, name=NpuAccelerator
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1772472505.379348   14860 graphpilot_retrieval_main.cc:165] INTERNAL: ERROR: [runtime/engine/graphpilot_retrieval_lib.cc:322]
+└ Failed to compile model
+     0.0ms [  INFO ]  QnnDsp <I> QnnLog_create started.
+     0.0ms [WARNING]  QnnDsp <W> Initializing HtpProvider
+     0.0ms [  INFO ]  QnnDsp <I> exit with 0
+     0.0ms [  INFO ]  QnnDsp <I> exit with 0
+     0.0ms [  INFO ]  QnnDsp <I> QnnLog_create exit.
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_create started. backend = 0xf2fd6298
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_create done successfully. backend = 0xf2fd6298
+     0.0ms [  INFO ]  QnnDsp <I> QnnDevice_create started
+     0.0ms [  INFO ]  QnnDsp <I> First connection to QNN stub established!
+     0.0ms [ ERROR ]  QnnDsp <E> DspTransport.openSession qnn_open failed, 0x80000406, prio 100
+     0.0ms [ ERROR ]  QnnDsp <E> IDspTransport: Unable to load lib 0x80000406
+     0.0ms [ ERROR ]  QnnDsp <E> DspTransport.getHandle failed, error 0x00000008
+     0.0ms [ ERROR ]  QnnDsp <E> createDspTransportInstance failed to config transport object
+     0.0ms [ ERROR ]  QnnDsp <E> error in creation of transport instance
+     0.0ms [WARNING]  QnnDsp <W> Failed to create transport instance: 1002
+     0.0ms [ ERROR ]  QnnDsp <E> Failed to create transport for device, error: 1002
+     0.0ms [ ERROR ]  QnnDsp <E> Failed to load skel, error: 1002
+     0.0ms [ ERROR ]  QnnDsp <E> Transport layer setup failed: 14001
+     0.0ms [ ERROR ]  QnnDsp <E> Failed to parse default platform info: 14001
+     0.0ms [ ERROR ]  QnnDsp <E> Failed to load default platform info: 14001
+     0.0ms [ ERROR ]  QnnDsp <E> Failed to parse platform config: 14001
+     0.0ms [  INFO ]  QnnDsp <I> QnnDevice_create done. status 0x36b1
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_free started. backend = 0x1
+     0.0ms [  INFO ]  QnnDsp <I> QnnLog_create started.
+     0.0ms [  INFO ]  QnnDsp <I> QnnLog_create exit.
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_create started. backend = 0xf2fd6ed8
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_create done successfully. backend = 0xf2fd6ed8
+     0.0ms [  INFO ]  QnnDsp <I> QnnDevice_create started
+     0.0ms [ ERROR ]  QnnDsp <E> DspTransport.openSession qnn_open failed, 0x80000406, prio 100
+     0.0ms [ ERROR ]  QnnDsp <E> IDspTransport: Unable to load lib 0x80000406
+     0.0ms [ ERROR ]  QnnDsp <E> DspTransport.getHandle failed, error 0x00000008
+     0.0ms [ ERROR ]  QnnDsp <E> createDspTransportInstance failed to config transport object
+     0.0ms [ ERROR ]  QnnDsp <E> error in creation of transport instance
+     0.0ms [WARNING]  QnnDsp <W> Failed to create transport instance: 1002
+     0.0ms [ ERROR ]  QnnDsp <E> Failed to create transport for device, error: 1002
+     0.0ms [ ERROR ]  QnnDsp <E> Failed to load skel, error: 1002
+     0.0ms [ ERROR ]  QnnDsp <E> Transport layer setup failed: 14001
+     0.0ms [ ERROR ]  QnnDsp <E> Failed to parse default platform info: 14001
+     0.0ms [ ERROR ]  QnnDsp <E> Failed to load default platform info: 14001
+     0.0ms [ ERROR ]  QnnDsp <E> Failed to parse platform config: 14001
+     0.0ms [  INFO ]  QnnDsp <I> QnnDevice_create done. status 0x36b1
+     0.0ms [  INFO ]  QnnDsp <I> QnnBackend_free started. backend = 0x1
+ERROR: [runtime/engine/graphpilot_retrieval_lib.cc:322]
+└ Failed to compile model
+Command exited with non-zero status 1
+HOST_REAL=0.65
+HOST_MAXRSS_KB=4928

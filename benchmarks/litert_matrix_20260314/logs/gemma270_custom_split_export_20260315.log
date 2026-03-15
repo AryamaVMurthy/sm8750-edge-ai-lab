@@ -1,0 +1,56 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1773568275.680809  120819 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1773568275.986469  120819 cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1773568277.609083  120819 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Skipping import of cpp extensions due to incompatible torch version 2.9.1+cpu for torchao version 0.16.0             Please see https://github.com/pytorch/ao/issues/2919 for more info
+/tmp/litert_torch_cpu_venv/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:351: UserWarning: Device capability of jax unspecified, assuming `cpu` and `cuda`. Please specify it via the `devices` argument of `register_backend`.
+  warnings.warn(
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+loading model...
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/236 [00:00<?, ?it/s]Loading weights:   0%|          | 1/236 [00:00<00:42,  5.59it/s]Loading weights: 100%|██████████| 236/236 [00:00<00:00, 1291.20it/s]
+
+                   .
+                  / \
+                 / ! \
+                /  .  \
+               /_______\
+              /  ERROR  \
+             /___________\
+            /_____________\
+           /_______________\
+
+
+rope_scaling is not supported yet, the model exported will have wrong results and is for BENCHMARKING ONLY.
+loaded model
+text_config {'hidden_size': 640, 'num_hidden_layers': 18, 'sliding_window': 512, 'layer_types': ['sliding_attention', 'sliding_attention', 'sliding_attention', 'sliding_attention', 'sliding_attention', 'full_attention', 'sliding_attention', 'sliding_attention', 'sliding_attention', 'sliding_attention', 'sliding_attention', 'full_attention', 'sliding_attention', 'sliding_attention', 'sliding_attention', 'sliding_attention', 'sliding_attention', 'full_attention']}
+exporting transformer...
+ add signature prefill_128
+W0000 00:00:1773568321.992672  120819 tf_tfl_flatbuffer_helpers.cc:364] Ignored output_format.
+W0000 00:00:1773568321.992705  120819 tf_tfl_flatbuffer_helpers.cc:367] Ignored drop_control_dependency.
+I0000 00:00:1773568321.995025  120819 reader.cc:83] Reading SavedModel from: /tmp/tmp5a4ju9ar
+I0000 00:00:1773568322.000938  120819 reader.cc:52] Reading meta graph with tags { serve }
+I0000 00:00:1773568322.000957  120819 reader.cc:147] Reading SavedModel debug info (if present) from: /tmp/tmp5a4ju9ar
+I0000 00:00:1773568322.046298  120819 mlir_graph_optimization_pass.cc:437] MLIR V1 optimization pass is not enabled
+I0000 00:00:1773568322.053603  120819 loader.cc:236] Restoring SavedModel bundle.
+I0000 00:00:1773568322.628877  120819 loader.cc:220] Running initialization op on SavedModel bundle at path: /tmp/tmp5a4ju9ar
+I0000 00:00:1773568322.709181  120819 loader.cc:471] SavedModel load for tags { serve }; Status: success: OK. Took 714169 microseconds.
+I0000 00:00:1773568322.831041  120819 dump_mlir_util.cc:269] disabling MLIR crash reproducer, set env var `MLIR_CRASH_REPRODUCER_DIRECTORY` to enable.
+I0000 00:00:1773568352.949357  120819 flatbuffer_export.cc:4160] Estimated count of arithmetic ops: 25.713 G  ops, equivalently 12.857 G  MACs
+transformer_plain /home/aryamavmurthy/work/VLM_App/benchmarks/litert_matrix_20260314/gemma270_split_export_20260315b/work/transformer_split_cache.tflite
+Traceback (most recent call last):
+  File "<stdin>", line 162, in <module>
+  File "/tmp/litert_torch_cpu_venv/lib/python3.12/site-packages/litert_torch/generative/export_hf/core/export_lib.py", line 279, in maybe_quantize_model
+    qt.quantize().export_model(quantized_model_path, overwrite=True)
+    ^^^^^^^^^^^^^
+  File "/tmp/litert_torch_cpu_venv/lib/python3.12/site-packages/ai_edge_quantizer/quantizer.py", line 424, in quantize
+    quant_params = self._get_quantization_params(calibration_result)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/litert_torch_cpu_venv/lib/python3.12/site-packages/ai_edge_quantizer/quantizer.py", line 500, in _get_quantization_params
+    return params_generator_instance.generate_quantization_parameters(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/litert_torch_cpu_venv/lib/python3.12/site-packages/ai_edge_quantizer/params_generator.py", line 69, in generate_quantization_parameters
+    raise RuntimeError(
+RuntimeError: Model quantization statistics values (QSVs) are required for the input recipe. This can be obtained by running calibration on sample dataset.

@@ -1,0 +1,42 @@
+f32_cpu_sampler rc=0 invalid= nan= pad=1 log=/home/aryamavmurthy/work/VLM_App/benchmarks/litert_matrix_20260314/logs/f32_cpu_sampler.log
+  State the roles of CPU, GPU, and NPU in one sentence.<end_of_turn>
+  <start_of_turn>model
+  
+  I0000 00:00:1772472276.881217   14476 threadpool.cc:86] ThreadPool 'engine': Created a worker thread since all 0 worker threads are (supposed to be) busy.
+  I0000 00:00:1772472276.985635   14489 session_basic.cc:838] RunPrefillAsync status: OK
+  I0000 00:00:1772472276.985927   14489 session_basic.cc:1004] RunDecodeAsync
+  <pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad>
+  I0000 00:00:1772472277.547349   14476 threadpool.cc:46] ThreadPool 'engine': Shutting down...
+  I0000 00:00:1772472277.547408   14489 threadpool.cc:157] ThreadPool 'engine': Worker thread stopped.
+  I0000 00:00:1772472277.547514   14476 threadpool.cc:65] ThreadPool 'engine': Shutdown complete.
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb400007d45f62f50, name=CpuAccelerator
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb400007d45fab4f0, name=LiteRT GPU
+
+f32_cpu_sampler_ext rc=0 invalid= nan= pad=1 log=/home/aryamavmurthy/work/VLM_App/benchmarks/litert_matrix_20260314/logs/f32_cpu_sampler_ext.log
+  State the roles of CPU, GPU, and NPU in one sentence.<end_of_turn>
+  <start_of_turn>model
+  
+  I0000 00:00:1772472283.624834   14493 threadpool.cc:86] ThreadPool 'engine': Created a worker thread since all 0 worker threads are (supposed to be) busy.
+  I0000 00:00:1772472283.756362   14503 session_basic.cc:838] RunPrefillAsync status: OK
+  I0000 00:00:1772472283.756873   14503 session_basic.cc:1004] RunDecodeAsync
+  <pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad>
+  I0000 00:00:1772472284.541423   14493 threadpool.cc:46] ThreadPool 'engine': Shutting down...
+  I0000 00:00:1772472284.541477   14503 threadpool.cc:157] ThreadPool 'engine': Worker thread stopped.
+  I0000 00:00:1772472284.541558   14493 threadpool.cc:65] ThreadPool 'engine': Shutdown complete.
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb40000784e986a10, name=CpuAccelerator
+  INFO: [accelerator_registry.cc:41] DestroyAccelerator: ptr=0xb40000784e9cf640, name=LiteRT GPU
+
+f32_cpu_sampler_no_share rc=139 invalid= nan= pad= log=/home/aryamavmurthy/work/VLM_App/benchmarks/litert_matrix_20260314/logs/f32_cpu_sampler_no_share.log
+  INFO: [compiled_model.cc:650] Flatbuffer model initialized directly from incoming litert model.
+  INFO: Initialized TensorFlow Lite runtime.
+  INFO: [environment.cc:41] Adding options to the existing LiteRT environment
+  INFO: Loaded OpenCL library with dlopen.
+  INFO: [gpu_environment.cc:217] Created OpenCL device from provided device id and platform id.
+  INFO: [gpu_environment.cc:280] Reusing provided EGL environment.
+  INFO: [gpu_environment.h:152] Created LiteRT GpuEnvironment.
+  INFO: [environment.cc:41] Adding options to the existing LiteRT environment
+  VERBOSE: Replacing 1330 out of 1330 node(s) with delegate (LITERT_CL) node, yielding 1 partitions for subgraph 0.
+  I0000 00:00:1772472285.836293   14508 delegate_kernel.cc:260] Total 104 external tensors are used for delegate inputs and outputs
+  I0000 00:00:1772472285.836430   14508 delegate_kernel.cc:686] Initializing OpenCL-based API from graph.
+  Segmentation fault 
+

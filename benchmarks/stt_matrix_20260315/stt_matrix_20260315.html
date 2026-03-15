@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Whisper STT Matrix for SM8750</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f3efe6;
+      --panel: #fffdfa;
+      --ink: #1d1d1d;
+      --muted: #5c5c5c;
+      --line: #d9cfbf;
+      --accent: #0f766e;
+      --warn: #9a3412;
+    }
+    body {
+      margin: 0;
+      padding: 32px;
+      font: 16px/1.5 "IBM Plex Sans", "Helvetica Neue", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at top right, rgba(15,118,110,0.12), transparent 28%),
+        linear-gradient(180deg, #f8f4eb 0%, var(--bg) 100%);
+    }
+    main {
+      max-width: 1080px;
+      margin: 0 auto;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 28px 32px;
+      box-shadow: 0 18px 48px rgba(0,0,0,0.08);
+    }
+    h1, h2 {
+      margin: 0 0 12px;
+      font-family: "IBM Plex Serif", Georgia, serif;
+      font-weight: 600;
+    }
+    h1 { font-size: 34px; }
+    h2 { font-size: 20px; margin-top: 28px; }
+    p, li { color: var(--muted); }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 16px;
+      font-size: 15px;
+    }
+    th, td {
+      border: 1px solid var(--line);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #f5efe3;
+      color: var(--ink);
+    }
+    .pass {
+      color: var(--accent);
+      font-weight: 700;
+    }
+    .note {
+      border-left: 4px solid var(--warn);
+      padding-left: 14px;
+      margin-top: 18px;
+    }
+    code {
+      font-family: "IBM Plex Mono", "SFMono-Regular", monospace;
+      color: var(--ink);
+      background: #f6f1e7;
+      padding: 1px 4px;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Whisper STT Matrix for SM8750</h1>
+    <p>Date: <code>2026-03-15</code>. Device: Qualcomm QIDK <code>SM8750</code>, adb <code>b360f38e</code>.</p>
+
+    <h2>Status</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Lane</th>
+          <th>Status</th>
+          <th>Transcript</th>
+          <th>Load ms</th>
+          <th>Init ms</th>
+          <th>Transcribe ms</th>
+          <th>Topology</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>CPU</td>
+          <td class="pass">PASS</td>
+          <td><code>And so my fella</code></td>
+          <td>6</td>
+          <td>241</td>
+          <td>353</td>
+          <td>WhisperKit attempts GPUv2 delegate setup internally, restores the failed GPU plan, and completes on XNNPACK CPU partitions.</td>
+        </tr>
+        <tr>
+          <td>NPU</td>
+          <td class="pass">PASS</td>
+          <td><code>And so my fella</code></td>
+          <td>1</td>
+          <td>4354</td>
+          <td>321</td>
+          <td><code>mel_spectrogram</code> attempts GPUv2 and restores; encoder and decoder run on <code>TfLiteQnnDelegate</code> / HTP; helper subgraphs run on XNNPACK CPU.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Fixes</h2>
+    <ul>
+      <li>Strict offline model seeding replaced network-dependent initialization.</li>
+      <li>Double-close native crash in WhisperKit teardown was fixed.</li>
+      <li>Transcript contamination from non-transcript callback events was fixed.</li>
+    </ul>
+
+    <h2>Artifacts</h2>
+    <ul>
+      <li><code>logs/whisperkit_cpu_connected_strict_20260315.log</code></li>
+      <li><code>logs/whisperkit_npu_connected_strict_20260315.log</code></li>
+      <li><code>results/whisperkit_connected_strict_20260315.xml</code></li>
+    </ul>
+
+    <p class="note">The NPU lane is hybrid, not pure-NPU. It matches the same acceptance rule used for the Gemma and FastVLM bring-up: the main model path runs on the requested accelerator, while unsupported helper pieces remain on CPU.</p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,173 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1772482842.247143    5804 litert_lm_lib.cc:137] Model path: /data/local/tmp/graphpilot_edge/gemma3-1b-it-int4.litertlm
+I0000 00:00:1772482842.247368    5804 litert_lm_lib.cc:151] Choose backend: gpu
+I0000 00:00:1772482842.247412    5804 litert_lm_lib.cc:282] executor_settings: backend: GPU
+backend_config:
+max_top_k: 1
+gpu_backend: opengl
+external_tensor_mode: true
+
+max_tokens: 512
+activation_data_type: FLOAT32
+max_num_images: 0
+lora_rank: 0
+cache_dir: :nocache
+cache_file: Not set
+litert_dispatch_lib_dir: Not set
+model_assets: model_path: /data/local/tmp/graphpilot_edge/gemma3-1b-it-int4.litertlm
+fake_weights_mode: FAKE_WEIGHTS_NONE
+
+advanced_settings: prefill_batch_sizes: []
+num_output_candidates: 1
+configure_magic_numbers: true
+verify_magic_numbers: false
+clear_kv_cache_before_prefill: true
+num_logits_to_print_after_decode: 4
+gpu_madvise_original_shared_tensors: true
+is_benchmark: false
+preferred_device_substr: 
+num_threads_to_upload: -1
+num_threads_to_compile: -1
+convert_weights_on_gpu: false
+wait_for_weights_conversion_complete_in_benchmark: true
+optimize_shader_compilation: true
+cache_compiled_shaders_only: false
+share_constant_tensors: false
+sampler_handles_input: false
+allow_src_quantized_fc_conv_ops: false
+
+
+I0000 00:00:1772482842.247464    5804 litert_lm_lib.cc:289] vision_executor_settings: not set
+I0000 00:00:1772482842.247492    5804 litert_lm_lib.cc:295] audio_executor_settings: not set
+I0000 00:00:1772482842.247520    5804 litert_lm_lib.cc:750] Creating engine
+I0000 00:00:1772482842.247560    5804 litert_lm_loader.cc:125] LitertLmLoader::Initialize
+I0000 00:00:1772482842.253419    5804 litert_lm_loader.cc:148] mmap_status is ok
+I0000 00:00:1772482842.253563    5804 litert_lm_loader.cc:154] status: OK
+I0000 00:00:1772482842.253582    5804 litert_lm_loader.cc:155] major_version: 1
+I0000 00:00:1772482842.253606    5804 litert_lm_loader.cc:156] minor_version: 0
+I0000 00:00:1772482842.253632    5804 litert_lm_loader.cc:157] patch_version: 0
+I0000 00:00:1772482842.253653    5804 litert_lm_loader.cc:208] section_index: 0
+I0000 00:00:1772482842.253675    5804 litert_lm_loader.cc:209] section_data_type: LlmMetadataProto
+I0000 00:00:1772482842.253732    5804 litert_lm_loader.cc:211] section_begin_offset: 16384
+I0000 00:00:1772482842.253770    5804 litert_lm_loader.cc:212] section_end_offset: 16498
+I0000 00:00:1772482842.253778    5804 litert_lm_loader.cc:208] section_index: 1
+I0000 00:00:1772482842.253825    5804 litert_lm_loader.cc:209] section_data_type: SP_Tokenizer
+I0000 00:00:1772482842.253837    5804 litert_lm_loader.cc:211] section_begin_offset: 32768
+I0000 00:00:1772482842.253843    5804 litert_lm_loader.cc:212] section_end_offset: 4721842
+I0000 00:00:1772482842.253850    5804 litert_lm_loader.cc:189] model_type: TF_LITE_PREFILL_DECODE
+I0000 00:00:1772482842.253858    5804 litert_lm_loader.cc:208] section_index: 2
+I0000 00:00:1772482842.253864    5804 litert_lm_loader.cc:209] section_data_type: TFLiteModel
+I0000 00:00:1772482842.253870    5804 litert_lm_loader.cc:211] section_begin_offset: 4734976
+I0000 00:00:1772482842.253875    5804 litert_lm_loader.cc:212] section_end_offset: 584413712
+W0000 00:00:1772482842.334565    5804 litert_lm_loader.h:143] TFLite model type: TF_LITE_PREFILL_DECODE not found for backend constraints. Skipping.
+W0000 00:00:1772482842.334639    5804 litert_lm_loader.h:143] TFLite model type: TF_LITE_VISION_ENCODER not found for backend constraints. Skipping.
+W0000 00:00:1772482842.334643    5804 litert_lm_loader.h:143] TFLite model type: TF_LITE_AUDIO_ENCODER_HW not found for backend constraints. Skipping.
+I0000 00:00:1772482842.334693    5804 engine_settings.cc:98] The Main backend constraint is not set.
+I0000 00:00:1772482842.334705    5804 engine_settings.cc:297] The validated engine settings: EngineSettings: 
+  MainExecutorSettings: backend: GPU
+backend_config:
+max_top_k: 1
+gpu_backend: opengl
+external_tensor_mode: true
+
+max_tokens: 512
+activation_data_type: FLOAT32
+max_num_images: 0
+lora_rank: 0
+cache_dir: :nocache
+cache_file: Not set
+litert_dispatch_lib_dir: Not set
+model_assets: model_path: /data/local/tmp/graphpilot_edge/gemma3-1b-it-int4.litertlm
+fake_weights_mode: FAKE_WEIGHTS_NONE
+
+advanced_settings: prefill_batch_sizes: [10]
+num_output_candidates: 1
+configure_magic_numbers: true
+verify_magic_numbers: false
+clear_kv_cache_before_prefill: true
+num_logits_to_print_after_decode: 4
+gpu_madvise_original_shared_tensors: true
+is_benchmark: false
+preferred_device_substr: 
+num_threads_to_upload: -1
+num_threads_to_compile: -1
+convert_weights_on_gpu: false
+wait_for_weights_conversion_complete_in_benchmark: true
+optimize_shader_compilation: true
+cache_compiled_shaders_only: false
+share_constant_tensors: false
+sampler_handles_input: false
+allow_src_quantized_fc_conv_ops: false
+
+  LlmMetadata: goo.gle/debugonly   
+start_token {
+  token_ids {
+    ids: 2
+  }
+}
+stop_tokens {
+  token_ids {
+    ids: 106
+  }
+}
+stop_tokens {
+  token_ids {
+    ids: 1
+  }
+}
+prompt_templates {
+  user {
+    prefix: "<start_of_turn>user\n"
+    suffix: "<end_of_turn>\n"
+  }
+  model {
+    prefix: "<start_of_turn>model\n"
+    suffix: "<end_of_turn>\n"
+  }
+}
+sampler_params {
+  type: TOP_P
+  k: 1
+  p: 0.95
+  temperature: 1
+  seed: 0
+}
+llm_model_type {
+  gemma3 {
+  }
+}
+jinja_prompt_template: "{{ bos_token }}\n{%- if messages[0][\'role\'] == \'system\' -%}\n    {%- if messages[0][\'content\'] is string -%}\n        {%- set first_user_prefix = messages[0][\'content\'] + \'\\n\\n\' -%}\n    {%- else -%}\n        {%- set first_user_prefix = messages[0][\'content\'][0][\'text\'] + \'\\n\\n\' -%}\n    {%- endif -%}\n    {%- set loop_messages = messages[1:] -%}\n{%- else -%}\n    {%- set first_user_prefix = \"\" -%}\n    {%- set loop_messages = messages -%}\n{%- endif -%}\n{%- for message in loop_messages -%}\n    {%- if (message[\'role\'] == \'user\') != (loop.index0 % 2 == 0) -%}\n        {{ raise_exception(\"Conversation roles must alternate user/assistant/user/assistant/...\") }}\n    {%- endif -%}\n    {%- if (message[\'role\'] == \'assistant\') -%}\n        {%- set role = \"model\" -%}\n    {%- else -%}\n        {%- set role = message[\'role\'] -%}\n    {%- endif -%}\n    {{ \'<start_of_turn>\' + role + \'\n\' + (first_user_prefix if loop.first else \"\") }}\n    {%- if message[\'content\'] is string -%}\n        {{ message[\'content\'] | trim }}\n    {%- elif message[\'content\'] is iterable -%}\n        {%- for item in message[\'content\'] -%}\n            {%- if item[\'type\'] == \'image\' -%}\n                {{ \'<start_of_image>\' }}\n            {%- elif item[\'type\'] == \'text\' -%}\n                {{ item[\'text\'] | trim }}\n            {%- endif -%}\n        {%- endfor -%}\n    {%- else -%}\n        {{ raise_exception(\"Invalid content type\") }}\n    {%- endif -%}\n    {{ \'<end_of_turn>\n\' }}\n{%- endfor -%}\n{%- if add_generation_prompt -%}\n    {{\'<start_of_turn>model\\n\'}}\n{%- endif -%}"
+  BenchmarkParams: Not set
+  VisionExecutorSettings: Not set
+  AudioExecutorSettings: Not set
+
+I0000 00:00:1772482842.335340    5804 model_resources_litert_lm.cc:67] model_type: TF_LITE_PREFILL_DECODE
+I0000 00:00:1772482842.335344    5804 model_resources_litert_lm.cc:68] litert model size: 579678736
+INFO: [environment.cc:30] Creating LiteRT environment with options
+WARNING: [auto_registration.cc:164] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorInvalidArgument.
+INFO: [auto_registration.cc:243] Loading GPU accelerator(libLiteRtGpuAccelerator.so).
+INFO: [accelerator_registry.cc:52] RegisterAccelerator: ptr=0xb400007843b4f050, name=LiteRT GPU
+INFO: [auto_registration.cc:251] Dynamically loaded GPU accelerator(libLiteRtGpuAccelerator.so) registered.
+INFO: [accelerator_registry.cc:52] RegisterAccelerator: ptr=0xb400007843b4d6f0, name=CpuAccelerator
+INFO: [auto_registration.cc:283] CPU accelerator registered.
+INFO: [compiled_model.cc:650] Flatbuffer model initialized directly from incoming litert model.
+INFO: Initialized TensorFlow Lite runtime.
+I0000 00:00:1772482842.633178    5804 delegate_opencl.cc:524] External tensors mode is enabled.
+INFO: [environment.cc:41] Adding options to the existing LiteRT environment
+INFO: Loaded OpenCL library with dlopen.
+INFO: [gpu_environment.cc:217] Created OpenCL device from provided device id and platform id.
+INFO: [gpu_environment.cc:280] Reusing provided EGL environment.
+INFO: [gpu_environment.h:152] Created LiteRT GpuEnvironment.
+INFO: [environment.cc:41] Adding options to the existing LiteRT environment
+VERBOSE: Replacing 1330 out of 1330 node(s) with delegate (LITERT_CL) node, yielding 1 partitions for subgraph 0.
+I0000 00:00:1772482843.663743    5804 delegate_kernel.cc:686] Initializing OpenCL-based API from graph.
+VERBOSE: Replacing 1373 out of 1373 node(s) with delegate (LITERT_CL) node, yielding 1 partitions for subgraph 1.
+I0000 00:00:1772482857.385110    5804 delegate_kernel.cc:686] Initializing OpenCL-based API from graph.
+VERBOSE: Replacing 1373 out of 1373 node(s) with delegate (LITERT_CL) node, yielding 1 partitions for subgraph 2.
+I0000 00:00:1772482862.865869    5804 delegate_kernel.cc:686] Initializing OpenCL-based API from graph.
+VERBOSE: Replacing 1373 out of 1373 node(s) with delegate (LITERT_CL) node, yielding 1 partitions for subgraph 3.
+I0000 00:00:1772482868.293929    5804 delegate_kernel.cc:686] Initializing OpenCL-based API from graph.
+VERBOSE: Replacing 1373 out of 1373 node(s) with delegate (LITERT_CL) node, yielding 1 partitions for subgraph 4.
+I0000 00:00:1772482874.648562    5804 delegate_kernel.cc:686] Initializing OpenCL-based API from graph.
+
+EXIT_CODE=255

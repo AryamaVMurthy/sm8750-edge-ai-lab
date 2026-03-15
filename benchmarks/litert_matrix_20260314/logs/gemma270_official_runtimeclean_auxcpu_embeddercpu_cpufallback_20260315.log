@@ -1,0 +1,267 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1772528522.476983    7173 litert_lm_lib.cc:141] Model path: /data/local/tmp/litert_matrix_20260314/models/gemma3-270m-it-q8.qualcomm.sm8750.litertlm
+I0000 00:00:1772528522.477115    7173 litert_lm_lib.cc:155] Choose backend: npu
+I0000 00:00:1772528522.477126    7173 litert_lm_lib.cc:290] executor_settings: backend: NPU
+backend_config:
+num_output_candidates: 1
+wait_for_weight_uploads: false
+num_decode_steps_per_sync: 1
+sequence_batch_size: 0
+supported_lora_ranks: vector of 0 elements: []
+max_top_k: 1
+enable_decode_logits: false
+enable_external_embeddings: false
+use_submodel: false
+
+max_tokens: 8
+activation_data_type: Not set
+max_num_images: 0
+lora_rank: 0
+cache_dir: 
+cache_file: Not set
+litert_dispatch_lib_dir: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs
+litert_runtime_lib_dir: Not set
+model_assets: model_path: /data/local/tmp/litert_matrix_20260314/models/gemma3-270m-it-q8.qualcomm.sm8750.litertlm
+fake_weights_mode: FAKE_WEIGHTS_NONE
+
+advanced_settings: Not set
+
+I0000 00:00:1772528522.477141    7173 litert_lm_lib.cc:297] vision_executor_settings: not set
+I0000 00:00:1772528522.477144    7173 litert_lm_lib.cc:303] audio_executor_settings: not set
+I0000 00:00:1772528522.477148    7173 litert_lm_lib.cc:758] Creating engine
+I0000 00:00:1772528522.477177    7173 litert_lm_loader.cc:125] LitertLmLoader::Initialize
+I0000 00:00:1772528522.477200    7173 litert_lm_loader.cc:148] mmap_status is ok
+I0000 00:00:1772528522.477206    7173 litert_lm_loader.cc:154] status: OK
+I0000 00:00:1772528522.477208    7173 litert_lm_loader.cc:155] major_version: 1
+I0000 00:00:1772528522.477212    7173 litert_lm_loader.cc:156] minor_version: 4
+I0000 00:00:1772528522.477215    7173 litert_lm_loader.cc:157] patch_version: 0
+I0000 00:00:1772528522.477219    7173 litert_lm_loader.cc:208] section_index: 0
+I0000 00:00:1772528522.477221    7173 litert_lm_loader.cc:209] section_data_type: LlmMetadataProto
+I0000 00:00:1772528522.477224    7173 litert_lm_loader.cc:211] section_begin_offset: 16384
+I0000 00:00:1772528522.477227    7173 litert_lm_loader.cc:212] section_end_offset: 16501
+I0000 00:00:1772528522.477230    7173 litert_lm_loader.cc:208] section_index: 1
+I0000 00:00:1772528522.477233    7173 litert_lm_loader.cc:209] section_data_type: SP_Tokenizer
+I0000 00:00:1772528522.477236    7173 litert_lm_loader.cc:211] section_begin_offset: 32768
+I0000 00:00:1772528522.477239    7173 litert_lm_loader.cc:212] section_end_offset: 4721840
+I0000 00:00:1772528522.477243    7173 litert_lm_loader.cc:189] model_type: TF_LITE_EMBEDDER
+I0000 00:00:1772528522.477247    7173 litert_lm_loader.cc:208] section_index: 2
+I0000 00:00:1772528522.477250    7173 litert_lm_loader.cc:209] section_data_type: TFLiteModel
+I0000 00:00:1772528522.477253    7173 litert_lm_loader.cc:211] section_begin_offset: 4734976
+I0000 00:00:1772528522.477266    7173 litert_lm_loader.cc:212] section_end_offset: 178803984
+I0000 00:00:1772528522.477269    7173 litert_lm_loader.cc:189] model_type: TF_LITE_AUX
+I0000 00:00:1772528522.477273    7173 litert_lm_loader.cc:208] section_index: 3
+I0000 00:00:1772528522.477276    7173 litert_lm_loader.cc:209] section_data_type: TFLiteModel
+I0000 00:00:1772528522.477279    7173 litert_lm_loader.cc:211] section_begin_offset: 178814976
+I0000 00:00:1772528522.477283    7173 litert_lm_loader.cc:212] section_end_offset: 179164880
+I0000 00:00:1772528522.477286    7173 litert_lm_loader.cc:189] model_type: TF_LITE_PREFILL_DECODE
+I0000 00:00:1772528522.477289    7173 litert_lm_loader.cc:208] section_index: 4
+I0000 00:00:1772528522.477293    7173 litert_lm_loader.cc:209] section_data_type: TFLiteModel
+I0000 00:00:1772528522.477296    7173 litert_lm_loader.cc:211] section_begin_offset: 179175424
+I0000 00:00:1772528522.477300    7173 litert_lm_loader.cc:212] section_end_offset: 461331632
+W0000 00:00:1772528522.527538    7173 litert_lm_loader.h:143] TFLite model type: TF_LITE_PREFILL_DECODE not found for backend constraints. Skipping.
+W0000 00:00:1772528522.527573    7173 litert_lm_loader.h:143] TFLite model type: TF_LITE_VISION_ENCODER not found for backend constraints. Skipping.
+W0000 00:00:1772528522.527576    7173 litert_lm_loader.h:143] TFLite model type: TF_LITE_AUDIO_ENCODER_HW not found for backend constraints. Skipping.
+I0000 00:00:1772528522.527610    7173 engine_settings.cc:98] The Main backend constraint is not set.
+I0000 00:00:1772528522.527623    7173 engine_settings.cc:297] The validated engine settings: EngineSettings: 
+  MainExecutorSettings: backend: NPU
+backend_config:
+num_output_candidates: 1
+wait_for_weight_uploads: false
+num_decode_steps_per_sync: 1
+sequence_batch_size: 0
+supported_lora_ranks: vector of 0 elements: []
+max_top_k: 1
+enable_decode_logits: false
+enable_external_embeddings: false
+use_submodel: false
+
+max_tokens: 8
+activation_data_type: Not set
+max_num_images: 0
+lora_rank: 0
+cache_dir: 
+cache_file: Not set
+litert_dispatch_lib_dir: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs
+litert_runtime_lib_dir: Not set
+model_assets: model_path: /data/local/tmp/litert_matrix_20260314/models/gemma3-270m-it-q8.qualcomm.sm8750.litertlm
+fake_weights_mode: FAKE_WEIGHTS_NONE
+
+advanced_settings: prefill_batch_sizes: [3]
+num_output_candidates: 1
+configure_magic_numbers: true
+verify_magic_numbers: false
+clear_kv_cache_before_prefill: true
+num_logits_to_print_after_decode: 0
+gpu_madvise_original_shared_tensors: true
+is_benchmark: false
+preferred_device_substr: 
+num_threads_to_upload: -1
+num_threads_to_compile: -1
+convert_weights_on_gpu: true
+wait_for_weights_conversion_complete_in_benchmark: true
+optimize_shader_compilation: true
+cache_compiled_shaders_only: false
+share_constant_tensors: true
+sampler_handles_input: true
+allow_src_quantized_fc_conv_ops: true
+
+  LlmMetadata: goo.gle/debugstr  
+start_token {
+  token_ids {
+    ids: 2
+  }
+}
+stop_tokens {
+  token_ids {
+    ids: 106
+  }
+}
+stop_tokens {
+  token_ids {
+    ids: 1
+  }
+}
+prompt_templates {
+  user {
+    prefix: "<start_of_turn>user\n"
+    suffix: "<end_of_turn>\n"
+  }
+  model {
+    prefix: "<start_of_turn>model\n"
+    suffix: "<end_of_turn>\n"
+  }
+}
+sampler_params {
+}
+max_num_tokens: 4096
+llm_model_type {
+  gemma3 {
+  }
+}
+jinja_prompt_template: "{{ bos_token }}\n{%- if messages[0][\'role\'] == \'system\' -%}\n    {%- if messages[0][\'content\'] is string -%}\n        {%- set first_user_prefix = messages[0][\'content\'] + \'\\n\\n\' -%}\n    {%- else -%}\n        {%- set first_user_prefix = messages[0][\'content\'][0][\'text\'] + \'\\n\\n\' -%}\n    {%- endif -%}\n    {%- set loop_messages = messages[1:] -%}\n{%- else -%}\n    {%- set first_user_prefix = \"\" -%}\n    {%- set loop_messages = messages -%}\n{%- endif -%}\n{%- for message in loop_messages -%}\n    {%- if (message[\'role\'] == \'user\') != (loop.index0 % 2 == 0) -%}\n        {{ raise_exception(\"Conversation roles must alternate user/assistant/user/assistant/...\") }}\n    {%- endif -%}\n    {%- if (message[\'role\'] == \'assistant\') -%}\n        {%- set role = \"model\" -%}\n    {%- else -%}\n        {%- set role = message[\'role\'] -%}\n    {%- endif -%}\n    {{ \'<start_of_turn>\' + role + \'\n\' + (first_user_prefix if loop.first else \"\") }}\n    {%- if message[\'content\'] is string -%}\n        {{ message[\'content\'] | trim }}\n    {%- elif message[\'content\'] is iterable -%}\n        {%- for item in message[\'content\'] -%}\n            {%- if item[\'type\'] == \'image\' -%}\n                {{ \'<start_of_image>\' }}\n            {%- elif item[\'type\'] == \'text\' -%}\n                {{ item[\'text\'] | trim }}\n            {%- endif -%}\n        {%- endfor -%}\n    {%- else -%}\n        {{ raise_exception(\"Invalid content type\") }}\n    {%- endif -%}\n    {{ \'<end_of_turn>\n\' }}\n{%- endfor -%}\n{%- if add_generation_prompt -%}\n    {{\'<start_of_turn>model\\n\'}}\n{%- endif -%}"
+  BenchmarkParams: Not set
+  VisionExecutorSettings: Not set
+  AudioExecutorSettings: Not set
+
+I0000 00:00:1772528522.528256    7173 engine_impl.cc:83] Setting dispatch library path from main_executor_settings: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs
+I0000 00:00:1772528522.528262    7173 engine_impl.cc:85] Setting compiler plugin path from main_executor_settings: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs
+INFO: [environment.cc:30] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:52] RegisterAccelerator: ptr=0xb40000710f103210, name=NpuAccelerator
+INFO: [auto_registration.cc:160] NPU accelerator registered.
+INFO: [auto_registration.cc:243] Loading GPU accelerator(libLiteRtGpuAccelerator.so).
+INFO: [auto_registration.cc:243] Loading GPU accelerator(libLiteRtClGlAccelerator.so).
+INFO: [auto_registration.cc:243] Loading GPU accelerator(libLiteRtOpenClAccelerator.so).
+INFO: [auto_registration.cc:243] Loading GPU accelerator(libLiteRtWebGpuAccelerator.so).
+INFO: [auto_registration.cc:243] Loading GPU accelerator(libLiteRtVulkanAccelerator.so).
+WARNING: [auto_registration.cc:272] GPU accelerator could not be loaded and registered.
+INFO: [accelerator_registry.cc:52] RegisterAccelerator: ptr=0xb40000710f104160, name=CpuAccelerator
+INFO: [auto_registration.cc:283] CPU accelerator registered.
+I0000 00:00:1772528522.529451    7173 model_resources_litert_lm.cc:67] model_type: TF_LITE_PREFILL_DECODE
+I0000 00:00:1772528522.529470    7173 model_resources_litert_lm.cc:68] litert model size: 282156208
+W0000 00:00:1772528522.529685    7173 llm_litert_npu_compiled_model_executor.cc:1939] LITERT_LM_NPU_ALLOW_CPU_OP_FALLBACK=true: creating TF_LITE_PREFILL_DECODE with NPU+CPU accelerators so undelegated ops run on CPU/XNNPACK while the main transformer stays on Qualcomm NPU.
+WARNING: [compiled_model.cc:682] Compiler plugin path is provided in the environment, but the model is pre-compiled. Plugins won't be applied.
+INFO: [compiled_model.cc:696] Flatbuffer model initialized directly from incoming litert model.
+INFO: Initialized TensorFlow Lite runtime.
+INFO: [compiled_model.cc:820] Applying accelerator NpuAccelerator
+INFO: [litert_dispatch.cc:185] Loading shared library: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtDispatch_Qualcomm.so
+INFO: [litert_dispatch.cc:133] Loaded LiteRT runtime with RTLD_GLOBAL: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRt.so
+INFO: [litert_dispatch.cc:160] Promoted caller library to RTLD_GLOBAL: /data/local/tmp/litert_matrix_20260314/bin/litert_lm_advanced_main
+INFO: [litert_dispatch.cc:210] Dispatch shared library loaded successfully.
+INFO: [litert_dispatch.cc:229] LiteRtDispatchGetApi succeeded.
+INFO: [common.h:133] 
+::qnn::Options:
+LogLevel: 3
+BackendType: 2
+Profiling: 0
+UseHtpPreference: false
+UseQint16AsQuint16: false
+EnableWeightSharing: false
+UseConvHMX: true
+UseFoldReLU: true
+HtpPerformanceMode: 2
+DspPerformanceMode: 0
+DumpTensorIds: 
+IrJsonDir: 
+DlcDir: 
+VtcmSize: 0
+HvxThread: 0
+OptimizationLevel: 2
+GraphPriority: 0
+SaverOutputDir: 
+
+INFO: [qnn_manager.cc:420] Adding shared library dir to path: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs
+INFO: [dynamic_loading.cc:132] dir already in LD_LIBRARY_PATH
+INFO: [qnn_manager.cc:404] Using absolute QNN library path: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libQnnSystem.so
+INFO: [qnn_manager.cc:404] Using absolute QNN library path: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libQnnHtp.so
+INFO: [qnn_manager.cc:125] Loading qnn shared library from "/data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libQnnHtp.so"
+INFO: [qnn_manager.cc:134] Loaded qnn shared library
+INFO: [Qnn] Initializing QNN backend for SoC model: SM8750
+INFO: [Qnn] QNN signedPdSupport override: 0
+INFO: [Qnn] Set HTP performance mode: 2
+INFO: [compiled_model.cc:856] Applied accelerator NpuAccelerator successfully
+INFO: [compiled_model.cc:820] Applying accelerator CpuAccelerator
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+INFO: [compiled_model.cc:856] Applied accelerator CpuAccelerator successfully
+INFO: [environment.cc:30] Creating LiteRT environment with options
+WARNING: [auto_registration.cc:164] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorInvalidArgument.
+INFO: [auto_registration.cc:243] Loading GPU accelerator(libLiteRtGpuAccelerator.so).
+INFO: [auto_registration.cc:243] Loading GPU accelerator(libLiteRtClGlAccelerator.so).
+INFO: [auto_registration.cc:243] Loading GPU accelerator(libLiteRtOpenClAccelerator.so).
+INFO: [auto_registration.cc:243] Loading GPU accelerator(libLiteRtWebGpuAccelerator.so).
+INFO: [auto_registration.cc:243] Loading GPU accelerator(libLiteRtVulkanAccelerator.so).
+WARNING: [auto_registration.cc:272] GPU accelerator could not be loaded and registered.
+INFO: [accelerator_registry.cc:52] RegisterAccelerator: ptr=0xb40000710f101e60, name=CpuAccelerator
+INFO: [auto_registration.cc:283] CPU accelerator registered.
+I0000 00:00:1772528522.680110    7173 model_resources_litert_lm.cc:67] model_type: TF_LITE_AUX
+I0000 00:00:1772528522.680197    7173 model_resources_litert_lm.cc:68] litert model size: 349904
+I0000 00:00:1772528522.680648    7173 llm_litert_npu_compiled_model_executor.cc:788] Creating TF_LITE_AUX compiled model for NPU. signatures=[decode_cache_update{inputs=[kv_cache_v_3, kv_cache_k_2, kv_slice_k_16, kv_cache_k_16, kv_cache_k_8, input_pos, kv_cache_k_10, kv_slice_k_10, kv_slice_k_7, kv_slice_k_2, kv_slice_v_11, kv_cache_k_17, kv_cache_v_6, kv_cache_k_4, kv_slice_v_7, kv_cache_k_9, kv_cache_k_3, kv_cache_v_0, kv_slice_k_1, kv_cache_k_12, kv_slice_v_12, kv_cache_v_11, kv_cache_v_5, kv_slice_v_9, kv_cache_k_6, kv_cache_k_7, kv_slice_v_13, kv_slice_v_5, kv_slice_v_3, kv_cache_v_10, kv_cache_v_16, kv_slice_k_13, kv_slice_k_14, kv_cache_v_12, kv_cache_k_14, kv_slice_v_4, kv_cache_v_15, kv_cache_k_13, kv_cache_v_7, kv_cache_v_1, kv_slice_k_17, kv_slice_v_16, kv_slice_v_17, kv_slice_k_8, kv_slice_k_9, kv_slice_v_0, kv_cache_v_17, kv_cache_v_13, kv_cache_k_0, kv_slice_v_2, kv_slice_k_3, kv_slice_k_5, kv_slice_k_11, kv_slice_v_15, kv_cache_k_15, kv_slice_k_4, kv_slice_v_8, kv_cache_v_9, kv_cache_v_2, kv_cache_k_1, kv_cache_v_8, kv_cache_v_4, kv_slice_v_14, kv_slice_k_0, kv_slice_v_6, kv_slice_v_10, kv_cache_k_11, kv_cache_k_5, kv_slice_k_6, kv_slice_k_15, kv_slice_v_1, kv_slice_k_12, kv_cache_v_14], outputs=[kv_cache_v_3, kv_cache_k_2, kv_cache_k_16, kv_cache_k_8, kv_cache_k_10, kv_cache_k_17, kv_cache_v_6, kv_cache_k_4, kv_cache_k_9, kv_cache_k_3, kv_cache_v_0, kv_cache_k_12, kv_cache_v_11, kv_cache_v_5, kv_cache_k_6, kv_cache_k_7, kv_cache_v_10, kv_cache_v_16, kv_cache_v_12, kv_cache_k_14, kv_cache_v_15, kv_cache_k_13, kv_cache_v_7, kv_cache_v_1, kv_cache_v_17, kv_cache_v_13, kv_cache_k_0, kv_cache_k_15, kv_cache_v_9, kv_cache_v_2, kv_cache_k_1, kv_cache_v_8, kv_cache_v_4, kv_cache_k_11, kv_cache_k_5, kv_cache_v_14]}; decode_mask{inputs=[time_step, input_tokens], outputs=[mask_local, mask_global]}; decode_rope{inputs=[input_pos], outputs=[pos_emb_cos, pos_emb_sin, pos_emb_local_sin, pos_emb_local_cos]}; prefill_cache_update_128{inputs=[kv_cache_v_3, kv_cache_k_2, kv_slice_k_16, kv_cache_k_16, kv_cache_k_8, input_pos, kv_cache_k_10, kv_slice_k_10, kv_slice_k_7, kv_slice_k_2, kv_slice_v_11, kv_cache_k_17, kv_cache_v_6, kv_cache_k_4, kv_slice_v_7, kv_cache_k_9, kv_cache_k_3, kv_cache_v_0, kv_slice_k_1, kv_cache_k_12, kv_slice_v_12, kv_cache_v_11, kv_cache_v_5, kv_slice_v_9, kv_cache_k_6, kv_cache_k_7, kv_slice_v_13, kv_slice_v_5, kv_slice_v_3, kv_cache_v_10, kv_cache_v_16, kv_slice_k_13, kv_slice_k_14, kv_cache_v_12, kv_cache_k_14, kv_slice_v_4, kv_cache_v_15, kv_cache_k_13, kv_cache_v_7, kv_cache_v_1, kv_slice_k_17, kv_slice_v_16, kv_slice_v_17, kv_slice_k_8, kv_slice_k_9, kv_slice_v_0, kv_cache_v_17, kv_cache_v_13, kv_cache_k_0, kv_slice_v_2, kv_slice_k_3, kv_slice_k_5, kv_slice_k_11, kv_slice_v_15, kv_cache_k_15, kv_slice_k_4, kv_slice_v_8, kv_cache_v_9, kv_cache_v_2, kv_cache_k_1, kv_cache_v_8, kv_cache_v_4, kv_slice_v_14, kv_slice_k_0, kv_slice_v_6, kv_slice_v_10, kv_cache_k_11, kv_cache_k_5, kv_slice_k_6, kv_slice_k_15, kv_slice_v_1, kv_slice_k_12, kv_cache_v_14], outputs=[kv_cache_v_3, kv_cache_k_2, kv_cache_k_16, kv_cache_k_8, kv_cache_k_10, kv_cache_k_17, kv_cache_v_6, kv_cache_k_4, kv_cache_k_9, kv_cache_k_3, kv_cache_v_0, kv_cache_k_12, kv_cache_v_11, kv_cache_v_5, kv_cache_k_6, kv_cache_k_7, kv_cache_v_10, kv_cache_v_16, kv_cache_v_12, kv_cache_k_14, kv_cache_v_15, kv_cache_k_13, kv_cache_v_7, kv_cache_v_1, kv_cache_v_17, kv_cache_v_13, kv_cache_k_0, kv_cache_k_15, kv_cache_v_9, kv_cache_v_2, kv_cache_k_1, kv_cache_v_8, kv_cache_v_4, kv_cache_k_11, kv_cache_k_5, kv_cache_v_14]}; prefill_mask_128{inputs=[time_step, input_tokens], outputs=[mask_local, mask_global]}; prefill_rope_128{inputs=[input_pos], outputs=[pos_emb_cos, pos_emb_sin, pos_emb_local_sin, pos_emb_local_cos]}] num_signatures=6
+W0000 00:00:1772528522.680666    7173 llm_litert_npu_compiled_model_executor.cc:124] LITERT_LM_NPU_AUX_BACKEND=cpu: using CPU/XNNPACK for TF_LITE_AUX because the current Gemma Qualcomm NPU aux path fails to compile or reload the aux context binary on SM8750/QNN 2.43.0.
+I0000 00:00:1772528522.680675    7173 llm_litert_npu_compiled_model_executor.cc:797] TF_LITE_AUX accelerator=cpu, xnnpack_latest_operators=true
+WARNING: [compiled_model.cc:682] Compiler plugin path is provided in the environment, but the model is pre-compiled. Plugins won't be applied.
+INFO: [compiled_model.cc:696] Flatbuffer model initialized directly from incoming litert model.
+INFO: [compiled_model.cc:820] Applying accelerator NpuAccelerator
+VERBOSE: Replacing 1 out of 1 node(s) with delegate (DispatchDelegate) node, yielding 1 partitions for subgraph 1.
+WARNING: [context_binary_info.cc:223] Context binary (2.40.0) is older than the current SDK (2.43.1). Consider regenerating it for optimal performance and compatibility.
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_0
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_1
+VERBOSE: Replacing 1 out of 1 node(s) with delegate (DispatchDelegate) node, yielding 1 partitions for subgraph 4.
+WARNING: [context_binary_info.cc:223] Context binary (2.40.0) is older than the current SDK (2.43.1). Consider regenerating it for optimal performance and compatibility.
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_0
+INFO: [context_binary_info.cc:111] Found qnn graph: qnn_partition_1
+INFO: [compiled_model.cc:856] Applied accelerator NpuAccelerator successfully
+INFO: [compiled_model.cc:820] Applying accelerator CpuAccelerator
+VERBOSE: Replacing 12 out of 24 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 3 partitions for subgraph 2.
+VERBOSE: Replacing 12 out of 24 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 3 partitions for subgraph 5.
+INFO: [compiled_model.cc:856] Applied accelerator CpuAccelerator successfully
+I0000 00:00:1772528522.695369    7173 llm_litert_npu_compiled_model_executor.cc:814] Created TF_LITE_AUX compiled model for NPU. signatures=[decode_cache_update{inputs=[kv_cache_v_3, kv_cache_k_2, kv_slice_k_16, kv_cache_k_16, kv_cache_k_8, input_pos, kv_cache_k_10, kv_slice_k_10, kv_slice_k_7, kv_slice_k_2, kv_slice_v_11, kv_cache_k_17, kv_cache_v_6, kv_cache_k_4, kv_slice_v_7, kv_cache_k_9, kv_cache_k_3, kv_cache_v_0, kv_slice_k_1, kv_cache_k_12, kv_slice_v_12, kv_cache_v_11, kv_cache_v_5, kv_slice_v_9, kv_cache_k_6, kv_cache_k_7, kv_slice_v_13, kv_slice_v_5, kv_slice_v_3, kv_cache_v_10, kv_cache_v_16, kv_slice_k_13, kv_slice_k_14, kv_cache_v_12, kv_cache_k_14, kv_slice_v_4, kv_cache_v_15, kv_cache_k_13, kv_cache_v_7, kv_cache_v_1, kv_slice_k_17, kv_slice_v_16, kv_slice_v_17, kv_slice_k_8, kv_slice_k_9, kv_slice_v_0, kv_cache_v_17, kv_cache_v_13, kv_cache_k_0, kv_slice_v_2, kv_slice_k_3, kv_slice_k_5, kv_slice_k_11, kv_slice_v_15, kv_cache_k_15, kv_slice_k_4, kv_slice_v_8, kv_cache_v_9, kv_cache_v_2, kv_cache_k_1, kv_cache_v_8, kv_cache_v_4, kv_slice_v_14, kv_slice_k_0, kv_slice_v_6, kv_slice_v_10, kv_cache_k_11, kv_cache_k_5, kv_slice_k_6, kv_slice_k_15, kv_slice_v_1, kv_slice_k_12, kv_cache_v_14], outputs=[kv_cache_v_3, kv_cache_k_2, kv_cache_k_16, kv_cache_k_8, kv_cache_k_10, kv_cache_k_17, kv_cache_v_6, kv_cache_k_4, kv_cache_k_9, kv_cache_k_3, kv_cache_v_0, kv_cache_k_12, kv_cache_v_11, kv_cache_v_5, kv_cache_k_6, kv_cache_k_7, kv_cache_v_10, kv_cache_v_16, kv_cache_v_12, kv_cache_k_14, kv_cache_v_15, kv_cache_k_13, kv_cache_v_7, kv_cache_v_1, kv_cache_v_17, kv_cache_v_13, kv_cache_k_0, kv_cache_k_15, kv_cache_v_9, kv_cache_v_2, kv_cache_k_1, kv_cache_v_8, kv_cache_v_4, kv_cache_k_11, kv_cache_k_5, kv_cache_v_14]}; decode_mask{inputs=[time_step, input_tokens], outputs=[mask_local, mask_global]}; decode_rope{inputs=[input_pos], outputs=[pos_emb_cos, pos_emb_sin, pos_emb_local_sin, pos_emb_local_cos]}; prefill_cache_update_128{inputs=[kv_cache_v_3, kv_cache_k_2, kv_slice_k_16, kv_cache_k_16, kv_cache_k_8, input_pos, kv_cache_k_10, kv_slice_k_10, kv_slice_k_7, kv_slice_k_2, kv_slice_v_11, kv_cache_k_17, kv_cache_v_6, kv_cache_k_4, kv_slice_v_7, kv_cache_k_9, kv_cache_k_3, kv_cache_v_0, kv_slice_k_1, kv_cache_k_12, kv_slice_v_12, kv_cache_v_11, kv_cache_v_5, kv_slice_v_9, kv_cache_k_6, kv_cache_k_7, kv_slice_v_13, kv_slice_v_5, kv_slice_v_3, kv_cache_v_10, kv_cache_v_16, kv_slice_k_13, kv_slice_k_14, kv_cache_v_12, kv_cache_k_14, kv_slice_v_4, kv_cache_v_15, kv_cache_k_13, kv_cache_v_7, kv_cache_v_1, kv_slice_k_17, kv_slice_v_16, kv_slice_v_17, kv_slice_k_8, kv_slice_k_9, kv_slice_v_0, kv_cache_v_17, kv_cache_v_13, kv_cache_k_0, kv_slice_v_2, kv_slice_k_3, kv_slice_k_5, kv_slice_k_11, kv_slice_v_15, kv_cache_k_15, kv_slice_k_4, kv_slice_v_8, kv_cache_v_9, kv_cache_v_2, kv_cache_k_1, kv_cache_v_8, kv_cache_v_4, kv_slice_v_14, kv_slice_k_0, kv_slice_v_6, kv_slice_v_10, kv_cache_k_11, kv_cache_k_5, kv_slice_k_6, kv_slice_k_15, kv_slice_v_1, kv_slice_k_12, kv_cache_v_14], outputs=[kv_cache_v_3, kv_cache_k_2, kv_cache_k_16, kv_cache_k_8, kv_cache_k_10, kv_cache_k_17, kv_cache_v_6, kv_cache_k_4, kv_cache_k_9, kv_cache_k_3, kv_cache_v_0, kv_cache_k_12, kv_cache_v_11, kv_cache_v_5, kv_cache_k_6, kv_cache_k_7, kv_cache_v_10, kv_cache_v_16, kv_cache_v_12, kv_cache_k_14, kv_cache_v_15, kv_cache_k_13, kv_cache_v_7, kv_cache_v_1, kv_cache_v_17, kv_cache_v_13, kv_cache_k_0, kv_cache_k_15, kv_cache_v_9, kv_cache_v_2, kv_cache_k_1, kv_cache_v_8, kv_cache_v_4, kv_cache_k_11, kv_cache_k_5, kv_cache_v_14]}; prefill_mask_128{inputs=[time_step, input_tokens], outputs=[mask_local, mask_global]}; prefill_rope_128{inputs=[input_pos], outputs=[pos_emb_cos, pos_emb_sin, pos_emb_local_sin, pos_emb_local_cos]}]
+I0000 00:00:1772528522.695498    7173 llm_litert_npu_compiled_model_executor.cc:667] ResolveSharedOutputNames signature='prefill_mask_128' auxiliary_outputs=[mask_local, mask_global] gemma_inputs=[embeddings, mask_global, mask_local, pos_emb_cos, pos_emb_local_cos, pos_emb_local_sin, pos_emb_sin] shared_outputs=[mask_local, mask_global]
+I0000 00:00:1772528522.695557    7173 llm_litert_npu_compiled_model_executor.cc:667] ResolveSharedOutputNames signature='decode_mask' auxiliary_outputs=[mask_local, mask_global] gemma_inputs=[embeddings, mask_global, mask_local, pos_emb_cos, pos_emb_local_cos, pos_emb_local_sin, pos_emb_sin] shared_outputs=[mask_local, mask_global]
+I0000 00:00:1772528522.695581    7173 model_resources_litert_lm.cc:67] model_type: TF_LITE_EMBEDDER
+I0000 00:00:1772528522.695593    7173 model_resources_litert_lm.cc:68] litert model size: 174069008
+W0000 00:00:1772528522.695663    7173 llm_litert_npu_compiled_model_executor.cc:144] LITERT_LM_NPU_EMBEDDER_BACKEND=cpu: using CPU/XNNPACK for TF_LITE_EMBEDDER because the current Gemma Qualcomm NPU embedder path fails to lower quantized gather ops on SM8750/QNN 2.43.0.
+I0000 00:00:1772528522.695682    7173 llm_litert_npu_compiled_model_executor.cc:693] TF_LITE_EMBEDDER accelerator=cpu, xnnpack_latest_operators=true
+INFO: [compiler_plugin.cc:283] Attempting to load plugin at: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtCompilerPlugin_Qualcomm.so
+INFO: [compiler_plugin.cc:225] Loading plugin at: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtCompilerPlugin_Qualcomm.so
+WARNING: linker: Warning: "/data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtCompilerPlugin_Qualcomm.so" unused DT entry: DT_RPATH (type 0xf arg 0x190d) (ignoring)
+INFO: [compiler_plugin.cc:235] Loaded plugin at: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtCompilerPlugin_Qualcomm.so
+INFO: [compiler_plugin.cc:238] Resolved plugin api at: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtCompilerPlugin_Qualcomm.so
+INFO: [compiler_plugin.cc:243] Initialize plugin at: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs/libLiteRtCompilerPlugin_Qualcomm.so
+INFO: [compiled_model.cc:623] Applying compiler plugins...
+INFO: [compiled_model.cc:635] 0 compiler plugins were applied successfully: 
+WARNING: [compiled_model.cc:637] Plugin errs: 
+INFO: [compiled_model.cc:696] Flatbuffer model initialized directly from incoming litert model.
+INFO: [compiled_model.cc:820] Applying accelerator NpuAccelerator
+INFO: [compiled_model.cc:856] Applied accelerator NpuAccelerator successfully
+INFO: [compiled_model.cc:820] Applying accelerator CpuAccelerator
+VERBOSE: Replacing 1 out of 9 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 3 partitions for subgraph 0.
+VERBOSE: Replacing 1 out of 9 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 3 partitions for subgraph 1.
+INFO: [compiled_model.cc:856] Applied accelerator CpuAccelerator successfully
+I0000 00:00:1772528522.698920    7173 llm_litert_npu_compiled_model_executor.cc:667] ResolveSharedOutputNames signature='prefill_rope_128' auxiliary_outputs=[pos_emb_cos, pos_emb_sin, pos_emb_local_sin, pos_emb_local_cos] gemma_inputs=[embeddings, mask_global, mask_local, pos_emb_cos, pos_emb_local_cos, pos_emb_local_sin, pos_emb_sin] shared_outputs=[pos_emb_cos, pos_emb_sin, pos_emb_local_sin, pos_emb_local_cos]
+I0000 00:00:1772528522.698942    7173 llm_litert_npu_compiled_model_executor.cc:667] ResolveSharedOutputNames signature='decode_rope' auxiliary_outputs=[pos_emb_cos, pos_emb_sin, pos_emb_local_sin, pos_emb_local_cos] gemma_inputs=[embeddings, mask_global, mask_local, pos_emb_cos, pos_emb_local_cos, pos_emb_local_sin, pos_emb_sin] shared_outputs=[pos_emb_cos, pos_emb_sin, pos_emb_local_sin, pos_emb_local_cos]
+I0000 00:00:1772528522.698987    7173 llm_litert_npu_compiled_model_executor.cc:2232] Using host-side KV cache updates; TF_LITE_AUX only needs mask and RoPE signatures.
+ERROR: Stub operation invoked. This function should not be called.
+ERROR: Node number 0 (ora.converter.metadata) failed to invoke.
+ERROR: [litert_compiled_model.cc:161] Failed to invoke
+F0000 00:00:1772528522.735264    7173 litert_lm_advanced_main.cc:257] Check failed: MainHelper(argc, argv) is OK (INTERNAL: result: Inference warmup run for Gemma3 (prefill) failed.Failed to invoke the compiled model) 
+*** Check failure stack trace: ***
+Aborted 

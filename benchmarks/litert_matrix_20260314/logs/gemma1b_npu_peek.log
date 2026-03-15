@@ -1,0 +1,81 @@
+LiteRT-LM Version: 1.1.0
+
++------------------------------------------------+
+|                System Metadata                 |
++------------------------------------------------+
+  Key: author, Value (String): The ODML Authors
+
++------------------------------------------------+
+|                  Sections (5)                  |
++------------------------------------------------+
+
+Section 0:
+  Items:
+    <None>
+  Begin Offset: 16384
+  End Offset:   16501
+  Data Type:    LlmMetadataProto
+  <<<<<<<< start of LlmMetadata
+    start_token {
+      token_ids {
+        ids: 2
+      }
+    }
+    stop_tokens {
+      token_str: "<end_of_turn>"
+    }
+    stop_tokens {
+      token_ids {
+        ids: 1
+      }
+    }
+    prompt_templates {
+      user {
+        prefix: "<start_of_turn>user\n"
+        suffix: "<end_of_turn>\n"
+      }
+      model {
+        prefix: "<start_of_turn>model\n"
+        suffix: "<end_of_turn>\n"
+      }
+    }
+    max_num_tokens: 1280
+  >>>>>>>> end of LlmMetadata
+  LlmMetadataProto dumped to: /home/aryamavmurthy/work/VLM_App/benchmarks/litert_matrix_20260314/gemma1b_npu_dump/LlmMetadataProto.pbtext
+
+
+Section 1:
+  Items:
+    <None>
+  Begin Offset: 32768
+  End Offset:   4721840
+  Data Type:    SP_Tokenizer
+  Section1_SP_Tokenizer dumped to: /home/aryamavmurthy/work/VLM_App/benchmarks/litert_matrix_20260314/gemma1b_npu_dump/Section1_SP_Tokenizer.spiece
+
+
+Section 2:
+  Items:
+    Key: model_type, Value (String): TF_LITE_EMBEDDER
+  Begin Offset: 4734976
+  End Offset:   162025160
+  Data Type:    TFLiteModel
+  Section2_TFLiteModel_TF_LITE_EMBEDDER.tflite dumped to: /home/aryamavmurthy/work/VLM_App/benchmarks/litert_matrix_20260314/gemma1b_npu_dump/Section2_TFLiteModel_TF_LITE_EMBEDDER.tflite
+
+
+Section 3:
+  Items:
+    Key: model_type, Value (String): TF_LITE_AUX
+  Begin Offset: 162037760
+  End Offset:   162293456
+  Data Type:    TFLiteModel
+  Section3_TFLiteModel_TF_LITE_AUX.tflite dumped to: /home/aryamavmurthy/work/VLM_App/benchmarks/litert_matrix_20260314/gemma1b_npu_dump/Section3_TFLiteModel_TF_LITE_AUX.tflite
+
+
+Section 4:
+  Items:
+    Key: model_type, Value (String): TF_LITE_PREFILL_DECODE
+  Begin Offset: 162299904
+  End Offset:   689280664
+  Data Type:    TFLiteModel
+  Section4_TFLiteModel_TF_LITE_PREFILL_DECODE.tflite dumped to: /home/aryamavmurthy/work/VLM_App/benchmarks/litert_matrix_20260314/gemma1b_npu_dump/Section4_TFLiteModel_TF_LITE_PREFILL_DECODE.tflite
+

@@ -1,0 +1,149 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1772477598.285068   23122 litert_lm_lib.cc:113] Model path: /data/local/tmp/graphpilot_edge/Gemma3-1B-IT_q4_ekv1280_sm8750.litertlm
+I0000 00:00:1772477598.285181   23122 litert_lm_lib.cc:127] Choose backend: cpu
+I0000 00:00:1772477598.285190   23122 litert_lm_lib.cc:244] executor_settings: backend: CPU
+backend_config:
+kv_increment_size: 16
+prefill_chunk_size: -1
+number_of_threads: 8
+
+max_tokens: 0
+activation_data_type: Not set
+max_num_images: 0
+lora_rank: 0
+cache_dir: 
+cache_file: Not set
+litert_dispatch_lib_dir: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs
+model_assets: model_path: /data/local/tmp/graphpilot_edge/Gemma3-1B-IT_q4_ekv1280_sm8750.litertlm
+fake_weights_mode: FAKE_WEIGHTS_NONE
+
+advanced_settings: Not set
+
+I0000 00:00:1772477598.285201   23122 litert_lm_lib.cc:251] vision_executor_settings: not set
+I0000 00:00:1772477598.285204   23122 litert_lm_lib.cc:257] audio_executor_settings: not set
+I0000 00:00:1772477598.285207   23122 litert_lm_lib.cc:712] Creating engine
+I0000 00:00:1772477598.285217   23122 litert_lm_loader.cc:125] LitertLmLoader::Initialize
+I0000 00:00:1772477598.285232   23122 litert_lm_loader.cc:148] mmap_status is ok
+I0000 00:00:1772477598.285241   23122 litert_lm_loader.cc:154] status: OK
+I0000 00:00:1772477598.285245   23122 litert_lm_loader.cc:155] major_version: 1
+I0000 00:00:1772477598.285251   23122 litert_lm_loader.cc:156] minor_version: 1
+I0000 00:00:1772477598.285256   23122 litert_lm_loader.cc:157] patch_version: 0
+I0000 00:00:1772477598.285261   23122 litert_lm_loader.cc:208] section_index: 0
+I0000 00:00:1772477598.285266   23122 litert_lm_loader.cc:209] section_data_type: LlmMetadataProto
+I0000 00:00:1772477598.285270   23122 litert_lm_loader.cc:211] section_begin_offset: 16384
+I0000 00:00:1772477598.285274   23122 litert_lm_loader.cc:212] section_end_offset: 16501
+I0000 00:00:1772477598.285279   23122 litert_lm_loader.cc:208] section_index: 1
+I0000 00:00:1772477598.285283   23122 litert_lm_loader.cc:209] section_data_type: SP_Tokenizer
+I0000 00:00:1772477598.285289   23122 litert_lm_loader.cc:211] section_begin_offset: 32768
+I0000 00:00:1772477598.285296   23122 litert_lm_loader.cc:212] section_end_offset: 4721840
+I0000 00:00:1772477598.285301   23122 litert_lm_loader.cc:189] model_type: TF_LITE_EMBEDDER
+I0000 00:00:1772477598.285317   23122 litert_lm_loader.cc:208] section_index: 2
+I0000 00:00:1772477598.285322   23122 litert_lm_loader.cc:209] section_data_type: TFLiteModel
+I0000 00:00:1772477598.285324   23122 litert_lm_loader.cc:211] section_begin_offset: 4734976
+I0000 00:00:1772477598.285327   23122 litert_lm_loader.cc:212] section_end_offset: 162025160
+I0000 00:00:1772477598.285331   23122 litert_lm_loader.cc:189] model_type: TF_LITE_AUX
+I0000 00:00:1772477598.285334   23122 litert_lm_loader.cc:208] section_index: 3
+I0000 00:00:1772477598.285336   23122 litert_lm_loader.cc:209] section_data_type: TFLiteModel
+I0000 00:00:1772477598.285340   23122 litert_lm_loader.cc:211] section_begin_offset: 162037760
+I0000 00:00:1772477598.285343   23122 litert_lm_loader.cc:212] section_end_offset: 162293456
+I0000 00:00:1772477598.285346   23122 litert_lm_loader.cc:189] model_type: TF_LITE_PREFILL_DECODE
+I0000 00:00:1772477598.285349   23122 litert_lm_loader.cc:208] section_index: 4
+I0000 00:00:1772477598.285351   23122 litert_lm_loader.cc:209] section_data_type: TFLiteModel
+I0000 00:00:1772477598.285354   23122 litert_lm_loader.cc:211] section_begin_offset: 162299904
+I0000 00:00:1772477598.285357   23122 litert_lm_loader.cc:212] section_end_offset: 689280664
+W0000 00:00:1772477598.335284   23122 litert_lm_loader.h:143] TFLite model type: TF_LITE_PREFILL_DECODE not found for backend constraints. Skipping.
+W0000 00:00:1772477598.335343   23122 litert_lm_loader.h:143] TFLite model type: TF_LITE_VISION_ENCODER not found for backend constraints. Skipping.
+W0000 00:00:1772477598.335347   23122 litert_lm_loader.h:143] TFLite model type: TF_LITE_AUDIO_ENCODER_HW not found for backend constraints. Skipping.
+I0000 00:00:1772477598.335402   23122 engine_settings.cc:98] The Main backend constraint is not set.
+I0000 00:00:1772477598.335445   23122 engine_settings.cc:297] The validated engine settings: EngineSettings: 
+  MainExecutorSettings: backend: CPU
+backend_config:
+kv_increment_size: 16
+prefill_chunk_size: -1
+number_of_threads: 8
+
+max_tokens: 1280
+activation_data_type: Not set
+max_num_images: 0
+lora_rank: 0
+cache_dir: 
+cache_file: Not set
+litert_dispatch_lib_dir: /data/local/tmp/litert_matrix_20260314/runtime_clean/dispatch_libs
+model_assets: model_path: /data/local/tmp/graphpilot_edge/Gemma3-1B-IT_q4_ekv1280_sm8750.litertlm
+fake_weights_mode: FAKE_WEIGHTS_NONE
+
+advanced_settings: prefill_batch_sizes: [14]
+num_output_candidates: 1
+configure_magic_numbers: true
+verify_magic_numbers: false
+clear_kv_cache_before_prefill: true
+num_logits_to_print_after_decode: 0
+gpu_madvise_original_shared_tensors: true
+is_benchmark: false
+preferred_device_substr: 
+num_threads_to_upload: -1
+num_threads_to_compile: -1
+convert_weights_on_gpu: true
+wait_for_weights_conversion_complete_in_benchmark: true
+optimize_shader_compilation: true
+cache_compiled_shaders_only: false
+share_constant_tensors: true
+sampler_handles_input: true
+allow_src_quantized_fc_conv_ops: true
+
+  LlmMetadata: goo.gle/debugproto  
+start_token {
+  token_ids {
+    ids: 2
+  }
+}
+stop_tokens {
+  token_ids {
+    ids: 106
+  }
+}
+stop_tokens {
+  token_ids {
+    ids: 1
+  }
+}
+prompt_templates {
+  user {
+    prefix: "<start_of_turn>user\n"
+    suffix: "<end_of_turn>\n"
+  }
+  model {
+    prefix: "<start_of_turn>model\n"
+    suffix: "<end_of_turn>\n"
+  }
+}
+sampler_params {
+  type: TOP_P
+  k: 1
+  p: 0.95
+  temperature: 1
+  seed: 0
+}
+max_num_tokens: 1280
+llm_model_type {
+  gemma3 {
+  }
+}
+jinja_prompt_template: "{{ bos_token }}\n{%- if messages[0][\'role\'] == \'system\' -%}\n    {%- if messages[0][\'content\'] is string -%}\n        {%- set first_user_prefix = messages[0][\'content\'] + \'\\n\\n\' -%}\n    {%- else -%}\n        {%- set first_user_prefix = messages[0][\'content\'][0][\'text\'] + \'\\n\\n\' -%}\n    {%- endif -%}\n    {%- set loop_messages = messages[1:] -%}\n{%- else -%}\n    {%- set first_user_prefix = \"\" -%}\n    {%- set loop_messages = messages -%}\n{%- endif -%}\n{%- for message in loop_messages -%}\n    {%- if (message[\'role\'] == \'user\') != (loop.index0 % 2 == 0) -%}\n        {{ raise_exception(\"Conversation roles must alternate user/assistant/user/assistant/...\") }}\n    {%- endif -%}\n    {%- if (message[\'role\'] == \'assistant\') -%}\n        {%- set role = \"model\" -%}\n    {%- else -%}\n        {%- set role = message[\'role\'] -%}\n    {%- endif -%}\n    {{ \'<start_of_turn>\' + role + \'\n\' + (first_user_prefix if loop.first else \"\") }}\n    {%- if message[\'content\'] is string -%}\n        {{ message[\'content\'] | trim }}\n    {%- elif message[\'content\'] is iterable -%}\n        {%- for item in message[\'content\'] -%}\n            {%- if item[\'type\'] == \'image\' -%}\n                {{ \'<start_of_image>\' }}\n            {%- elif item[\'type\'] == \'text\' -%}\n                {{ item[\'text\'] | trim }}\n            {%- endif -%}\n        {%- endfor -%}\n    {%- else -%}\n        {{ raise_exception(\"Invalid content type\") }}\n    {%- endif -%}\n    {{ \'<end_of_turn>\n\' }}\n{%- endfor -%}\n{%- if add_generation_prompt -%}\n    {{\'<start_of_turn>model\\n\'}}\n{%- endif -%}"
+  BenchmarkParams: Not set
+  VisionExecutorSettings: Not set
+  AudioExecutorSettings: Not set
+
+I0000 00:00:1772477598.336112   23122 model_resources_litert_lm.cc:67] model_type: TF_LITE_PREFILL_DECODE
+I0000 00:00:1772477598.336117   23122 model_resources_litert_lm.cc:68] litert model size: 526980760
+INFO: [environment.cc:30] Creating LiteRT environment with options
+WARNING: [auto_registration.cc:164] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorInvalidArgument.
+INFO: [auto_registration.cc:243] Loading GPU accelerator(libLiteRtGpuAccelerator.so).
+INFO: [accelerator_registry.cc:52] RegisterAccelerator: ptr=0xb4000075d7e93d70, name=LiteRT GPU
+INFO: [auto_registration.cc:251] Dynamically loaded GPU accelerator(libLiteRtGpuAccelerator.so) registered.
+INFO: [accelerator_registry.cc:52] RegisterAccelerator: ptr=0xb4000075d7e91ed0, name=CpuAccelerator
+INFO: [auto_registration.cc:283] CPU accelerator registered.
+F0000 00:00:1772477598.352585   23122 litert_lm_advanced_main.cc:252] Check failed: MainHelper(argc, argv) is OK (NOT_FOUND: ERROR: [runtime/executor/llm_litert_compiled_model_executor_factory.cc:121]
+└ Input tensor not found) 
+*** Check failure stack trace: ***
+Aborted 

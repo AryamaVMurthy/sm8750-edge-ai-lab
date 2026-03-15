@@ -1,0 +1,241 @@
+03-03 12:06:08.926  1177  1197 I TestRunner: started: transcribesShortWavClipOnCpu(com.qidk.fastvlm.speech.WhisperKitSttInstrumentedTest)
+03-03 12:06:08.943  1177  1197 D CompatChangeReporter: Compat change id reported: 312399441; UID 10206; state: ENABLED
+03-03 12:06:09.051  1177  1197 I WhisperKitSttEngine: staged external seed bundle for backend=CPU_OPENAI_TINY_EN source=/data/local/tmp/vlm_phase1/whisperkit_models/openai_whisper-tiny.en dest=/data/user/0/com.qidk.fastvlm/files/argmaxinc/models/openai_whisper-tiny.en
+03-03 12:06:09.055  1177  1197 D nativeloader: Load /data/app/~~FhNL-RWI-P4sN3281v6VWA==/com.qidk.fastvlm-oI6IiS-SW2jleTNG1LD6Xw==/lib/arm64/libwhisperkit_jni.so using ns clns-7 from class loader (caller=/data/app/~~FhNL-RWI-P4sN3281v6VWA==/com.qidk.fastvlm-oI6IiS-SW2jleTNG1LD6Xw==/base.apk!classes11.dex): ok
+03-03 12:06:09.064  1177  1197 I WhisperKitImpl: download complete, load with {
+03-03 12:06:09.064  1177  1197 I WhisperKitImpl:     "lib": "/data/app/~~FhNL-RWI-P4sN3281v6VWA==/com.qidk.fastvlm-oI6IiS-SW2jleTNG1LD6Xw==/lib/arm64",
+03-03 12:06:09.064  1177  1197 I WhisperKitImpl:     "cache": "/data/user/0/com.qidk.fastvlm/cache",
+03-03 12:06:09.064  1177  1197 I WhisperKitImpl:     "size": "dummy",
+03-03 12:06:09.064  1177  1197 I WhisperKitImpl:     "encoder_backend": 1,
+03-03 12:06:09.064  1177  1197 I WhisperKitImpl:     "decoder_backend": 1,
+03-03 12:06:09.064  1177  1197 I WhisperKitImpl:     "model_path": "/data/user/0/com.qidk.fastvlm/files/argmaxinc/models/openai_whisper-tiny.en",
+03-03 12:06:09.064  1177  1197 I WhisperKitImpl:     "report_path": "/data/user/0/com.qidk.fastvlm/files/argmaxinc/reports"
+03-03 12:06:09.064  1177  1197 I WhisperKitImpl: }
+03-03 12:06:09.064  1177  1197 I WhisperKitJNI: Model path: /data/user/0/com.qidk.fastvlm/files/argmaxinc/models/openai_whisper-tiny.en
+03-03 12:06:09.064  1177  1197 I WhisperKitJNI: Report path: /data/user/0/com.qidk.fastvlm/files/argmaxinc/reports
+03-03 12:06:09.064  1177  1197 I WhisperKitJNI: Lib dir: /data/app/~~FhNL-RWI-P4sN3281v6VWA==/com.qidk.fastvlm-oI6IiS-SW2jleTNG1LD6Xw==/lib/arm64
+03-03 12:06:09.064  1177  1197 I WhisperKitJNI: Cache dir: /data/user/0/com.qidk.fastvlm/cache
+03-03 12:06:09.065  1177  1197 I WhisperKitSttEngine: callback backend=CPU_OPENAI_TINY_EN what=0 text='WhisperKit models loaded successfully'
+03-03 12:06:09.065  1177  1197 I com.argmaxinc.whisperax: SoC: 	SM8750P
+03-03 12:06:09.065  1177  1197 I com.argmaxinc.whisperax:  -> TFLite GPU
+03-03 12:06:09.208  1177  1197 I com.argmaxinc.whisperax: mel_spectrogram: delegate to GPUv2 backend..
+03-03 12:06:09.208  1177  1197 I tflite  : Initialized TensorFlow Lite runtime.
+03-03 12:06:09.208  1177  1197 I tflite  : Created TensorFlow Lite delegate for GPU.
+03-03 12:06:09.208  1177  1197 W libc    : Access denied finding property "ro.hardware.chipname"
+03-03 12:06:09.210  1177  1197 I tflite  : Created TensorFlow Lite XNNPACK delegate for CPU.
+03-03 12:06:09.210  1177  1197 I tflite  : Replacing 19 out of 21 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 5 partitions for subgraph 0.
+03-03 12:06:09.214  1177  1197 I tflite  : Failed to load OpenCL library with dlopen: dlopen failed: library "libvndksupport.so" not found. Trying ICD loader.
+03-03 12:06:09.214  1177  1197 E tflite  : Following operations are not supported by GPU delegate:
+03-03 12:06:09.214  1177  1197 E tflite  : DELEGATE TfLiteXNNPackDelegate: Operation is not supported.
+03-03 12:06:09.214  1177  1197 E tflite  : 1 operations will run on the GPU, and the remaining 4 operations will run on the CPU.
+03-03 12:06:09.215  1177  1197 I tflite  : Replacing 1 out of 5 node(s) with delegate (TfLiteGpuDelegateV2) node, yielding 3 partitions for subgraph 0.
+03-03 12:06:09.215  1177  1197 E tflite  : File /data/user/0/com.qidk.fastvlm/cache/model_token_9848489096232908302.bin couldn't be opened for reading: No such file or directory
+03-03 12:06:09.215  1177  1197 E tflite  : Can not open OpenCL library on this device - undefined symbol: clEnqueueReleaseEGLObjectsKHR
+03-03 12:06:09.215  1177  1197 E tflite  : Falling back to OpenGL
+03-03 12:06:09.228  1177  1197 I AdrenoGLES-0: QUALCOMM build                   : 06bdaf5564, I5ebb1c6fff
+03-03 12:06:09.228  1177  1197 I AdrenoGLES-0: Build Date                       : 07/19/24
+03-03 12:06:09.228  1177  1197 I AdrenoGLES-0: OpenGL ES Shader Compiler Version: E031.47.07.00
+03-03 12:06:09.228  1177  1197 I AdrenoGLES-0: Local Branch                     :
+03-03 12:06:09.228  1177  1197 I AdrenoGLES-0: Remote Branch                    : refs/tags/AU_LINUX_ANDROID_LA.VENDOR.15.4.0.11.00.00.1088.382
+03-03 12:06:09.228  1177  1197 I AdrenoGLES-0: Remote Branch                    : NONE
+03-03 12:06:09.228  1177  1197 I AdrenoGLES-0: Reconstruct Branch               : NOTHING
+03-03 12:06:09.228  1177  1197 I AdrenoGLES-0: Build Config                     : S P 17.0.2 AArch64
+03-03 12:06:09.228  1177  1197 I AdrenoGLES-0: Driver Path                      : /vendor/lib64/egl/libGLESv2_adreno.so
+03-03 12:06:09.228  1177  1197 I AdrenoGLES-0: Driver Version                   : 0791.0
+03-03 12:06:09.228  1177  1197 I AdrenoGLES-0: Process Name                     : com.qidk.fastvlm
+03-03 12:06:09.230  1177  1197 D qdgralloc: Fetching IMapper5 from QtiMapper5
+03-03 12:06:09.233  1177  1197 I SnapAlloc: Graphics lib is available
+03-03 12:06:09.234  1177  1197 I AdrenoGLES-0: PFP: 0x01500056, ME: 0x01500012
+03-03 12:06:09.235  1694  1694 I qspmHal : enter getGpuProf at: -1281924013
+03-03 12:06:09.235  1694  1694 I qspmHal : PID 1177 from GFX matched.
+03-03 12:06:09.235  1694  1694 I qspmHal : gpuProfName:com.qidk.fastvlm-gpu - gpu prof_info.path:/data/vendor/gaming/com.qidk.fastvlm-gpu
+03-03 12:06:09.235  1694  1694 E qspmHal : GPU profile file NOT found !!
+03-03 12:06:09.235  1177  1197 I AdrenoUtils: <ReadGpuID:365>: Reading chip ID through GSL
+03-03 12:06:09.236  1177  1197 E libEGL  : call to OpenGL ES API with no current context (logged once per thread)
+03-03 12:06:09.236  1177  1197 I tflite  : Initialized OpenGL-based API.
+03-03 12:06:09.251  1177  1197 E tflite  : TfLiteGpuDelegate Init: Padding for BATCH is not supported.
+03-03 12:06:09.259  1177  1197 I tflite  : Created 0 GPU delegate kernels.
+03-03 12:06:09.259  1177  1197 E tflite  : TfLiteGpuDelegate Prepare: delegate is not initialized
+03-03 12:06:09.259  1177  1197 E tflite  : Node number 24 (TfLiteGpuDelegateV2) failed to prepare.
+03-03 12:06:09.259  1177  1197 E tflite  : Restored original execution plan after delegate application failure.
+03-03 12:06:09.259  1177  1197 I com.argmaxinc.whisperax: ========== mel_spectrogram delegation info ==========
+03-03 12:06:09.260  1177  1197 I com.argmaxinc.whisperax: whisper_encoder: delegate to GPUv2 backend..
+03-03 12:06:09.261  1177  1197 I tflite  : Replacing 95 out of 104 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 19 partitions for subgraph 0.
+03-03 12:06:09.273  1177  1197 I tflite  : Replacing 14 out of 14 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 1.
+03-03 12:06:09.273  1177  1197 I tflite  : Replacing 15 out of 15 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 2.
+03-03 12:06:09.273  1177  1197 I tflite  : Replacing 14 out of 14 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 3.
+03-03 12:06:09.273  1177  1197 I tflite  : Replacing 14 out of 14 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 4.
+03-03 12:06:09.273  1177  1197 I tflite  : Replacing 15 out of 15 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 5.
+03-03 12:06:09.273  1177  1197 I tflite  : Replacing 14 out of 14 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 6.
+03-03 12:06:09.273  1177  1197 I tflite  : Replacing 14 out of 14 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 7.
+03-03 12:06:09.273  1177  1197 I tflite  : Replacing 15 out of 15 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 8.
+03-03 12:06:09.273  1177  1197 I tflite  : Replacing 14 out of 14 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 9.
+03-03 12:06:09.273  1177  1197 I tflite  : Replacing 14 out of 14 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 10.
+03-03 12:06:09.273  1177  1197 I tflite  : Replacing 15 out of 15 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 11.
+03-03 12:06:09.273  1177  1197 I tflite  : Replacing 14 out of 14 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 12.
+03-03 12:06:09.273  1177  1197 I tflite  : Replacing 14 out of 14 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 13.
+03-03 12:06:09.278  1177  1197 E tflite  : Following operations are not supported by GPU delegate:
+03-03 12:06:09.278  1177  1197 E tflite  : DELEGATE TfLiteXNNPackDelegate: Operation is not supported.
+03-03 12:06:09.278  1177  1197 E tflite  : STABLEHLO_COMPOSITE: Operation is not supported.
+03-03 12:06:09.278  1177  1197 E tflite  : No operations will run on the GPU, and all 19 operations will run on the CPU.
+03-03 12:06:09.278  1177  1197 I tflite  : Created 0 GPU delegate kernels.
+03-03 12:06:09.278  1177  1197 E tflite  : Following operations are not supported by GPU delegate:
+03-03 12:06:09.278  1177  1197 E tflite  : DELEGATE TfLiteXNNPackDelegate: Operation is not supported.
+03-03 12:06:09.278  1177  1197 E tflite  : No operations will run on the GPU, and all 1 operations will run on the CPU.
+03-03 12:06:09.278  1177  1197 I tflite  : Created 0 GPU delegate kernels.
+03-03 12:06:09.278  1177  1197 E tflite  : Following operations are not supported by GPU delegate:
+03-03 12:06:09.278  1177  1197 E tflite  : DELEGATE TfLiteXNNPackDelegate: Operation is not supported.
+03-03 12:06:09.278  1177  1197 E tflite  : No operations will run on the GPU, and all 1 operations will run on the CPU.
+03-03 12:06:09.278  1177  1197 I tflite  : Created 0 GPU delegate kernels.
+03-03 12:06:09.278  1177  1197 E tflite  : Following operations are not supported by GPU delegate:
+03-03 12:06:09.278  1177  1197 E tflite  : DELEGATE TfLiteXNNPackDelegate: Operation is not supported.
+03-03 12:06:09.278  1177  1197 E tflite  : No operations will run on the GPU, and all 1 operations will run on the CPU.
+03-03 12:06:09.278  1177  1197 I tflite  : Created 0 GPU delegate kernels.
+03-03 12:06:09.278  1177  1197 E tflite  : Following operations are not supported by GPU delegate:
+03-03 12:06:09.278  1177  1197 E tflite  : DELEGATE TfLiteXNNPackDelegate: Operation is not supported.
+03-03 12:06:09.278  1177  1197 E tflite  : No operations will run on the GPU, and all 1 operations will run on the CPU.
+03-03 12:06:09.278  1177  1197 I tflite  : Created 0 GPU delegate kernels.
+03-03 12:06:09.278  1177  1197 E tflite  : Following operations are not supported by GPU delegate:
+03-03 12:06:09.278  1177  1197 E tflite  : DELEGATE TfLiteXNNPackDelegate: Operation is not supported.
+03-03 12:06:09.278  1177  1197 E tflite  : No operations will run on the GPU, and all 1 operations will run on the CPU.
+03-03 12:06:09.278  1177  1197 I tflite  : Created 0 GPU delegate kernels.
+03-03 12:06:09.278  1177  1197 E tflite  : Following operations are not supported by GPU delegate:
+03-03 12:06:09.278  1177  1197 E tflite  : DELEGATE TfLiteXNNPackDelegate: Operation is not supported.
+03-03 12:06:09.278  1177  1197 E tflite  : No operations will run on the GPU, and all 1 operations will run on the CPU.
+03-03 12:06:09.278  1177  1197 I tflite  : Created 0 GPU delegate kernels.
+03-03 12:06:09.278  1177  1197 E tflite  : Following operations are not supported by GPU delegate:
+03-03 12:06:09.278  1177  1197 E tflite  : DELEGATE TfLiteXNNPackDelegate: Operation is not supported.
+03-03 12:06:09.278  1177  1197 E tflite  : No operations will run on the GPU, and all 1 operations will run on the CPU.
+03-03 12:06:09.278  1177  1197 I tflite  : Created 0 GPU delegate kernels.
+03-03 12:06:09.278  1177  1197 E tflite  : Following operations are not supported by GPU delegate:
+03-03 12:06:09.278  1177  1197 E tflite  : DELEGATE TfLiteXNNPackDelegate: Operation is not supported.
+03-03 12:06:09.278  1177  1197 E tflite  : No operations will run on the GPU, and all 1 operations will run on the CPU.
+03-03 12:06:09.278  1177  1197 I tflite  : Created 0 GPU delegate kernels.
+03-03 12:06:09.278  1177  1197 E tflite  : Following operations are not supported by GPU delegate:
+03-03 12:06:09.278  1177  1197 E tflite  : DELEGATE TfLiteXNNPackDelegate: Operation is not supported.
+03-03 12:06:09.278  1177  1197 E tflite  : No operations will run on the GPU, and all 1 operations will run on the CPU.
+03-03 12:06:09.278  1177  1197 I tflite  : Created 0 GPU delegate kernels.
+03-03 12:06:09.278  1177  1197 E tflite  : Following operations are not supported by GPU delegate:
+03-03 12:06:09.278  1177  1197 E tflite  : DELEGATE TfLiteXNNPackDelegate: Operation is not supported.
+03-03 12:06:09.278  1177  1197 E tflite  : No operations will run on the GPU, and all 1 operations will run on the CPU.
+03-03 12:06:09.278  1177  1197 I tflite  : Created 0 GPU delegate kernels.
+03-03 12:06:09.278  1177  1197 E tflite  : Following operations are not supported by GPU delegate:
+03-03 12:06:09.278  1177  1197 E tflite  : DELEGATE TfLiteXNNPackDelegate: Operation is not supported.
+03-03 12:06:09.278  1177  1197 E tflite  : No operations will run on the GPU, and all 1 operations will run on the CPU.
+03-03 12:06:09.278  1177  1197 I tflite  : Created 0 GPU delegate kernels.
+03-03 12:06:09.278  1177  1197 E tflite  : Following operations are not supported by GPU delegate:
+03-03 12:06:09.278  1177  1197 E tflite  : DELEGATE TfLiteXNNPackDelegate: Operation is not supported.
+03-03 12:06:09.278  1177  1197 E tflite  : No operations will run on the GPU, and all 1 operations will run on the CPU.
+03-03 12:06:09.278  1177  1197 I tflite  : Created 0 GPU delegate kernels.
+03-03 12:06:09.278  1177  1197 E tflite  : Following operations are not supported by GPU delegate:
+03-03 12:06:09.278  1177  1197 E tflite  : DELEGATE TfLiteXNNPackDelegate: Operation is not supported.
+03-03 12:06:09.278  1177  1197 E tflite  : No operations will run on the GPU, and all 1 operations will run on the CPU.
+03-03 12:06:09.278  1177  1197 I tflite  : Created 0 GPU delegate kernels.
+03-03 12:06:09.278  1177  1197 I com.argmaxinc.whisperax: ========== whisper_encoder delegation info ==========
+03-03 12:06:09.279  1177  1197 I com.argmaxinc.whisperax: TextDecoder: delegate to GPUv2 backend..
+03-03 12:06:09.282  1177  1197 I tflite  : Replacing 136 out of 175 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 36 partitions for subgraph 0.
+03-03 12:06:09.302  1177  1197 I tflite  : Replacing 14 out of 14 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 1.
+03-03 12:06:09.303  1177  1197 I tflite  : Replacing 13 out of 13 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 2.
+03-03 12:06:09.303  1177  1197 I tflite  : Replacing 14 out of 14 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 3.
+03-03 12:06:09.303  1177  1197 I tflite  : Replacing 14 out of 14 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 4.
+03-03 12:06:09.303  1177  1197 I tflite  : Replacing 14 out of 14 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 5.
+03-03 12:06:09.303  1177  1197 I tflite  : Replacing 13 out of 13 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 6.
+03-03 12:06:09.303  1177  1197 I tflite  : Replacing 14 out of 14 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 7.
+03-03 12:06:09.303  1177  1197 I tflite  : Replacing 14 out of 14 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 8.
+03-03 12:06:09.303  1177  1197 I tflite  : Replacing 14 out of 14 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 9.
+03-03 12:06:09.303  1177  1197 I tflite  : Replacing 13 out of 13 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 10.
+03-03 12:06:09.303  1177  1197 I tflite  : Replacing 14 out of 14 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 11.
+03-03 12:06:09.303  1177  1197 I tflite  : Replacing 14 out of 14 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 12.
+03-03 12:06:09.303  1177  1197 I tflite  : Replacing 14 out of 14 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 13.
+03-03 12:06:09.303  1177  1197 I tflite  : Replacing 13 out of 13 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 14.
+03-03 12:06:09.303  1177  1197 I tflite  : Replacing 14 out of 14 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 15.
+03-03 12:06:09.303  1177  1197 I tflite  : Replacing 14 out of 14 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 16.
+03-03 12:06:09.303  1177  1197 I tflite  : Replacing 14 out of 14 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 17.
+03-03 12:06:09.304  1177  1197 E tflite  : Following operations are not supported by GPU delegate:
+03-03 12:06:09.304  1177  1197 E tflite  : ADD: Max version supported: 2. Requested version 4.
+03-03 12:06:09.304  1177  1197 E tflite  : CAST: Not supported Cast case. Input type: INT64 and output type: INT32
+03-03 12:06:09.304  1177  1197 E tflite  : DELEGATE TfLiteXNNPackDelegate: Operation is not supported.
+03-03 12:06:09.304  1177  1197 E tflite  : DYNAMIC_UPDATE_SLICE: Operation is not supported.
+03-03 12:06:09.304  1177  1197 E tflite  : EMBEDDING_LOOKUP: Operation is not supported.
+03-03 12:06:09.304  1177  1197 E tflite  : GATHER_ND: Operation is not supported.
+03-03 12:06:09.304  1177  1197 E tflite  : GREATER_EQUAL: Not supported logical op case.
+03-03 12:06:09.304  1177  1197 E tflite  : LESS: Not supported logical op case.
+03-03 12:06:09.304  1177  1197 E tflite  : LESS_EQUAL: Not supported logical op case.
+03-03 12:06:09.304  1177  1197 E tflite  : PACK: OP is supported, but tensor type/shape isn't compatible.
+03-03 12:06:09.304  1177  1197 E tflite  : REDUCE_ALL: Operation is not supported.
+03-03 12:06:09.304  1177  1197 E tflite  : RESHAPE: OP is supported, but tensor type/shape isn't compatible.
+03-03 12:06:09.304  1177  1197 E tflite  : SELECT: OP is supported, but tensor type/shape isn't compatible.
+03-03 12:06:09.304  1177  1197 E tflite  : STABLEHLO_COMPOSITE: Operation is not supported.
+03-03 12:06:09.304  1177  1197 E tflite  : 1 operations will run on the GPU, and the remaining 56 operations will run on the CPU.
+03-03 12:06:09.304  1177  1197 I tflite  : Replacing 1 out of 57 node(s) with delegate (TfLiteGpuDelegateV2) node, yielding 3 partitions for subgraph 0.
+03-03 12:06:09.304  1177  1197 E tflite  : File /data/user/0/com.qidk.fastvlm/cache/model_token_12156620555952900429.bin couldn't be opened for reading: No such file or directory
+03-03 12:06:09.304  1177  1197 E tflite  : Can not open OpenCL library on this device - undefined symbol: clEnqueueReleaseEGLObjectsKHR
+03-03 12:06:09.304  1177  1197 E tflite  : Falling back to OpenGL
+03-03 12:06:09.305  1177  1197 E libEGL  : call to OpenGL ES API with no current context (logged once per thread)
+03-03 12:06:09.305  1177  1197 E tflite  : TfLiteGpuDelegate Init: New object definition is not supported.
+03-03 12:06:09.306  1177  1197 I tflite  : Created 0 GPU delegate kernels.
+03-03 12:06:09.306  1177  1197 E tflite  : TfLiteGpuDelegate Prepare: delegate is not initialized
+03-03 12:06:09.306  1177  1197 E tflite  : Node number 193 (TfLiteGpuDelegateV2) failed to prepare.
+03-03 12:06:09.306  1177  1197 E tflite  : Restored original execution plan after delegate application failure.
+03-03 12:06:09.307  1177  1197 I com.argmaxinc.whisperax: ========== TextDecoder delegation info ==========
+03-03 12:06:09.308  1177  1197 I tflite  : Replacing 9 out of 11 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 4 partitions for subgraph 0.
+03-03 12:06:09.308  1177  1197 I tflite  : Replacing 4 out of 4 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 0.
+03-03 12:06:09.309  1177  1197 I com.argmaxinc.whisperax: source rate: 16000, ch: 1, format: 1, samples: 0
+03-03 12:06:09.309  1177  1197 I com.argmaxinc.whisperax: target rate: 16000, ch: 1, format: 3, samples: 0
+03-03 12:06:09.309  1177  1197 I WhisperKitSttEngine: callback backend=CPU_OPENAI_TINY_EN what=0 text='WhisperKit initialized successfully'
+03-03 12:06:09.309  1177  1197 I WhisperKitJNI: WhisperKit initialized
+03-03 12:06:09.383  1177  1197 I tflite  : Replacing 14 out of 14 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 1.
+03-03 12:06:09.383  1177  1197 E tflite  : Following operations are not supported by GPU delegate:
+03-03 12:06:09.383  1177  1197 E tflite  : DELEGATE TfLiteXNNPackDelegate: Operation is not supported.
+03-03 12:06:09.383  1177  1197 E tflite  : No operations will run on the GPU, and all 1 operations will run on the CPU.
+03-03 12:06:09.383  1177  1197 I tflite  : Created 0 GPU delegate kernels.
+03-03 12:06:09.406  1177  1197 I tflite  : Replacing 14 out of 14 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 3.
+03-03 12:06:09.406  1177  1197 E tflite  : Following operations are not supported by GPU delegate:
+03-03 12:06:09.406  1177  1197 E tflite  : DELEGATE TfLiteXNNPackDelegate: Operation is not supported.
+03-03 12:06:09.406  1177  1197 E tflite  : No operations will run on the GPU, and all 1 operations will run on the CPU.
+03-03 12:06:09.406  1177  1197 I tflite  : Created 0 GPU delegate kernels.
+03-03 12:06:09.416  1177  1197 I tflite  : Replacing 14 out of 14 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 4.
+03-03 12:06:09.416  1177  1197 E tflite  : Following operations are not supported by GPU delegate:
+03-03 12:06:09.416  1177  1197 E tflite  : DELEGATE TfLiteXNNPackDelegate: Operation is not supported.
+03-03 12:06:09.416  1177  1197 E tflite  : No operations will run on the GPU, and all 1 operations will run on the CPU.
+03-03 12:06:09.416  1177  1197 I tflite  : Created 0 GPU delegate kernels.
+03-03 12:06:09.435  1177  1197 I tflite  : Replacing 14 out of 14 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 6.
+03-03 12:06:09.435  1177  1197 E tflite  : Following operations are not supported by GPU delegate:
+03-03 12:06:09.435  1177  1197 E tflite  : DELEGATE TfLiteXNNPackDelegate: Operation is not supported.
+03-03 12:06:09.435  1177  1197 E tflite  : No operations will run on the GPU, and all 1 operations will run on the CPU.
+03-03 12:06:09.435  1177  1197 I tflite  : Created 0 GPU delegate kernels.
+03-03 12:06:09.445  1177  1197 I tflite  : Replacing 14 out of 14 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 7.
+03-03 12:06:09.445  1177  1197 E tflite  : Following operations are not supported by GPU delegate:
+03-03 12:06:09.445  1177  1197 E tflite  : DELEGATE TfLiteXNNPackDelegate: Operation is not supported.
+03-03 12:06:09.445  1177  1197 E tflite  : No operations will run on the GPU, and all 1 operations will run on the CPU.
+03-03 12:06:09.445  1177  1197 I tflite  : Created 0 GPU delegate kernels.
+03-03 12:06:09.464  1177  1197 I tflite  : Replacing 14 out of 14 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 9.
+03-03 12:06:09.464  1177  1197 E tflite  : Following operations are not supported by GPU delegate:
+03-03 12:06:09.464  1177  1197 E tflite  : DELEGATE TfLiteXNNPackDelegate: Operation is not supported.
+03-03 12:06:09.464  1177  1197 E tflite  : No operations will run on the GPU, and all 1 operations will run on the CPU.
+03-03 12:06:09.464  1177  1197 I tflite  : Created 0 GPU delegate kernels.
+03-03 12:06:09.475  1177  1197 I tflite  : Replacing 14 out of 14 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 10.
+03-03 12:06:09.475  1177  1197 E tflite  : Following operations are not supported by GPU delegate:
+03-03 12:06:09.475  1177  1197 E tflite  : DELEGATE TfLiteXNNPackDelegate: Operation is not supported.
+03-03 12:06:09.475  1177  1197 E tflite  : No operations will run on the GPU, and all 1 operations will run on the CPU.
+03-03 12:06:09.475  1177  1197 I tflite  : Created 0 GPU delegate kernels.
+03-03 12:06:09.493  1177  1197 I tflite  : Replacing 14 out of 14 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 12.
+03-03 12:06:09.493  1177  1197 E tflite  : Following operations are not supported by GPU delegate:
+03-03 12:06:09.493  1177  1197 E tflite  : DELEGATE TfLiteXNNPackDelegate: Operation is not supported.
+03-03 12:06:09.493  1177  1197 E tflite  : No operations will run on the GPU, and all 1 operations will run on the CPU.
+03-03 12:06:09.493  1177  1197 I tflite  : Created 0 GPU delegate kernels.
+03-03 12:06:09.504  1177  1197 I tflite  : Replacing 14 out of 14 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 13.
+03-03 12:06:09.504  1177  1197 E tflite  : Following operations are not supported by GPU delegate:
+03-03 12:06:09.504  1177  1197 E tflite  : DELEGATE TfLiteXNNPackDelegate: Operation is not supported.
+03-03 12:06:09.504  1177  1197 E tflite  : No operations will run on the GPU, and all 1 operations will run on the CPU.
+03-03 12:06:09.504  1177  1197 I tflite  : Created 0 GPU delegate kernels.
+03-03 12:06:09.519 28886 28886 W ServiceManagerCppClient: Waited one second for android.hardware.secure_element.ISecureElement/eSE1 (is service started? Number of threads started in the threadpool: 16. Are binder threads started and available?)
+03-03 12:06:09.520   934  1228 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.secure_element.ISecureElement/eSE1": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+03-03 12:06:09.638  1177  1197 I com.argmaxinc.whisperax: Transcription #0 (ongoing): <|startoftranscript|><|0.00|> And so my fella<|2.00|><|endoftext|>
+03-03 12:06:09.638  1177  1197 I com.argmaxinc.whisperax:
+03-03 12:06:09.638  1177  1197 I WhisperKitJNI: ** buffered_secs: 30, 960000 bytes
+03-03 12:06:09.639  1177  1197 I WhisperKitSttEngine: callback backend=CPU_OPENAI_TINY_EN what=1 text='<|startoftranscript|><|0.00|> And so my fella<|2.00|><|endoftext|>
+03-03 12:06:09.639  1177  1197 I WhisperKitSttEngine: '
+03-03 12:06:09.649  1177  1197 I WhisperKitJNI: WhisperKit closed
+03-03 12:06:09.649  1177  1197 I WhisperKitSttTest: backend=CPU_OPENAI_TINY_EN transcript='WhisperKit models loaded successfully WhisperKit initialized successfully And so my fella' load_ms=6 init_ms=244 transcribe_ms=340
+03-03 12:06:09.651  1177  1197 I TestRunner: finished: transcribesShortWavClipOnCpu(com.qidk.fastvlm.speech.WhisperKitSttInstrumentedTest)
