@@ -8,6 +8,14 @@ Public snapshot of the `SM8750` Qualcomm QIDK bring-up work for:
 
 This repo packages the source changes, verified benchmark logs, and runbooks from the working device sessions on `2026-03-15`.
 
+## Repo Integrity
+
+The public repo does not ship upstream prebuilt LiteRT-LM binary bundles.
+
+- `third_party/litert-lm/prebuilt/` contains build metadata and a manifest only.
+- Broken Git LFS pointers were removed so `git clone` and GitHub ZIP download work without Git LFS.
+- If you need those prebuilts, fetch them from the upstream LiteRT-LM release flow or rebuild them locally.
+
 ## Verified Backend Matrix
 
 | Model / pipeline | CPU | GPU | NPU | Notes |
